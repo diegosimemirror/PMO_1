@@ -1,0 +1,289 @@
+{
+  "id": "c05",
+  "numero": 5,
+  "parte": 1,
+  "titulo_es": "La PMO como proveedora de servicios orientada al valor",
+  "titulo_en": "The PMO as a Value-Driven Service Provider",
+  "paginas": "45-56",
+  "idea_central": "La PMO debe pasar de hacer cumplir procesos a actuar como proveedora de servicios ágil y centrada en el cliente, y gestionar la percepción de valor, porque el valor no reconocido pone en riesgo su existencia.",
+  "por_que_importa": "Muchas PMO son técnicamente buenas pero cuestionadas porque nadie percibe su aporte. Este capítulo da la mentalidad (servicio, agilidad y valor percibido) que sostiene el resto del libro y explica por qué la calidad técnica por sí sola no garantiza la continuidad de la PMO.",
+  "resumen": [
+    "Un proveedor de servicios es una entidad que ofrece servicios especializados a sus clientes, aporta valor con beneficios intangibles, trabaja bajo acuerdos definidos y adapta sus ofertas continuamente. La guía propone que la PMO, antes vista como cuerpo administrativo que hace cumplir estándares, adopte esta mentalidad y ponga en primer plano las necesidades y la satisfacción de sus clientes (directores de proyecto, ejecutivos, equipos y otros interesados).",
+    "La Tabla 5-1 contrasta la PMO tradicional centrada en procesos con la PMO moderna orientada a servicios en ocho pares: de imponer estándares a entregar valor, de lo centrado en procesos a lo centrado en el cliente, de prácticas uniformes a adaptación flexible, de reactiva a proactiva, de enfocada en productos a enfocada en resultados, de talla única a enfoques a la medida, de estructura rígida a adaptación ágil y de medir el éxito por cumplimiento a medirlo por valor para el cliente.",
+    "Una PMO con mentalidad de servicio se reconoce por nueve rasgos: foco en el cliente, entrega de valor, experiencia especializada, catálogo de servicios, escalabilidad, compromiso proactivo, gestión de relaciones, métricas de desempeño y mejora continua. Esto mejora la percepción de valor, los resultados, la satisfacción y el éxito organizacional.",
+    "La agilidad se construye sobre el Manifiesto Ágil (2001), cuyos valores y principios se reinterpretan para la PMO: personas y relaciones sobre procesos rígidos, servicios valiosos sobre planificación extensa, relación cercana con el cliente sobre acuerdos de servicio estrictos y flexibilidad sobre adherencia rígida a planes. Además se adaptan los 12 principios al contexto de la PMO.",
+    "Una PMO impulsada por agilidad no se define por los servicios que ofrece sino por cómo opera y se adapta. Puede no usar herramientas ágiles y aun así ser ágil, porque su capacidad es elegir y combinar enfoques (predictivo, ágil o híbrido) según la complejidad e incertidumbre del contexto. Para implementarla se sugieren once pasos y consideraciones; es un viaje continuo, no un destino.",
+    "Demostrar el valor monetario de una PMO es difícil: los beneficios son en gran parte intangibles y las investigaciones han sido inconclusas por la cantidad de variables (cultura, madurez, patrocinio y, sobre todo, necesidades y cómo se diseñó la PMO). Aun así, PMO destacadas muestran que las que no generan valor percibido de forma consistente son cuestionadas y pueden ser descontinuadas.",
+    "El valor está en el ojo del observador: no basta entregar valor, hay que lograr que se perciba. Cada cliente lo ve según sus dolores y necesidades, y sus expectativas evolucionan con su madurez; el valor puede ser tangible o intangible y ambos se miden. La madurez del cliente afecta cuánto aprecia a la PMO, como ilustra la analogía del adulto y el niño frente a un Ferrari real y uno de juguete."
+  ],
+  "puntos_clave": [
+    "La PMO puede verse como proveedora de servicios internos cuyos clientes son directores de proyecto, ejecutivos, equipos y otros interesados.",
+    "Pasar de enfoque de procesos a enfoque de servicios implica cambiar de medir cumplimiento a medir valor y satisfacción.",
+    "Nueve rasgos de la PMO con mentalidad de servicio.",
+    "Cuatro valores y 12 principios ágiles se reinterpretan para la PMO.",
+    "La agilidad en la PMO es una cuestión de comportamiento y mentalidad, no de usar métodos ágiles.",
+    "Una PMO ágil elige o combina enfoques predictivo, ágil e híbrido según contexto, complejidad e incertidumbre.",
+    "Agilidad no significa abandonar estructura o gobernanza: busca equilibrio entre flexibilidad y control.",
+    "El valor monetario de la PMO es difícil de demostrar y la investigación académica fue inconclusa.",
+    "La percepción de valor (subjetiva) es crítica para la supervivencia de la PMO.",
+    "El valor puede ser tangible (ahorros, ingresos, eficiencia) o intangible (comunicación, satisfacción, colaboración).",
+    "La madurez del cliente influye en cuánto valora a la PMO."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Beneficios de adoptar el enfoque de proveedor de servicios",
+      "nombre_en": "Benefits of the service-provider approach",
+      "pagina": 46,
+      "nota": "Cinco beneficios.",
+      "items": [
+        { "es": "Alineación con metas y estrategias", "en": "Align more closely with organizational goals", "detalle": "La PMO se acerca más a lo que la organización busca lograr." },
+        { "es": "Mayor capacidad de respuesta", "en": "Enhance responsiveness", "detalle": "Responde mejor a necesidades cambiantes de proyectos y del negocio." },
+        { "es": "Mejor satisfacción y compromiso de interesados", "en": "Improve stakeholder satisfaction and engagement", "detalle": "Los interesados se sienten atendidos y se involucran más." },
+        { "es": "Valor claro y medible", "en": "Demonstrate measurable value", "detalle": "Permite mostrar con claridad lo que aporta." },
+        { "es": "Cultura de mejora continua e innovación", "en": "Foster continuous improvement and innovation", "detalle": "Impulsa la innovación en las prácticas de gestión de proyectos." }
+      ]
+    },
+    {
+      "nombre_es": "PMO tradicional frente a PMO orientada a servicios",
+      "nombre_en": "Traditional, Process-Focused PMO Versus a Modern, Service-Oriented PMO (Table 5-1)",
+      "pagina": 47,
+      "nota": "Ocho pares (el último es de medición del éxito). Regla de memoria: de reglas a resultados, del producto al cliente.",
+      "items": [
+        { "es": "Imposición de estándares frente a entrega de valor", "en": "Standards enforcement vs. Value delivery", "detalle": "La tradicional solo hace cumplir estándares, procesos y metodologías; la orientada a servicios prioriza entregar valor a los clientes internos." },
+        { "es": "Centrada en procesos frente a centrada en el cliente", "en": "Process-centric vs. Customer-centric", "detalle": "La primera enfatiza el apego a procesos establecidos; la segunda pone las necesidades del cliente al frente." },
+        { "es": "Prácticas uniformes frente a adaptación flexible", "en": "Uniform practices vs. Flexible adaptation", "detalle": "La primera mantiene prácticas iguales para todos; la segunda conserva los estándares necesarios pero adapta las prácticas a las necesidades de cada proyecto." },
+        { "es": "Enfoque reactivo frente a proactivo", "en": "Reactive approach vs. Proactive approach", "detalle": "La primera responde cuando surgen los problemas; la segunda se involucra y ofrece apoyo y guía antes de que ocurran." },
+        { "es": "Enfocada en productos frente a enfocada en resultados", "en": "Output-focused vs. Outcome-focused", "detalle": "La primera se concentra en generar y distribuir informes de estado y métricas; la segunda ofrece un conjunto claro de servicios para lograr los resultados que espera el cliente." },
+        { "es": "Un mismo enfoque para todo frente a enfoques a la medida", "en": "One-size-fits-all approach vs. Tailored approaches", "detalle": "La primera aplica lo mismo a todos los proyectos; la segunda reconoce que proyectos y áreas necesitan enfoques diferentes." },
+        { "es": "Estructura rígida frente a adaptación ágil", "en": "Rigid structure vs. Agile adaptation", "detalle": "La primera se adapta con lentitud al cambio; la segunda se adapta con rapidez a las necesidades cambiantes." },
+        { "es": "Cumplimiento de procesos frente a valor para el cliente", "en": "Process compliance vs. Value for the customer", "detalle": "La primera mide el éxito por cumplimiento de procesos; la segunda mide eficacia, satisfacción y valor entregado." }
+      ]
+    },
+    {
+      "nombre_es": "Características de una PMO con mentalidad de proveedor de servicios",
+      "nombre_en": "Characteristics of a service-provider PMO",
+      "pagina": 47,
+      "nota": "Nueve rasgos. Idea para recordarlos: cliente, valor, experiencia, catálogo, escala, proactividad, relaciones, métricas y mejora.",
+      "items": [
+        { "es": "Foco en el cliente", "en": "Customer focus", "detalle": "Entender y cubrir las necesidades de los clientes internos y ponerlos al frente de todas las operaciones." },
+        { "es": "Entrega de valor", "en": "Value delivery", "detalle": "Meta principal; el éxito se mide por satisfacción del cliente y valor entregado, no solo por resultados de proyecto o apego a procesos." },
+        { "es": "Experiencia especializada", "en": "Specialized expertise", "detalle": "El conocimiento en gestión de proyectos se ofrece como servicio a distintas áreas." },
+        { "es": "Catálogo de servicios", "en": "Service offerings", "detalle": "Un catálogo claro de servicios para los clientes internos, como el de un proveedor externo." },
+        { "es": "Escalabilidad", "en": "Scalability", "detalle": "Ajustar los servicios según la necesidad: más apoyo para proyectos prioritarios o menos para áreas maduras." },
+        { "es": "Compromiso proactivo", "en": "Proactive engagement", "detalle": "Acercarse a los clientes para entender sus necesidades y ofrecer soluciones, en vez de solo reaccionar a pedidos." },
+        { "es": "Gestión de relaciones", "en": "Relationship management", "detalle": "Construir y mantener relaciones sólidas con los clientes." },
+        { "es": "Métricas de desempeño", "en": "Performance metrics", "detalle": "Medir y reportar el propio desempeño para demostrar valor." },
+        { "es": "Mejora continua", "en": "Continuous improvement", "detalle": "Refinar y adaptar los servicios con base en retroalimentación y cambios de la organización." }
+      ]
+    },
+    {
+      "nombre_es": "Los cuatro valores del Manifiesto Ágil aplicados a la PMO",
+      "nombre_en": "Agile Manifesto values applied to the PMO",
+      "pagina": 49,
+      "nota": "Formulación adaptada para la PMO; difiere de los cuatro valores originales para software.",
+      "items": [
+        { "es": "Personas y relaciones sobre procesos rígidos", "en": "People and relationships over rigid processes", "detalle": "Pasar de imponer procesos a fomentar colaboración y comunicación; por ejemplo, estructuras de trabajo flexibles y colaboración entre áreas." },
+        { "es": "Entregar servicios valiosos sobre planificar en exceso", "en": "Delivering valuable services over extensive planning", "detalle": "Valor tangible sin retrasos por exceso de planes o documentos; planes iterativos revisados con retroalimentación y entregas incrementales." },
+        { "es": "Cercanía con el cliente sobre acuerdos de servicio estrictos", "en": "Close customer engagement over strict service-level agreements", "detalle": "Más allá de acuerdos rígidos, buscar alianzas genuinas: pedir retroalimentación, cocrear soluciones y mantener diálogo." },
+        { "es": "Flexibilidad y adaptabilidad sobre apego rígido a los planes", "en": "Flexibility and adaptability over rigid adherence to plans", "detalle": "Capacidad de girar rápido cuando cambian las circunstancias; servicios flexibles y capacidad de respuesta rápida." }
+      ]
+    },
+    {
+      "nombre_es": "Los 12 principios ágiles adaptados a la PMO",
+      "nombre_en": "The 12 Agile Manifesto principles adapted to a PMO context",
+      "pagina": 50,
+      "nota": "Resumidos en orden del libro; los verbos clave son satisfacer, abrazar el cambio, entregar incrementalmente, colaborar, equipos motivados, comunicar, medir valor, ritmo sostenible, mejorar, simplicidad, autoorganización y autoevaluación.",
+      "items": [
+        { "es": "Principio 1", "en": "Satisfy the organization", "detalle": "Máxima prioridad: satisfacer a la organización entregando de forma temprana y continua servicios valiosos y adaptables." },
+        { "es": "Principio 2", "en": "Embrace changing priorities", "detalle": "Aceptar cambios en prioridades y necesidades incluso tarde, y aprovecharlos para aumentar valor y flexibilidad estratégica." },
+        { "es": "Principio 3", "en": "Deliver incrementally", "detalle": "Entregar servicios y mejoras de forma incremental (de actualizaciones semanales a mejoras mensuales) con ciclos cortos para obtener retroalimentación rápida." },
+        { "es": "Principio 4", "en": "Daily collaboration", "detalle": "Colaborar a diario entre el equipo de la PMO y los clientes, rompiendo silos." },
+        { "es": "Principio 5", "en": "Motivated, cross-functional teams", "detalle": "Construir servicios en torno a equipos motivados y multifuncionales, con recursos, autonomía y apoyo." },
+        { "es": "Principio 6", "en": "Direct communication", "detalle": "Priorizar la comunicación directa y en tiempo real, presencial o virtual, sobre la documentación." },
+        { "es": "Principio 7", "en": "Measure success by value", "detalle": "Medir el éxito sobre todo por el valor tangible entregado, con métricas basadas en resultados." },
+        { "es": "Principio 8", "en": "Sustainable pace", "detalle": "Operaciones sostenibles: carga equilibrada, aprendizaje continuo y procesos adaptables, evitando el agotamiento." },
+        { "es": "Principio 9", "en": "Technical excellence", "detalle": "Mejorar continuamente servicios mediante excelencia técnica, optimización de procesos e innovación; actualizar herramientas, metodologías y competencias." },
+        { "es": "Principio 10", "en": "Simplicity", "detalle": "Simplificar: enfocarse en servicios de alto valor y eliminar complejidad innecesaria." },
+        { "es": "Principio 11", "en": "Self-organizing teams", "detalle": "Dar autonomía a equipos autoorganizados dentro de la PMO para diseñar y evolucionar servicios y prácticas." },
+        { "es": "Principio 12", "en": "Regular reflection", "detalle": "A intervalos regulares, hacer autoevaluaciones de eficacia, relevancia y alineación, y refinar estrategias, servicios y prácticas." }
+      ]
+    },
+    {
+      "nombre_es": "Pasos y consideraciones para implementar agilidad en la PMO",
+      "nombre_en": "Implementing agility in PMO practice",
+      "pagina": 52,
+      "nota": "Once elementos; el primero es la base (mentalidad) y el último el catalizador (innovación).",
+      "items": [
+        { "es": "Desarrollar una mentalidad adaptativa", "en": "Develop an adaptive mindset", "detalle": "Base de la PMO ágil: abrazar el cambio, valorar la flexibilidad y priorizar la mejora continua." },
+        { "es": "Crear una estructura receptiva", "en": "Create a responsive structure", "detalle": "Estructura que apoye la agilidad y las decisiones rápidas." },
+        { "es": "Implementar prácticas centradas en el cliente", "en": "Implement customer-centric practices", "detalle": "El cliente en el centro de las operaciones." },
+        { "es": "Desarrollar servicios flexibles", "en": "Develop flexible service offerings", "detalle": "Adaptar rápido los servicios a necesidades cambiantes." },
+        { "es": "Adoptar decisiones basadas en datos", "en": "Embrace data-driven decision-making", "detalle": "Usar datos para decidir de forma informada y ágil." },
+        { "es": "Promover la gestión descentralizada", "en": "Promote decentralized management", "detalle": "Gestión compartida con equipos de proyecto y producto, que decidan y se adapten rápido." },
+        { "es": "Evaluar y navegar la complejidad", "en": "Evaluate and navigate complexity", "detalle": "Evaluar y gestionar continuamente la complejidad para que enfoques y planes permitan navegar el ciclo de vida." },
+        { "es": "Fomentar el liderazgo adaptativo", "en": "Foster adaptive leadership", "detalle": "Los líderes de PMO impulsan y sostienen la agilidad." },
+        { "es": "Mejorar la comunicación transparente", "en": "Enhance transparent communication", "detalle": "Comunicación abierta y clara." },
+        { "es": "Mejorar la colaboración y el intercambio de conocimiento", "en": "Enhance collaboration and knowledge sharing", "detalle": "La agilidad crece con colaboración eficaz y rápida difusión del conocimiento." },
+        { "es": "Fomentar la innovación", "en": "Foster innovation", "detalle": "La PMO como catalizador de innovación." }
+      ]
+    },
+    {
+      "nombre_es": "Tipos de valor entregado por la PMO",
+      "nombre_en": "Tangible and intangible value",
+      "pagina": 54,
+      "nota": "Ambos se pueden medir y ambos son críticos.",
+      "items": [
+        { "es": "Valor tangible", "en": "Tangible value", "detalle": "Ahorros de costos, aumento de ingresos y ganancias de eficiencia." },
+        { "es": "Valor intangible", "en": "Intangible value", "detalle": "Mejor comunicación, satisfacción de interesados y mayor colaboración." }
+      ]
+    },
+    {
+      "nombre_es": "Factores que dificultan demostrar el valor de la PMO",
+      "nombre_en": "Variables affecting PMO impact",
+      "pagina": 53,
+      "nota": "Explican por qué no hay un modelo universal para medir el impacto de la PMO.",
+      "items": [
+        { "es": "Cultura de la organización", "en": "Organizational culture", "detalle": "Condiciona cómo se recibe y aprovecha la PMO." },
+        { "es": "Madurez en gestión de proyectos", "en": "Project management maturity", "detalle": "Afecta la capacidad de entender el aporte." },
+        { "es": "Patrocinio ejecutivo", "en": "Executive sponsorship", "detalle": "Influye en el respaldo y los recursos." },
+        { "es": "Necesidades específicas y diseño de la PMO", "en": "Specific needs and how the PMO was set up", "detalle": "La variable más importante: qué necesita cada organización y cómo se configuró la PMO para atenderlo." }
+      ]
+    }
+  ],
+  "terminos": [
+    { "es": "Proveedor de servicios", "en": "Service provider", "definicion": "Individuo, equipo u organización que ofrece servicios especializados para necesidades específicas de sus clientes, con beneficios sobre todo intangibles y bajo acuerdos de servicio definidos." },
+    { "es": "PMO impulsada por agilidad", "en": "Agility-driven PMO", "definicion": "PMO definida por cómo opera y se adapta a las necesidades de clientes y de la organización, no por los servicios o métodos que ofrece." },
+    { "es": "Percepción de valor del cliente", "en": "Customer perception of value", "definicion": "Evaluación subjetiva que hace el cliente de los beneficios que recibe frente a los costos o sacrificios; refleja si sus expectativas fueron cumplidas." },
+    { "es": "Viaje de generación de valor", "en": "Value journey", "definicion": "Idea de que las expectativas de cada cliente evolucionan con su madurez, por lo que la PMO construye una trayectoria de valor para cada uno." },
+    { "es": "Enfoque híbrido", "en": "Hybrid approach", "definicion": "Combinación de elementos predictivos y ágiles según la incertidumbre y complejidad del contexto." },
+    { "es": "Acuerdo de nivel de servicio", "en": "Service-level agreement (SLA)", "definicion": "Acuerdo definido entre proveedor y cliente sobre el servicio que se prestará; en la PMO ágil se complementa con una relación cercana." }
+  ],
+  "trampas": [
+    "Creer que ser ágil es usar herramientas o servicios ágiles: la agilidad es mentalidad y comportamiento, y una PMO puede ser ágil sin ofrecer servicios ágiles.",
+    "Pensar que agilidad significa abandonar toda estructura o gobernanza: se busca equilibrio entre flexibilidad y control.",
+    "Creer que la calidad técnica garantiza la continuidad de la PMO: si los clientes no perciben el valor, la PMO es cuestionada.",
+    "Asumir que el valor se mide solo en dinero: también hay valor intangible medible.",
+    "Confundir cliente y otros interesados: no todos los interesados son clientes (se profundiza en el capítulo siguiente)."
+  ],
+  "reflexion": [
+    "¿Qué rasgos de la PMO tradicional (por ejemplo, enfoque reactivo o medición por cumplimiento) detectas en tu entidad?",
+    "¿Cómo percibe tu alta dirección el valor de la oficina que gestiona proyectos de inversión? ¿Qué evidencia usa?",
+    "¿Qué servicio podrías adaptar de forma más flexible según la madurez de cada área, como hospitales o gerencias?",
+    "¿Qué mezcla de enfoques (predictivo, ágil, híbrido) correspondería a proyectos de obras civiles y a proyectos de sistemas en una entidad de salud?"
+  ],
+  "tarjetas": [
+    { "frente": "¿Qué es un proveedor de servicios según la guía?", "reverso": "Entidad (persona, equipo u organización) que ofrece servicios especializados para necesidades de sus clientes, con beneficios intangibles y bajo acuerdos definidos." },
+    { "frente": "¿Cuáles son los cinco beneficios de la mentalidad de proveedor de servicios?", "reverso": "Alinearse con metas, responder mejor al cambio, mejorar satisfacción de interesados, demostrar valor medible y fomentar mejora continua e innovación." },
+    { "frente": "PMO tradicional vs. orientada a servicios: ¿cómo mide el éxito cada una?", "reverso": "La tradicional por cumplimiento de procesos; la orientada a servicios por eficacia, satisfacción del cliente y valor entregado." },
+    { "frente": "Tabla 5-1: ¿reactiva o proactiva?", "reverso": "La tradicional es reactiva; la orientada a servicios es proactiva y apoya antes de que surjan los problemas." },
+    { "frente": "Tabla 5-1: ¿productos o resultados?", "reverso": "La tradicional se enfoca en productos (informes de estado); la orientada a servicios en resultados esperados por el cliente." },
+    { "frente": "¿Cuáles son los nueve rasgos de una PMO con mentalidad de servicio?", "reverso": "Foco en el cliente, entrega de valor, experiencia especializada, catálogo de servicios, escalabilidad, compromiso proactivo, gestión de relaciones, métricas de desempeño y mejora continua." },
+    { "frente": "¿Cuáles son los cuatro valores ágiles aplicados a la PMO?", "reverso": "Personas y relaciones sobre procesos rígidos; servicios valiosos sobre planificación extensa; cercanía con el cliente sobre acuerdos estrictos; flexibilidad sobre apego a planes." },
+    { "frente": "¿Cuántos principios ágiles se adaptan a la PMO?", "reverso": "Doce." },
+    { "frente": "Principio 7 de la PMO ágil", "reverso": "Medir el éxito sobre todo por el valor tangible entregado, con métricas basadas en resultados." },
+    { "frente": "¿Qué define a una PMO impulsada por agilidad?", "reverso": "Cómo opera y se adapta, no los servicios que ofrece; puede ser ágil sin usar herramientas ágiles." },
+    { "frente": "¿Cuándo conviene un enfoque predictivo, ágil o híbrido?", "reverso": "Según el contexto: la PMO evalúa incertidumbre y complejidad y elige o combina; por ejemplo, predictivo en grandes obras de capital con baja incertidumbre." },
+    { "frente": "¿Cuántos pasos de implementación de agilidad se listan?", "reverso": "Once, desde la mentalidad adaptativa hasta fomentar la innovación." },
+    { "frente": "¿Por qué es difícil demostrar el valor de una PMO?", "reverso": "Muchos beneficios son intangibles, la investigación fue inconclusa y hay muchas variables: cultura, madurez, patrocinio y necesidades y diseño." },
+    { "frente": "¿Qué significa «el valor está en el ojo del observador»?", "reverso": "El éxito de la PMO depende de cómo los clientes perciben el valor, no solo de su entrega objetiva." },
+    { "frente": "¿Qué ilustra la analogía del Ferrari?", "reverso": "Que la madurez del cliente afecta cuánto aprecia el valor: un adulto elige el auto real y un niño el de juguete; algunos ejecutivos poco maduros no ven el valor estratégico de la PMO." }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Una PMO responde con informes cuando surgen problemas, aplica las mismas plantillas a todos los proyectos y mide el éxito por cumplimiento de procesos. ¿Cómo se clasifica según la Tabla 5-1?",
+      "opciones": [
+        "Como PMO orientada a servicios en madurez inicial.",
+        "Como PMO ágil.",
+        "Como PMO tradicional centrada en procesos.",
+        "Como PMO estratégica."
+      ],
+      "correcta": 2,
+      "explicacion": "Reactiva, uniforme y medida por cumplimiento son rasgos de la PMO tradicional centrada en procesos. La orientada a servicios es proactiva, a la medida y mide valor.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Una PMO usa solo métodos predictivos para obras de construcción, ágiles para sistemas y un enfoque híbrido para desarrollo de producto. ¿Qué concluye la guía sobre su agilidad?",
+      "opciones": [
+        "Es poco ágil porque usa métodos predictivos.",
+        "Es ágil si elige y adapta los enfoques según el contexto y el valor que entrega.",
+        "Solo es ágil en los proyectos de sistemas.",
+        "No es ágil porque combina enfoques."
+      ],
+      "correcta": 1,
+      "explicacion": "La agilidad está en cómo la PMO selecciona y cambia entre enfoques según el contexto, no en los métodos que use. Combinar enfoques es justo lo esperado en entornos variados.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Una PMO técnicamente impecable es cuestionada por la dirección, que no ve su aporte. ¿Qué explicación ofrece el capítulo?",
+      "opciones": [
+        "Falta de herramientas de software.",
+        "Excesiva flexibilidad de la PMO.",
+        "Demasiados servicios en el catálogo.",
+        "No genera valor percibido para sus clientes, que es crítico para su continuidad."
+      ],
+      "correcta": 3,
+      "explicacion": "Las PMO que no generan consistentemente valor percibido están en riesgo aunque su calidad técnica sea alta. Las demás opciones no aparecen como la causa principal.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "¿Cuál es la lectura correcta del valor ágil «cercanía con el cliente sobre acuerdos de servicio estrictos» aplicado a la PMO?",
+      "opciones": [
+        "Eliminar todos los acuerdos de servicio.",
+        "Ir más allá de acuerdos rígidos: pedir retroalimentación, cocrear soluciones y mantener diálogo permanente.",
+        "Ignorar las expectativas del cliente.",
+        "Reducir la comunicación para ahorrar tiempo."
+      ],
+      "correcta": 1,
+      "explicacion": "El valor no suprime los acuerdos sino que prioriza una relación de colaboración genuina; las otras opciones lo contradicen.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "¿Cuál de los siguientes NO es uno de los pasos o consideraciones para implementar agilidad en la PMO?",
+      "opciones": [
+        "Adoptar decisiones basadas en datos.",
+        "Promover la gestión descentralizada.",
+        "Eliminar todas las estructuras de gobernanza.",
+        "Fomentar el liderazgo adaptativo."
+      ],
+      "correcta": 2,
+      "explicacion": "Eliminar la gobernanza no figura entre los pasos; el capítulo aclara que agilidad no es abandonar la estructura sino equilibrar flexibilidad y control.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Un ejecutivo con mucha experiencia en su negocio se interesa solo por temas tácticos de gestión de proyectos y no valora el aporte estratégico de la PMO. ¿Qué factor del capítulo ayuda a explicarlo?",
+      "opciones": [
+        "La madurez del cliente influye en su percepción del valor.",
+        "La PMO no tiene catálogo de servicios.",
+        "Las PMO no pueden tener clientes internos.",
+        "El valor intangible no existe."
+      ],
+      "correcta": 0,
+      "explicacion": "La analogía del Ferrari muestra que una menor madurez en gestión de proyectos puede impedir apreciar el valor estratégico aunque se entregue.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Cuál de estas es un ejemplo de valor intangible de la PMO?",
+      "opciones": [
+        "Ahorro de costos.",
+        "Aumento de ingresos.",
+        "Ganancias de eficiencia.",
+        "Mayor colaboración entre áreas."
+      ],
+      "correcta": 3,
+      "explicacion": "Mejor comunicación, satisfacción de interesados y colaboración son valores intangibles; ahorros, ingresos y eficiencia son tangibles.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "¿Por qué los estudios académicos no han logrado demostrar un impacto monetario universal de la PMO?",
+      "opciones": [
+        "Porque la PMO no genera ningún valor medible.",
+        "Porque solo existe valor intangible.",
+        "Porque hay muchas variables (cultura, madurez, patrocinio, necesidades y diseño) que moldean el impacto, y no hay un modelo universal.",
+        "Porque las PMO siempre generan pérdidas."
+      ],
+      "correcta": 2,
+      "explicacion": "El texto atribuye los resultados inconclusos a la multiplicidad de variables. No afirma que no haya valor ni que sea solo intangible.",
+      "nivel": "comprender"
+    }
+  ]
+}

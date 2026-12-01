@@ -1,0 +1,137 @@
+{
+  "id": "c09",
+  "numero": 9,
+  "parte": 2,
+  "titulo_es": "Visión general del marco",
+  "titulo_en": "Framework Overview",
+  "paginas": "101-106",
+  "idea_central": "El marco PMO Value Ring™ reorienta la PMO desde la supervisión táctica hacia la generación de valor, con el cliente de la PMO en el centro y cinco elementos que la sostienen.",
+  "por_que_importa": "Muchas PMO son vistas como controladoras de procesos y pierden relevancia. Este capítulo presenta el marco que permite diseñar, operar y mejorar una PMO medida por el valor que entrega, no por el cumplimiento de procedimientos. Además evita copiar un modelo único de «PMO ideal».",
+  "resumen": [
+    "El PMO Value Ring™ se presenta como un cambio de paradigma: en vez de describir una PMO modelo, orienta a crear valor y a alinear cada proyecto con las metas estratégicas. Su meta principal es la generación de valor, que va más allá de terminar a tiempo y dentro del presupuesto: que cada cliente logre sus objetivos de proyecto y, con ello, aporte a la estrategia.",
+    "El marco se apoya en un enfoque flexible, transparente y centrado en el cliente, que empuja a la PMO a ser proactiva y no reactiva. También promueve la mejora continua y la adaptabilidad: evaluar y ajustar periódicamente procesos, metodologías e indicadores.",
+    "El énfasis en el cliente es lo más destacado. Poner las necesidades y expectativas de los clientes de la PMO por delante mejora la relevancia de los servicios, la satisfacción, la confianza y la credibilidad en todos los niveles; se contrasta con modelos tradicionales que priorizan procesos sobre personas.",
+    "Según la figura 9-1, el marco incluye cinco elementos: el cliente de la PMO (al centro), los elementos base organizacionales, los componentes estructurales de la PMO, el ciclo de experiencia del cliente de la PMO y el volante (flywheel) generador de valor. Cada uno se desarrolla en los capítulos 10 a 13.",
+    "El capítulo rechaza el modelo único. Los enfoques de la literatura se tratan como fuente de inspiración, no como recetas. El marco funciona como un «puente»: no dice qué debe ser una PMO, sino cómo crearla según su contexto. Por eso dos empresas tecnológicas pueden terminar con PMO muy distintas, según etapa de crecimiento, mercado, cultura y prioridades.",
+    "Una PMO diseñada con este marco es más flexible y evoluciona junto con la organización. La variabilidad entre PMO se considera un factor de éxito y no una desviación de un estándar."
+  ],
+  "puntos_clave": [
+    "El marco busca pasar de PMO táctica y operativa a socio estratégico que genera valor.",
+    "El objetivo principal del marco es la generación de valor, no solo cumplir plazo y presupuesto.",
+    "El corazón del marco es la alineación entre proyectos y metas estratégicas.",
+    "El cliente de la PMO está al centro de la figura 9-1 y es la referencia para estrategias, objetivos y operación.",
+    "Tiene cinco elementos: cliente, elementos base, componentes estructurales, ciclo de experiencia y volante.",
+    "No propone una PMO ideal universal; la diversidad entre PMO se ve como factor crítico de éxito.",
+    "Las propuestas de la literatura son inspiración adaptable; el marco guía cómo crear la PMO, no qué debe ser.",
+    "Incluye una cultura de mejora continua y adaptabilidad como parte de su ADN."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Los cinco elementos clave del marco PMO Value Ring™",
+      "nombre_en": "Five key elements of the PMO Value Ring™ framework",
+      "pagina": 102,
+      "nota": "Del centro hacia afuera: cliente, contexto (base), estructura, experiencia (ciclo) y el motor que la desglosa (volante).",
+      "items": [
+        { "es": "Cliente de la PMO", "en": "PMO customer", "detalle": "Está en el centro y es el punto de referencia para definir estrategias, objetivos y operación. Ser socio real de los clientes clave genera valor para ellos y para la organización." },
+        { "es": "Elementos base organizacionales", "en": "Organizational baseline elements", "detalle": "Componentes fundacionales: estrategia, cultura y madurez, estructura y perfil de industria. Forman el telón de fondo que permite personalizar el enfoque." },
+        { "es": "Componentes estructurales de la PMO", "en": "PMO structural components", "detalle": "Los pilares sobre los que se construye la PMO: mandato, estrategia y gobernanza. Definen objetivos, alcance, responsabilidades, autoridad y visión evolutiva." },
+        { "es": "Ciclo de experiencia del cliente de la PMO", "en": "PMO customer experience cycle", "detalle": "Cinco etapas (exploración, diseño, despliegue, mejora y realización) iterativas que responden a necesidades y comentarios cambiantes; une a clientes y PMO." },
+        { "es": "Volante generador de valor de la PMO", "en": "Value-generating PMO flywheel", "detalle": "Desglosa el ciclo de experiencia en pasos accionables y muestra que cada vuelta crea impulso para los éxitos siguientes." }
+      ]
+    },
+    {
+      "nombre_es": "Cualidades que fortalecen el marco",
+      "nombre_en": "Framework characteristics (interpretación del texto)",
+      "pagina": 101,
+      "nota": "El libro no las numera como lista; las agrupo desde la descripción del marco.",
+      "items": [
+        { "es": "Flexible", "en": "Flexible", "detalle": "Se adapta a cada organización en vez de imponer un modelo." },
+        { "es": "Transparente", "en": "Transparent", "detalle": "Ayuda a mostrar a la organización el valor de la PMO con beneficios medibles." },
+        { "es": "Centrado en el cliente", "en": "Customer-centric", "detalle": "Pone necesidades y expectativas de los clientes antes que los procesos." },
+        { "es": "Proactivo", "en": "Proactive", "detalle": "Se aparta de la postura reactiva tradicional de las PMO." }
+      ]
+    }
+  ],
+  "terminos": [
+    { "es": "Marco PMO Value Ring™", "en": "PMO Value Ring™ framework", "definicion": "Modelo integral para crear y operar PMO orientadas al valor y al cliente, que guía el cómo construir la PMO en lugar de prescribir un tipo ideal." },
+    { "es": "Generación de valor", "en": "Value generation", "definicion": "Meta primaria del marco: que cada cliente logre sus objetivos de proyecto y así contribuya a las metas estratégicas, más allá de plazo y presupuesto." },
+    { "es": "PMO ideal universal", "en": "Ideal PMO", "definicion": "Idea de un modelo único como referencia para todos; el marco la rechaza y trata la variedad como parte del éxito." },
+    { "es": "Puente", "en": "Bridge", "definicion": "Metáfora con la que el libro describe al marco: une perspectivas diversas y permite diseñar soluciones propias." },
+    { "es": "Alineación estratégica", "en": "Strategic alignment", "definicion": "Relación simbiótica en la que los resultados de los proyectos alimentan directamente los logros estratégicos de la organización." }
+  ],
+  "trampas": [
+    "Creer que el marco define una PMO tipo que todos deben copiar: justamente lo evita.",
+    "Pensar que valor es solo entregar a tiempo y dentro del presupuesto; el libro dice que va más allá.",
+    "Confundir los cinco elementos del marco con las cinco etapas del ciclo de experiencia (exploración, diseño, despliegue, mejora y realización).",
+    "Creer que alinear con la estrategia es solo mapear proyectos a metas, cuando se trata de una relación en la que los resultados nutren la estrategia."
+  ],
+  "reflexion": [
+    "¿Los clientes de tu PMO o unidad de proyectos la perciben como controladora de procesos o como socio estratégico? ¿Qué evidencia tienes?",
+    "¿Qué proyectos de tu organización no tienen una conexión clara con una meta estratégica y qué haría la PMO al respecto?",
+    "¿Qué modelo de PMO de la literatura te inspira, y qué adaptarías a tu contexto en lugar de copiarlo?"
+  ],
+  "tarjetas": [
+    { "frente": "¿Cuál es la meta principal del PMO Value Ring™?", "reverso": "La generación de valor: que cada cliente logre sus objetivos de proyecto y así contribuya a la estrategia de la organización." },
+    { "frente": "¿Cuáles son los cinco elementos clave del marco?", "reverso": "Cliente de la PMO, elementos base organizacionales, componentes estructurales de la PMO, ciclo de experiencia del cliente y volante generador de valor." },
+    { "frente": "¿Qué ocupa el centro de la figura 9-1?", "reverso": "El cliente de la PMO (PMO customer)." },
+    { "frente": "¿Qué hace el marco frente a la idea de PMO ideal?", "reverso": "La rechaza: considera la variabilidad entre PMO como factor de éxito y usa los modelos de la literatura solo como inspiración." },
+    { "frente": "¿Qué metáfora usa el libro para describir el marco?", "reverso": "Un puente: guía cómo crear la PMO y conecta perspectivas diversas." },
+    { "frente": "¿Qué cambio de rol propone el marco?", "reverso": "De supervisora táctica y operativa a socio estratégico y creadora de valor." },
+    { "frente": "¿Qué son los elementos base organizacionales?", "reverso": "Estrategia, cultura y madurez, estructura y perfil de industria: el telón de fondo que personaliza la PMO." },
+    { "frente": "¿Cuáles son los tres componentes estructurales de la PMO?", "reverso": "Mandato, estrategia y gobernanza." },
+    { "frente": "¿Qué función cumple el ciclo de experiencia del cliente?", "reverso": "Es un ciclo iterativo que responde a necesidades y comentarios cambiantes y actúa como agente de unión entre clientes y PMO." },
+    { "frente": "¿Qué hace el volante (flywheel) respecto del ciclo?", "reverso": "Lo desglosa en pasos accionables y muestra que cada vuelta crea impulso para éxitos futuros." },
+    { "frente": "¿Por qué dos PMO del mismo sector pueden ser muy distintas?", "reverso": "Por su etapa de crecimiento, posición de mercado, cultura y prioridades estratégicas." }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Un nuevo director quiere copiar la PMO de un competidor porque «es el modelo ideal del sector». ¿Qué postura del PMO Value Ring™ contradice esa idea?",
+      "opciones": ["Los modelos de la literatura son prescripciones obligatorias que deben seguirse", "La PMO exitosa varía entre organizaciones y esa diversidad es factor de éxito", "Solo las PMO empresariales deben personalizarse", "El marco solo aplica a PMO tecnológicas"],
+      "correcta": 1,
+      "explicacion": "El marco no impone un tipo universal; trata los modelos como inspiración y la variabilidad como factor crítico de éxito. Las otras opciones contradicen ese planteamiento.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Qué elemento está en el centro de la figura 9-1?",
+      "opciones": ["La estrategia organizacional", "El volante de valor", "El cliente de la PMO", "El mandato de la PMO"],
+      "correcta": 2,
+      "explicacion": "El cliente de la PMO es el punto de referencia para estrategias, objetivos y operación. Los otros elementos lo rodean.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una PMO cumple plazos y presupuestos, pero sus clientes no logran sus objetivos de proyecto. Según el marco, ¿qué ocurre?",
+      "opciones": ["Está generando valor, pues cumplió plazo y costo", "No cumple la meta primaria del marco, que es la generación de valor", "El problema es solo de la gobernanza de portafolio", "Debe reducir sus servicios"],
+      "correcta": 1,
+      "explicacion": "La generación de valor va más allá de plazo y presupuesto: exige que cada cliente alcance sus objetivos y así aporte a la estrategia.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Cuál de las siguientes opciones NO es uno de los cinco elementos clave del marco?",
+      "opciones": ["Volante generador de valor", "Componentes estructurales de la PMO", "Catálogo de servicios de la PMO", "Ciclo de experiencia del cliente"],
+      "correcta": 2,
+      "explicacion": "El catálogo de servicios es una herramienta de la Parte 1 y 3, no uno de los cinco elementos de la figura 9-1.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "¿Cómo describe el libro la relación entre el volante y el ciclo de experiencia del cliente?",
+      "opciones": ["Son dos modelos independientes", "El volante desglosa el ciclo en pasos accionables", "El volante reemplaza al ciclo cuando la PMO madura", "El ciclo es una versión simplificada del volante para PMO pequeñas"],
+      "correcta": 1,
+      "explicacion": "El volante divide el ciclo en pasos accionables que destacan la continuidad de la generación de valor. No son independientes ni sustitutos.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "¿Por qué el texto describe al marco como un «puente»?",
+      "opciones": ["Porque une a la PMO con el área de finanzas", "Porque permite diseñar soluciones propias integrando perspectivas diversas", "Porque conecta la Parte 1 con los apéndices", "Porque reemplaza a los estándares del PMI"],
+      "correcta": 1,
+      "explicacion": "El marco guía cómo crear la PMO y ayuda a adaptar ideas de la literatura a cada contexto; no reemplaza modelos existentes.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "¿Qué actitud promueve el marco respecto de procesos, metodologías e indicadores de la PMO?",
+      "opciones": ["Mantenerlos estables para dar previsibilidad", "Evaluarlos y refinarlos con regularidad para seguir alineados", "Cambiarlos solo cuando cambia la dirección ejecutiva", "Delegar su revisión a auditoría externa"],
+      "correcta": 1,
+      "explicacion": "El marco promueve mejora continua y adaptabilidad mediante evaluación y ajuste periódicos.",
+      "nivel": "comprender"
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "id": "c11",
+  "numero": 11,
+  "parte": 2,
+  "titulo_es": "Los componentes estructurales de la PMO",
+  "titulo_en": "The PMO Structural Components",
+  "paginas": "115-126",
+  "idea_central": "Mandato, gobernanza y estrategia son los tres pilares que dan forma, dirección y propósito a la PMO, se refuerzan entre sí y se ajustan a los elementos base de la organización.",
+  "por_que_importa": "Sin mandato claro, gobernanza definida y estrategia viva, una PMO queda sin propósito, sin autoridad o sin rumbo. El capítulo da el contenido concreto del acta de constitución, de la gobernanza y del plan estratégico de una PMO, y explica cuándo revisarlos.",
+  "resumen": [
+    "Si los elementos base son el telón de fondo, los componentes estructurales dan vida a la PMO. Se llaman estructurales porque son los elementos esenciales sobre los que se construye. Son tres pilares: mandato, estrategia y gobernanza (figura 11-1). Cada uno está influido por los cuatro elementos base y debe alinearse con ellos.",
+    "El libro resume los tres con preguntas: el mandato es el «por qué» (propósito y justificación); la gobernanza es el «quién» y el «cuándo» (decisiones, roles, responsabilidades y rendición de cuentas); la estrategia es el «qué» y el «cómo» (plan de largo plazo para crecer y evolucionar). Se refuerzan mutuamente: el mandato da dirección, la estrategia impulsa la mejora y la gobernanza asegura alineación y cumplimiento.",
+    "La figura 11-2 (pilares fundamentales) muestra dos tipos de relación: cada elemento base influye en cada pilar, y los pilares se influyen entre sí. Por ejemplo, la estructura determina la autoridad y las líneas de reporte del mandato; la cultura y madurez moldea el grado de formalización de la gobernanza; el perfil de industria define qué debe abordar la estrategia a largo plazo.",
+    "El mandato responde por qué existe la PMO, qué valor debe entregar y quiénes son sus clientes principales. Se define en parte por el alcance de cobertura: PMO empresarial, departamental o divisional, y específica de programa o proyecto; también son comunes las estructuras híbridas. El acta de constitución de la PMO (PMO charter) formaliza el mandato con diez elementos preliminares que se validan en pasos posteriores del marco.",
+    "La gobernanza de la PMO trata de cómo se gestiona la PMO como entidad; es distinta de la gobernanza de portafolio, de programa y de proyecto. La PMO suele participar en esas últimas, pero su propia gobernanza asegura que tenga estructura y autoridad para hacerlo. Debe incluir diez elementos y crecer de forma gradual: empieza como propuesta simple basada en el acta y se detalla con el avance, para no añadir complejidad antes de tiempo.",
+    "La estrategia de la PMO es un plan dinámico a corto, mediano y largo plazo; indica el «qué», no el «cómo» detallado. Tiene doce componentes típicos. Debe revisarse con frecuencia (normalmente cada año, con participación de los clientes) y ante situaciones críticas, como reestructuraciones, cambios de portafolio o de entorno, avances tecnológicos y comentarios de clientes."
+  ],
+  "puntos_clave": [
+    "Los tres componentes estructurales son mandato, gobernanza y estrategia; son los pilares de una PMO bien estructurada.",
+    "Mandato = por qué; gobernanza = quién y cuándo; estrategia = qué y cómo.",
+    "Mandato fija la base, estrategia traza el camino futuro y gobernanza hace cumplir rendición de cuentas y control.",
+    "Cada pilar está influido por los cuatro elementos base y los pilares se influyen mutuamente (figura 11-2).",
+    "Hay tres niveles de alcance de cobertura: empresarial, departamental/divisional y de programa o proyecto; los híbridos son comunes.",
+    "El acta de la PMO formaliza el mandato con contenido preliminar de alto nivel que se valida después.",
+    "La gobernanza de la PMO no es lo mismo que la gobernanza de portafolio, programa o proyecto.",
+    "La gobernanza empieza simple y se hace más detallada con el tiempo, evitando complejidad prematura.",
+    "La estrategia se revisa al menos una vez al año y ante eventos críticos, con participación de clientes.",
+    "La estrategia tiene un lado interno (mapa de madurez y evolución) y uno externo (viaje de valor)."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Los tres componentes estructurales de la PMO",
+      "nombre_en": "PMO structural components",
+      "pagina": 116,
+      "nota": "Regla: mandato = POR QUÉ; gobernanza = QUIÉN y CUÁNDO; estrategia = QUÉ y CÓMO.",
+      "items": [
+        { "es": "Mandato de la PMO", "en": "PMO mandate", "detalle": "Define el por qué: propósito y justificación; alinea las actividades con los objetivos estratégicos y da razón de ser a la PMO." },
+        { "es": "Gobernanza de la PMO", "en": "PMO governance", "detalle": "Define el quién y el cuándo: procesos de decisión, roles, responsabilidades, rendición de cuentas, políticas, procedimientos y estándares." },
+        { "es": "Estrategia de la PMO", "en": "PMO strategy", "detalle": "Define el qué y el cómo: plan de largo plazo para crecer y evolucionar y seguir entregando valor, con acciones y mejoras concretas." }
+      ]
+    },
+    {
+      "nombre_es": "Funciones de cada pilar en conjunto",
+      "nombre_en": "How the three pillars work together",
+      "pagina": 117,
+      "items": [
+        { "es": "El mandato proporciona dirección", "en": "Mandate provides direction", "detalle": "Sienta la base sobre la que se construye la PMO." },
+        { "es": "La estrategia impulsa la mejora y la adaptación", "en": "Strategy drives continuous improvement and adaptation", "detalle": "Traza el camino de desarrollo futuro." },
+        { "es": "La gobernanza asegura alineación y cumplimiento", "en": "Governance ensures alignment and compliance", "detalle": "Aplica rendición de cuentas y control." }
+      ]
+    },
+    {
+      "nombre_es": "Pilares fundamentales de una PMO: influencias (figura 11-2)",
+      "nombre_en": "Fundamental Pillars of a PMO",
+      "pagina": 118,
+      "nota": "Es una matriz de influencias: cada elemento base influye en cada pilar (12 relaciones) y los pilares se influyen entre sí (6 relaciones, rotuladas A, B y C en la figura).",
+      "items": [
+        { "es": "Estrategia organizacional → Mandato", "en": "Organizational strategy → PMO mandate", "detalle": "Fija la dirección general y las expectativas sobre el rol de la PMO." },
+        { "es": "Estrategia organizacional → Estrategia de la PMO", "en": "Organizational strategy → PMO strategy", "detalle": "Orienta las metas de largo plazo y la evolución de la PMO para apoyar los objetivos estratégicos de la organización." },
+        { "es": "Estrategia organizacional → Gobernanza de la PMO", "en": "Organizational strategy → PMO governance", "detalle": "Establece los mecanismos de control para alinear la PMO con las metas más amplias." },
+        { "es": "Cultura y madurez → Mandato", "en": "Culture and maturity → PMO mandate", "detalle": "Moldea el nivel de autoridad y apoyo que recibe la PMO y cómo define su rol." },
+        { "es": "Cultura y madurez → Gobernanza", "en": "Culture and maturity → PMO governance", "detalle": "Determina el grado de formalización de los procesos y el rigor de decisión." },
+        { "es": "Cultura y madurez → Estrategia de la PMO", "en": "Culture and maturity → PMO strategy", "detalle": "Moldea la evolución de la PMO para entregar valor creciente a sus clientes." },
+        { "es": "Estructura organizacional → Mandato", "en": "Organizational structure → PMO mandate", "detalle": "Determina la autoridad, las líneas de reporte y las responsabilidades de la PMO." },
+        { "es": "Estructura organizacional → Gobernanza", "en": "Organizational structure → PMO governance", "detalle": "Moldea jerarquía, procesos de decisión y niveles requeridos de supervisión." },
+        { "es": "Estructura organizacional → Estrategia de la PMO", "en": "Organizational structure → PMO strategy", "detalle": "Define cómo la PMO interactúa con otros departamentos, asigna recursos y escala actividades según divisiones y funciones." },
+        { "es": "Perfil de industria → Mandato", "en": "Industry-specific profile → PMO mandate", "detalle": "Define necesidades, regulaciones y requisitos de negocio que la PMO debe atender." },
+        { "es": "Perfil de industria → Gobernanza", "en": "Industry-specific profile → PMO governance", "detalle": "Define supervisión y mecanismos de cumplimiento a medida para los estándares del sector." },
+        { "es": "Perfil de industria → Estrategia de la PMO", "en": "Industry-specific profile → PMO strategy", "detalle": "Establece cómo evoluciona la PMO para cumplir con tendencias y requisitos regulatorios del sector a largo plazo." },
+        { "es": "A: Mandato → Gobernanza", "en": "PMO mandate → PMO governance", "detalle": "Estructura y fija las reglas de gobernanza según el mandato." },
+        { "es": "B: Mandato → Estrategia", "en": "PMO mandate → PMO strategy", "detalle": "Define la dirección estratégica y el foco de la PMO." },
+        { "es": "C: Gobernanza → Estrategia", "en": "PMO governance → PMO strategy", "detalle": "Asegura que la estrategia se implemente según el mandato." },
+        { "es": "Estrategia → Mandato", "en": "PMO strategy → PMO mandate", "detalle": "Refina o amplía el mandato." },
+        { "es": "Gobernanza → Mandato", "en": "PMO governance → PMO mandate", "detalle": "Informa ajustes al mandato." },
+        { "es": "Estrategia → Gobernanza", "en": "PMO strategy → PMO governance", "detalle": "Una estrategia que evoluciona moldea cómo se adapta la gobernanza para apoyar el mandato." }
+      ]
+    },
+    {
+      "nombre_es": "Cinco áreas en que interviene el mandato",
+      "nombre_en": "Areas involved in the PMO mandate",
+      "pagina": 119,
+      "items": [
+        { "es": "Claridad de propósito", "en": "Clarity of purpose", "detalle": "Reduce la confusión sobre quién hace qué y los conflictos." },
+        { "es": "Definición de responsabilidades", "en": "Responsibility definitions", "detalle": "Fija límites de lo que la PMO puede hacer para evitar subutilización o extralimitación." },
+        { "es": "Alineación de grupos de interés", "en": "Stakeholder alignment", "detalle": "Asegura que todos entiendan el propósito y la propuesta de valor." },
+        { "es": "Alineación estratégica", "en": "Strategic alignment", "detalle": "Sincroniza actividades de la PMO con los objetivos estratégicos." },
+        { "es": "Referencia de desempeño", "en": "Performance benchmark", "detalle": "Da métricas base para medir y evaluar a la PMO en el tiempo." }
+      ]
+    },
+    {
+      "nombre_es": "Preguntas esenciales que responde el mandato",
+      "nombre_en": "Essential mandate questions",
+      "pagina": 119,
+      "items": [
+        { "es": "¿Por qué existe la PMO?", "en": "Why does the PMO exist?", "detalle": "Propósito y justificación." },
+        { "es": "¿Qué valor se espera que entregue?", "en": "What value is it expected to deliver?", "detalle": "Resultado esperado de la PMO." },
+        { "es": "¿Quiénes son sus clientes principales?", "en": "Who are its primary customers?", "detalle": "Destinatarios prioritarios de sus servicios." }
+      ]
+    },
+    {
+      "nombre_es": "Niveles de alcance de cobertura de la PMO",
+      "nombre_en": "PMO coverage scope",
+      "pagina": 119,
+      "nota": "Se pueden combinar en estructuras híbridas, por ejemplo una EPMO con PMO divisionales en áreas clave. El alcance debe alinearse con necesidades y madurez.",
+      "items": [
+        { "es": "PMO empresarial", "en": "Enterprise PMO (EPMO)", "detalle": "Opera en el nivel más alto y alinea todos los portafolios y proyectos con los objetivos estratégicos de toda la organización." },
+        { "es": "PMO departamental o divisional", "en": "Departmental/divisional PMO", "detalle": "Opera en un área específica y alinea sus proyectos con las metas del departamento o división; tiene autoridad dentro de esa área." },
+        { "es": "PMO específica de programa o proyecto", "en": "Program-/project-specific PMO", "detalle": "PMO temporal que apoya un programa o proyecto grande y complejo y tiene autoridad sobre su alcance." }
+      ]
+    },
+    {
+      "nombre_es": "Contenido del acta de constitución de la PMO",
+      "nombre_en": "PMO charter items",
+      "pagina": 120,
+      "nota": "Contenido preliminar y de alto nivel; se revisa, valida y detalla en pasos posteriores del marco. No incluye todos los detalles operativos.",
+      "items": [
+        { "es": "Propósito y misión de la PMO", "en": "PMO purpose and mission", "detalle": "Por qué existe la PMO en la organización.", "orden": 1 },
+        { "es": "Visión de la PMO", "en": "PMO vision", "detalle": "Qué quiere ser la PMO a mediano y largo plazo.", "orden": 2 },
+        { "es": "Alcance de cobertura de la PMO", "en": "PMO coverage scope", "detalle": "Nivel de influencia: empresarial, departamental o divisional, o de programa o proyecto; son comunes los híbridos.", "orden": 3 },
+        { "es": "Objetivos de la PMO", "en": "PMO objectives", "detalle": "Necesidades inicialmente identificadas que llevaron a decidir crear la PMO.", "orden": 4 },
+        { "es": "Grupos de interés de la PMO", "en": "PMO stakeholders", "detalle": "Identificación preliminar de clientes clave y comprensión inicial de sus necesidades.", "orden": 5 },
+        { "es": "Necesidades básicas de recursos", "en": "Basic resource needs", "detalle": "Evaluación preliminar de recursos para establecer la PMO.", "orden": 6 },
+        { "es": "Hoja de ruta de implementación", "en": "Implementation roadmap", "detalle": "Plan por fases para establecer o evolucionar la PMO.", "orden": 7 },
+        { "es": "Criterios de éxito de la PMO", "en": "PMO success criteria", "detalle": "KPI y métricas preliminares para medir el éxito.", "orden": 8 },
+        { "es": "Proceso de revisión y actualización", "en": "Review-and-update process", "detalle": "Mecanismo para revisar y actualizar el mandato periódicamente.", "orden": 9 },
+        { "es": "Aprobación del acta de la PMO", "en": "PMO charter approval", "detalle": "Firmas o aprobaciones formales de grupos de interés clave y patrocinadores ejecutivos.", "orden": 10 }
+      ]
+    },
+    {
+      "nombre_es": "Gobernanza de PMO frente a otras gobernanzas",
+      "nombre_en": "PMO governance vs. portfolio, program, and project governance",
+      "pagina": 121,
+      "nota": "La diferencia está en el alcance y el foco: quién o qué se gobierna.",
+      "items": [
+        { "es": "Gobernanza de la PMO", "en": "PMO governance", "detalle": "Políticas, procedimientos y estándares para operar y gestionar la PMO como entidad: reporte, decisión, rendición de cuentas, escalamiento, roles y niveles de autoridad." },
+        { "es": "Gobernanza de portafolio", "en": "Portfolio governance", "detalle": "Supervisa el ciclo de vida del portafolio para mantener alineación estratégica: selección, priorización y gestión de programas y proyectos." },
+        { "es": "Gobernanza de programa", "en": "Program governance", "detalle": "Supervisa la coordinación de proyectos relacionados para lograr beneficios colectivos y objetivos estratégicos que superan lo posible por proyectos individuales." },
+        { "es": "Gobernanza de proyecto", "en": "Project governance", "detalle": "Marco de políticas, procesos y estructuras de decisión que guían planificación, ejecución y control de un solo proyecto." }
+      ]
+    },
+    {
+      "nombre_es": "Estructura de gobernanza de la PMO",
+      "nombre_en": "PMO governance structure",
+      "pagina": 121,
+      "nota": "El libro presenta cada elemento como una pregunta que debe responderse.",
+      "items": [
+        { "es": "Roles y responsabilidades de la PMO", "en": "PMO roles and responsibilities", "detalle": "Quién hace qué en la PMO y cómo interactúa con el resto de la organización.", "orden": 1 },
+        { "es": "Líneas de reporte de la PMO", "en": "PMO reporting lines", "detalle": "A quién reporta la PMO y por qué canales informa actividades, avance y problemas.", "orden": 2 },
+        { "es": "Procesos de decisión de la PMO", "en": "PMO decision-making processes", "detalle": "Qué decisiones se toman en cada nivel, cuándo escalarlas, cómo participan los grupos de interés y cómo se registran y comunican.", "orden": 3 },
+        { "es": "Niveles de autonomía de la PMO", "en": "PMO autonomy levels", "detalle": "Cuánta autonomía tiene la PMO y cómo se decide en cada nivel.", "orden": 4 },
+        { "es": "Rendición de cuentas de la PMO", "en": "PMO accountability", "detalle": "Cómo responden la PMO y su equipo por acciones y decisiones.", "orden": 5 },
+        { "es": "Métricas de desempeño de la PMO", "en": "PMO performance metrics", "detalle": "KPI para medir efectividad y eficiencia de la PMO.", "orden": 6 },
+        { "es": "Cumplimiento de la PMO", "en": "PMO compliance", "detalle": "Cómo se asegura el apego a políticas, estándares de la industria y guías éticas.", "orden": 7 },
+        { "es": "Gestión del cambio", "en": "Change management", "detalle": "Cómo se proponen cambios en las actividades de la PMO y cómo se lanzan y comunican los aprobados.", "orden": 8 },
+        { "es": "Resolución de conflictos", "en": "Conflict resolution", "detalle": "Cómo se resuelven disputas entre clientes y otros grupos de interés, y cómo se elevan o involucran a terceros.", "orden": 9 },
+        { "es": "Mejora continua de la PMO", "en": "PMO continuous improvement", "detalle": "Cómo se capturan retroalimentación y lecciones aprendidas y cómo evoluciona la gobernanza con la madurez.", "orden": 10 }
+      ]
+    },
+    {
+      "nombre_es": "Componentes típicos de la estrategia de la PMO",
+      "nombre_en": "Critical components of a typical PMO strategy",
+      "pagina": 123,
+      "nota": "Doce componentes. La estrategia indica qué hacer, no cómo hacerlo en detalle. El mapa de madurez es el lado interno y el viaje de valor, el lado externo.",
+      "items": [
+        { "es": "Alineación de visión y misión de la PMO", "en": "PMO vision and mission alignment", "detalle": "Operacionaliza la visión y misión del acta a corto, mediano y largo plazo en decisiones prácticas y resultados medibles.", "orden": 1 },
+        { "es": "Alineación con los objetivos organizacionales", "en": "PMO alignment with organizational objectives", "detalle": "Cómo la PMO ajusta continuamente sus actividades a las metas y estrategias de la organización, revisando prioridades.", "orden": 2 },
+        { "es": "Hoja de ruta de madurez y evolución de la PMO", "en": "PMO maturity and evolution roadmap", "detalle": "Enfoque interno: plan paso a paso para mejorar prácticas y competencias de gestión de proyectos.", "orden": 3 },
+        { "es": "Viaje de valor de la PMO", "en": "PMO value journey", "detalle": "Enfoque externo: cómo evolucionará la propuesta de valor, adaptando servicios y comunicando el valor para volverse indispensable.", "orden": 4 },
+        { "es": "Métricas y KPI de desempeño de la PMO", "en": "PMO performance metrics and KPIs", "detalle": "Detalla las métricas de éxito del acta, cuantitativas y cualitativas, con revisión periódica.", "orden": 5 },
+        { "es": "Plan de participación de clientes de la PMO", "en": "PMO customer engagement plan", "detalle": "Cómo evoluciona el vínculo con distintos clientes: expectativas, relaciones y recogida de retroalimentación.", "orden": 6 },
+        { "es": "Desarrollo de recursos y capacidades de la PMO", "en": "PMO resource and capability development", "detalle": "Cómo se desarrollan y usan recursos humanos, financieros y tecnológicos, con capacitación, contratación y cultura de aprendizaje.", "orden": 7 },
+        { "es": "Gestión de riesgos de la PMO", "en": "PMO risk management", "detalle": "Cómo se gestionan riesgos internos, organizacionales y de percepción de valor, para resguardar relevancia.", "orden": 8 },
+        { "es": "Evolución del portafolio de servicios de la PMO", "en": "PMO service portfolio evolution", "detalle": "Cómo evolucionan los servicios: evaluar efectividad, detectar necesidades emergentes y desarrollar nuevas capacidades.", "orden": 9 },
+        { "es": "Comunicación y gestión del cambio de la PMO", "en": "PMO communication and change management", "detalle": "Planes para comunicar la propuesta de valor y manejar cambios: resistencia, apoyo en todos los niveles y adopción.", "orden": 10 },
+        { "es": "Mejora continua de la PMO", "en": "PMO continuous improvement", "detalle": "Evaluaciones de desempeño, comparación con la industria y mejoras basadas en lecciones aprendidas.", "orden": 11 },
+        { "es": "Innovación y adaptación", "en": "Innovation and adaptation", "detalle": "Cómo la PMO fomenta la innovación, sigue tendencias, prueba metodologías y herramientas nuevas y cultiva una cultura innovadora.", "orden": 12 }
+      ]
+    },
+    {
+      "nombre_es": "Situaciones críticas que justifican revisar la estrategia de la PMO",
+      "nombre_en": "Situations that warrant a review of the PMO strategy",
+      "pagina": 125,
+      "nota": "Además de estas, la revisión suele ser anual y con participación de los clientes.",
+      "items": [
+        { "es": "Establecimiento y evolución de la PMO", "en": "PMO establishment and evolution", "detalle": "Se crea el documento en el arranque y se evoluciona al alcanzar hitos de madurez." },
+        { "es": "Cambios organizacionales", "en": "Organizational changes", "detalle": "Reestructuraciones, cambio de clientes clave (sobre todo ejecutivos) o de estrategia general." },
+        { "es": "Dinámica del portafolio de proyectos", "en": "Project portfolio dynamics", "detalle": "Tras ajustes importantes de composición o al terminar grandes programas o proyectos, para incorporar lecciones." },
+        { "es": "Cambios del entorno externo", "en": "External environment shifts", "detalle": "Cambios de mercado, tendencias, presión competitiva, nuevas regulaciones o condiciones económicas." },
+        { "es": "Avances tecnológicos", "en": "Technological advancements", "detalle": "Adopción de nuevas herramientas o metodologías, sistemas empresariales o tecnologías emergentes (por ejemplo IA, cadena de bloques)." },
+        { "es": "Retroalimentación de clientes y revisiones de desempeño", "en": "Customer feedback and performance reviews", "detalle": "Comentarios importantes sobre desempeño o valor, o parte del ciclo anual de planificación estratégica." }
+      ]
+    }
+  ],
+  "terminos": [
+    { "es": "Mandato de la PMO", "en": "PMO mandate", "definicion": "Declaración integral que define propósito, alcance de cobertura y responsabilidades de la PMO en su contexto; es la piedra angular y guía de su estrategia." },
+    { "es": "Acta de constitución de la PMO", "en": "PMO charter", "definicion": "Documento que formaliza el mandato con información preliminar de alto nivel que se valida y detalla en etapas posteriores." },
+    { "es": "Alcance de cobertura", "en": "PMO coverage scope", "definicion": "Determina qué tan amplia es la influencia de la PMO: empresarial, departamental o divisional, o de programa o proyecto." },
+    { "es": "Gobernanza de la PMO", "en": "PMO governance", "definicion": "Marco de decisiones, autonomía, roles, responsabilidades y rendición de cuentas con el que se gestiona la PMO como entidad organizacional." },
+    { "es": "Estrategia de la PMO", "en": "PMO strategy", "definicion": "Plan dinámico que describe cómo la PMO entregará valor en el corto, mediano y largo plazo y cierra la brecha entre mandato y operación diaria." },
+    { "es": "Hoja de ruta de madurez y evolución", "en": "PMO maturity and evolution roadmap", "definicion": "Componente interno de la estrategia: plan por pasos para mejorar las prácticas y competencias de gestión de proyectos." },
+    { "es": "Viaje de valor de la PMO", "en": "PMO value journey", "definicion": "Componente externo de la estrategia: cómo evolucionará la propuesta de valor hacia los clientes y cómo se comunicará." }
+  ],
+  "trampas": [
+    "Confundir gobernanza de la PMO con gobernanza de portafolio, programa o proyecto: la primera trata de cómo se estructura y gestiona la propia PMO.",
+    "Pensar que el acta contiene todos los detalles operativos; es preliminar y de alto nivel.",
+    "Querer una gobernanza completa desde el inicio; el libro advierte contra la complejidad prematura.",
+    "Creer que estrategia es un documento fijo; debe revisarse al menos anualmente y ante eventos críticos.",
+    "Confundir los tres roles: el mandato es el por qué, la gobernanza el quién y cuándo, la estrategia el qué y cómo."
+  ],
+  "reflexion": [
+    "¿Tu PMO u oficina equivalente tiene un mandato escrito? ¿Responde por qué existe, qué valor entrega y quiénes son sus clientes?",
+    "¿Qué alcance de cobertura tiene hoy (empresarial, divisional o de programa) y es el adecuado para la madurez de tu entidad?",
+    "De las diez preguntas de gobernanza, ¿cuáles no tienen hoy una respuesta clara en tu organización?",
+    "¿Con qué frecuencia se revisa la estrategia de la PMO y los clientes participan en esa revisión?"
+  ],
+  "tarjetas": [
+    { "frente": "¿Cuáles son los tres componentes estructurales de la PMO?", "reverso": "Mandato, gobernanza y estrategia." },
+    { "frente": "¿Qué pregunta resume cada pilar?", "reverso": "Mandato: por qué. Gobernanza: quién y cuándo. Estrategia: qué y cómo." },
+    { "frente": "¿Cuáles son los tres niveles de alcance de cobertura?", "reverso": "Empresarial (EPMO), departamental o divisional, y específica de programa o proyecto." },
+    { "frente": "¿Qué formaliza el acta de la PMO?", "reverso": "El mandato, con contenido preliminar de alto nivel que se valida y detalla en pasos posteriores." },
+    { "frente": "¿Cuántos elementos tiene el acta de la PMO y cuáles son?", "reverso": "Diez: propósito y misión, visión, alcance de cobertura, objetivos, grupos de interés, recursos básicos, hoja de ruta, criterios de éxito, revisión y actualización, y aprobación." },
+    { "frente": "¿Qué diferencia a la gobernanza de la PMO de las otras gobernanzas?", "reverso": "Se centra en cómo se estructura y gestiona la PMO como entidad, mientras las otras gobiernan portafolios, programas o proyectos." },
+    { "frente": "¿Cuáles son los diez elementos de la estructura de gobernanza de la PMO?", "reverso": "Roles, líneas de reporte, decisiones, autonomía, rendición de cuentas, métricas, cumplimiento, gestión del cambio, resolución de conflictos y mejora continua." },
+    { "frente": "¿Cómo evoluciona la gobernanza de la PMO?", "reverso": "Empieza como propuesta simple basada en el acta y gana detalle con el avance, evitando complejidad prematura." },
+    { "frente": "¿Qué diferencia hay entre la hoja de ruta de madurez y el viaje de valor?", "reverso": "La primera es interna (capacidades y prácticas); el segundo es externo (cómo evoluciona la propuesta de valor para los clientes)." },
+    { "frente": "¿Cuántos componentes típicos tiene la estrategia de la PMO?", "reverso": "Doce, de la alineación de visión y misión hasta innovación y adaptación." },
+    { "frente": "¿Cada cuánto se revisa la estrategia de la PMO?", "reverso": "Normalmente cada año con participación de los clientes, y ante eventos críticos." },
+    { "frente": "¿Cuáles son las seis situaciones que justifican revisar la estrategia?", "reverso": "Establecimiento y evolución, cambios organizacionales, dinámica del portafolio, cambios del entorno externo, avances tecnológicos, y retroalimentación de clientes o revisiones de desempeño." },
+    { "frente": "¿Qué muestra la figura 11-2?", "reverso": "Las influencias de cada elemento base sobre cada pilar y las relaciones entre los tres pilares." },
+    { "frente": "¿Cuáles son las cinco áreas en que interviene el mandato?", "reverso": "Claridad de propósito, definición de responsabilidades, alineación de grupos de interés, alineación estratégica y referencia de desempeño." }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Una PMO tiene su estructura de reporte, roles y niveles de autoridad claros, pero nadie sabe por qué fue creada ni qué valor debe entregar. ¿Qué pilar falta?",
+      "opciones": ["Gobernanza", "Mandato", "Estrategia", "Perfil de industria"],
+      "correcta": 1,
+      "explicacion": "El mandato responde el por qué existe la PMO y qué valor debe entregar. La gobernanza trata de roles, decisiones y rendición de cuentas, que aquí ya están claras.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Una PMO acaba de crearse y su director quiere definir de inmediato procedimientos detallados de gobernanza. ¿Qué recomienda el capítulo?",
+      "opciones": ["Hacerlo, para evitar ambigüedad", "Empezar con una propuesta simple basada en el acta y detallarla a medida que la PMO avanza", "Esperar a que cambie la dirección ejecutiva", "Copiar la gobernanza de portafolio"],
+      "correcta": 1,
+      "explicacion": "El libro advierte contra añadir complejidad demasiado pronto; la gobernanza crece con la PMO, el conocimiento de los clientes y los servicios.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Cuál de las siguientes es una PMO específica de programa o proyecto, según el capítulo?",
+      "opciones": ["Una unidad permanente que alinea todos los portafolios", "Una PMO temporal que apoya un programa o proyecto grande y complejo", "Una PMO que solo existe en el departamento de TI", "Una PMO sin autoridad"],
+      "correcta": 1,
+      "explicacion": "El texto la define como temporal y con autoridad sobre el alcance del programa o proyecto; la primera opción describe a la EPMO.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una organización reestructura sus líneas de reporte. ¿Qué componente de la PMO resulta influido directamente según la figura 11-2?",
+      "opciones": ["Solo la estrategia de la PMO", "Mandato (autoridad y reporte), gobernanza (jerarquía y decisión) y estrategia (interacción y escala)", "Únicamente el perfil de industria", "Ninguno"],
+      "correcta": 1,
+      "explicacion": "La estructura organizacional influye en los tres pilares: determina la autoridad y las líneas de reporte del mandato, moldea la jerarquía de la gobernanza y define cómo interactúa y escala la estrategia.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "¿Qué distingue el «viaje de valor» de la «hoja de ruta de madurez y evolución» en la estrategia de la PMO?",
+      "opciones": ["Son lo mismo con distinto nombre", "El viaje de valor es externo (propuesta de valor a clientes) y la hoja de ruta es interna (capacidades y prácticas)", "El viaje de valor solo trata de costos", "La hoja de ruta es de gobernanza"],
+      "correcta": 1,
+      "explicacion": "El texto señala que el viaje de valor se centra hacia afuera, mientras la hoja de ruta se enfoca en el desarrollo interno de la PMO y las competencias.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Una entidad adopta un sistema empresarial nuevo y herramientas basadas en IA. ¿Qué debe hacer la PMO con su estrategia?",
+      "opciones": ["Nada, la estrategia es estable", "Revisarla y, de ser necesario, actualizarla, pues los avances tecnológicos son una situación crítica de revisión", "Cambiar el mandato sin consultar", "Cerrar la PMO"],
+      "correcta": 1,
+      "explicacion": "Entre las seis situaciones críticas está la adopción de nuevas herramientas, sistemas empresariales o tecnologías emergentes como IA.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Una PMO redacta políticas para gestionar el portafolio de la organización. ¿Cómo se relaciona esto con la gobernanza de la PMO?",
+      "opciones": ["Es gobernanza de la PMO", "Es gobernanza de portafolio; la gobernanza de la PMO asegura que la PMO tenga estructura y autoridad para desempeñar esa función", "Es gobernanza de proyecto", "No tiene relación"],
+      "correcta": 1,
+      "explicacion": "La PMO puede desarrollar estándares de portafolio, pero la gobernanza de la PMO trata de cómo se estructura y gestiona ella misma.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "¿Qué elemento NO forma parte del acta de constitución de la PMO?",
+      "opciones": ["Visión de la PMO", "Hoja de ruta de implementación preliminar", "Catálogo detallado de procedimientos operativos", "Criterios de éxito preliminares"],
+      "correcta": 2,
+      "explicacion": "El acta es preliminar y no incluye todos los detalles operativos, que se desarrollan en pasos posteriores del marco.",
+      "nivel": "recordar"
+    }
+  ]
+}

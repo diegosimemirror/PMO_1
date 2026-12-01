@@ -1,0 +1,759 @@
+{
+ "id": "x3",
+ "numero": null,
+ "parte": 4,
+ "titulo_es": "Apéndice X3: Evaluación de madurez de los servicios de la PMO",
+ "titulo_en": "Appendix X3: PMO Service Maturity Assessment",
+ "paginas": "275-294",
+ "idea_central": "Cada uno de los 26 servicios de PMO se califica de 1 a 5 según su madurez; los puntajes se suman por categoría estratégica, táctica y operativa para ver brechas y planificar mejoras.",
+ "por_que_importa": "Permite saber en qué punto está cada servicio, dónde conviene subir de nivel y dónde no hace falta. Sirve de instrumento para el paso 8 del volante de generación de valor del PMO Value Ring (Section 21, mejora de servicios). Evita invertir en un nivel 5 donde un nivel 3 basta.",
+ "resumen": [
+  "El apéndice ofrece una herramienta práctica para evaluar las capacidades actuales de la PMO, hallar áreas de mejora y orientar su desarrollo. Cubre los 26 servicios más comunes, cada uno con cinco niveles de madurez; a mayor nivel, más complejidad, capacidad e impacto en la generación de valor.",
+  "Se usa en siete pasos: 1) evaluar el nivel actual con encuestas, entrevistas y métricas; 2) analizar brechas contra el nivel deseado (no siempre se necesita el máximo); 3) priorizar según el tamaño de la brecha y el impacto en el desempeño; 4) planificar acciones con iniciativas, recursos, plazos y métricas; 5) implementar con gestión del cambio; 6) monitorear y ajustar; 7) reevaluar periódicamente.",
+  "El cálculo es sencillo: se listan los servicios que presta la PMO, se asigna un puntaje de 1 a 5 a cada uno según criterios definidos y se suma por categoría. El total posible de cada categoría es el número de servicios de esa categoría multiplicado por 5. El porcentaje de madurez es suma de puntos dividida entre total posible, por 100.",
+  "Se obtienen tres porcentajes: madurez estratégica (servicios 1 a 7), táctica (8 a 12) y operativa (13 a 26). Esto muestra en qué dimensión de la PMO están las brechas. Por ejemplo, si una PMO ofrece solo 10 de los servicios, el denominador solo cuenta los que presta, según el procedimiento descrito.",
+  "Los niveles tienen nombre propio en cada servicio, pero siguen un patrón común (interpretación mía): nivel 1, reactivo y ad hoc; nivel 2, estandarizado y con procesos definidos; nivel 3, integrado y proactivo; nivel 4, alineado a la estrategia y predictivo; nivel 5, innovador, con inteligencia artificial y reconocido como referente del sector.",
+  "El apéndice termina con el detalle de los cinco niveles de cada servicio, organizado por categoría: estratégicos (7), tácticos (5) y operativos (14). Para memorizar basta el patrón; el detalle sirve para ubicar a la PMO real."
+ ],
+ "puntos_clave": [
+  "La evaluación cubre 26 servicios y 5 niveles de madurez por servicio.",
+  "Los servicios se agrupan en estratégicos (1-7), tácticos (8-12) y operativos (13-26).",
+  "Se puntúa de 1 (baja madurez) a 5 (alta madurez) cada servicio.",
+  "Porcentaje de madurez por categoría = suma de puntos / (n.º de servicios x 5) x 100.",
+  "El nivel deseado depende de las necesidades y la estrategia; el nivel 5 no siempre es necesario.",
+  "Proceso de uso en 7 pasos: evaluar, brechas, priorizar, plan de acción, implementar, monitorear y reevaluar.",
+  "Es el instrumento para el paso 8 del volante de valor del PMO Value Ring (mejora de servicios, Section 21).",
+  "Patrón de niveles: reactivo, estandarizado, integrado, estratégico y predictivo, innovador con IA.",
+  "Se prioriza considerando el tamaño de la brecha y el impacto en el desempeño organizacional."
+ ],
+ "listas": [
+  {
+   "nombre_es": "Cinco niveles de madurez (patrón común)",
+   "nombre_en": "Five maturity levels",
+   "pagina": 277,
+   "nota": "El libro da nombre propio a cada nivel de cada servicio, no un nombre genérico. Este patrón es mi síntesis.",
+   "items": [
+    {
+     "es": "Nivel 1: reactivo / ad hoc",
+     "en": "Level 1",
+     "detalle": "Respuestas informales y reactivas, sin procesos estándar ni medición; poco vínculo con la estrategia."
+    },
+    {
+     "es": "Nivel 2: estandarizado",
+     "en": "Level 2",
+     "detalle": "Procesos, plantillas y herramientas definidos, aunque aplicados de forma desigual y con alcance limitado."
+    },
+    {
+     "es": "Nivel 3: integrado / proactivo",
+     "en": "Level 3",
+     "detalle": "Procesos completos e integrados con otros procesos de portafolio, programa y proyecto; se anticipa a los problemas."
+    },
+    {
+     "es": "Nivel 4: alineado a la estrategia y predictivo",
+     "en": "Level 4",
+     "detalle": "El servicio se alinea con la estrategia, usa analítica avanzada y modelos para predecir."
+    },
+    {
+     "es": "Nivel 5: innovador / inteligente",
+     "en": "Level 5",
+     "detalle": "Usa inteligencia artificial y aprendizaje automático; es referente que marca el estándar de la industria."
+    }
+   ]
+  },
+  {
+   "nombre_es": "Pasos para usar la evaluación de madurez",
+   "nombre_en": "Using the maturity assessment",
+   "pagina": 275,
+   "items": [
+    {
+     "es": "1. Evaluación",
+     "en": "Assessment",
+     "detalle": "Medir el nivel actual de cada servicio con encuestas, entrevistas y métricas de desempeño."
+    },
+    {
+     "es": "2. Análisis de brechas",
+     "en": "Gap analysis",
+     "detalle": "Comparar nivel actual y deseado; el deseado depende de necesidades y estrategia."
+    },
+    {
+     "es": "3. Priorización",
+     "en": "Prioritization",
+     "detalle": "Ordenar mejoras por tamaño de la brecha e impacto en el desempeño."
+    },
+    {
+     "es": "4. Planificación de acciones",
+     "en": "Action planning",
+     "detalle": "Definir iniciativas, recursos, plazos y métricas de éxito."
+    },
+    {
+     "es": "5. Implementación",
+     "en": "Implementation",
+     "detalle": "Ejecutar los planes con gestión del cambio."
+    },
+    {
+     "es": "6. Monitoreo y ajuste",
+     "en": "Monitoring and adjustment",
+     "detalle": "Seguir el avance y ajustar; el desarrollo de madurez es continuo."
+    },
+    {
+     "es": "7. Reevaluación",
+     "en": "Reassessment",
+     "detalle": "Volver a medir periódicamente para ver progreso y nuevas áreas de mejora."
+    }
+   ]
+  },
+  {
+   "nombre_es": "Cálculo de la madurez de servicios",
+   "nombre_en": "Calculating PMO service maturity",
+   "pagina": 276,
+   "items": [
+    {
+     "es": "1. Identificar los servicios",
+     "en": "Identify the services",
+     "detalle": "Listar los servicios estratégicos, tácticos y operativos que presta la PMO."
+    },
+    {
+     "es": "2. Asignar puntos",
+     "en": "Assign points",
+     "detalle": "Puntaje de 1 (baja) a 5 (alta madurez) por servicio, con criterios definidos."
+    },
+    {
+     "es": "3. Sumar los puntajes",
+     "en": "Sum the scores",
+     "detalle": "Una suma por categoría: estratégica, táctica y operativa."
+    },
+    {
+     "es": "4. Calcular el total posible",
+     "en": "Calculate total possible points",
+     "detalle": "N.º de servicios de cada categoría por 5."
+    },
+    {
+     "es": "5. Calcular porcentajes",
+     "en": "Compute maturity percentages",
+     "detalle": "Puntos obtenidos / total posible x 100, para cada categoría."
+    }
+   ]
+  },
+  {
+   "nombre_es": "Los 26 servicios evaluados y su categoría",
+   "nombre_en": "The 26 services by category",
+   "pagina": 277,
+   "nota": "Estratégicos 1-7, tácticos 8-12, operativos 13-26.",
+   "items": [
+    {
+     "es": "1. Asesoría al nivel ejecutivo",
+     "en": "Advice to Executive Level",
+     "detalle": "Categoría: estratégico."
+    },
+    {
+     "es": "2. Gestión de la realización de beneficios",
+     "en": "Benefits Realization Management",
+     "detalle": "Categoría: estratégico."
+    },
+    {
+     "es": "3. Fomento de la cultura de proyectos",
+     "en": "Foster Project Culture",
+     "detalle": "Categoría: estratégico."
+    },
+    {
+     "es": "4. Supervisión de la gobernanza",
+     "en": "Governance Oversight",
+     "detalle": "Categoría: estratégico."
+    },
+    {
+     "es": "5. Gestión del cambio organizacional",
+     "en": "Organizational Change Management",
+     "detalle": "Categoría: estratégico."
+    },
+    {
+     "es": "6. Gestión de portafolios",
+     "en": "Portfolio Management",
+     "detalle": "Categoría: estratégico."
+    },
+    {
+     "es": "7. Apoyo a la planificación estratégica",
+     "en": "Strategic Planning Support",
+     "detalle": "Categoría: estratégico."
+    },
+    {
+     "es": "8. Gestión del conocimiento",
+     "en": "Knowledge Management",
+     "detalle": "Categoría: táctico."
+    },
+    {
+     "es": "9. Gestión de metodologías y marcos",
+     "en": "Methodologies and Frameworks Management",
+     "detalle": "Categoría: táctico."
+    },
+    {
+     "es": "10. Gestión de recursos",
+     "en": "Resource Management",
+     "detalle": "Categoría: táctico."
+    },
+    {
+     "es": "11. Gestión de sistemas y herramientas",
+     "en": "Systems and Tools Management",
+     "detalle": "Categoría: táctico."
+    },
+    {
+     "es": "12. Capacitación y desarrollo",
+     "en": "Training and Development",
+     "detalle": "Categoría: táctico."
+    },
+    {
+     "es": "13. Evaluaciones de auditoría",
+     "en": "Audit Assessments",
+     "detalle": "Categoría: operativo."
+    },
+    {
+     "es": "14. Gestión del control de cambios",
+     "en": "Change Control Management",
+     "detalle": "Categoría: operativo."
+    },
+    {
+     "es": "15. Gestión de la relación con el cliente",
+     "en": "Customer Relationship Management",
+     "detalle": "Categoría: operativo."
+    },
+    {
+     "es": "16. Análisis de datos y reportes",
+     "en": "Data Analytics and Reporting",
+     "detalle": "Categoría: operativo."
+    },
+    {
+     "es": "17. Gestión de problemas (issues)",
+     "en": "Issue Management",
+     "detalle": "Categoría: operativo."
+    },
+    {
+     "es": "18. Mentoría y coaching",
+     "en": "Mentoring and Coaching",
+     "detalle": "Categoría: operativo."
+    },
+    {
+     "es": "19. Gestión del desempeño",
+     "en": "Performance Management",
+     "detalle": "Categoría: operativo."
+    },
+    {
+     "es": "20. Gestión de programas",
+     "en": "Program Management",
+     "detalle": "Categoría: operativo."
+    },
+    {
+     "es": "21. Gestión de proyectos",
+     "en": "Project Management",
+     "detalle": "Categoría: operativo."
+    },
+    {
+     "es": "22. Servicios de apoyo a proyectos",
+     "en": "Project Support Services",
+     "detalle": "Categoría: operativo."
+    },
+    {
+     "es": "23. Aseguramiento de la calidad",
+     "en": "Quality Assurance",
+     "detalle": "Categoría: operativo."
+    },
+    {
+     "es": "24. Gestión de riesgos",
+     "en": "Risk Management",
+     "detalle": "Categoría: operativo."
+    },
+    {
+     "es": "25. Servicios especializados",
+     "en": "Specialized Services",
+     "detalle": "Categoría: operativo."
+    },
+    {
+     "es": "26. Participación de interesados",
+     "en": "Stakeholder Engagement",
+     "detalle": "Categoría: operativo."
+    }
+   ]
+  }
+ ],
+ "servicios": [
+  {
+   "es": "Asesoría al nivel ejecutivo",
+   "en": "Advice to Executive Level",
+   "que_mide": "Qué tan proactiva, basada en datos e influyente es la asesoría que la PMO da a los ejecutivos.",
+   "niveles": [
+    "Nivel 1 - Reactive advisory (asesoría reactiva): solo aconseja cuando se lo piden, con poca información",
+    "Nivel 2 - Structured consultation (consulta estructurada): reuniones programadas, pero con poca profundidad de datos",
+    "Nivel 3 - Data-driven guidance (guía basada en datos): consejo proactivo apoyado en análisis y ligado a objetivos",
+    "Nivel 4 - Strategic integration (integración estratégica): su consejo entra a las decisiones estratégicas, con escenarios y analítica predictiva",
+    "Nivel 5 - Transformational leadership (liderazgo transformador): socia estratégica que moldea la estrategia, con IA y aprendizaje automático"
+   ]
+  },
+  {
+   "es": "Gestión de la realización de beneficios",
+   "en": "Benefits Realization Management",
+   "que_mide": "Qué tan bien se identifican, siguen y optimizan los beneficios de programas y portafolios.",
+   "niveles": [
+    "Nivel 1 - Ad hoc tracking (seguimiento ad hoc): se identifican beneficios pero sin proceso ni seguimiento",
+    "Nivel 2 - Structured monitoring (monitoreo estructurado): proceso formal con métricas básicas, centrado en rastrear",
+    "Nivel 3 - Active management (gestión activa): revisiones regulares, riesgos a los beneficios y responsables claros",
+    "Nivel 4 - Integrated approach (enfoque integrado): los beneficios condicionan selección, priorización y continuidad de proyectos",
+    "Nivel 5 - Continuous optimization (optimización continua): analítica e IA para pronosticar y optimizar beneficios, con aprendizaje continuo"
+   ]
+  },
+  {
+   "es": "Fomento de la cultura de proyectos",
+   "en": "Foster Project Culture",
+   "que_mide": "Qué tan extendida y valorada está la gestión de proyectos en toda la organización.",
+   "niveles": [
+    "Nivel 1 - Basic awareness (conciencia básica): conceptos básicos, esfuerzos esporádicos, valor poco reconocido",
+    "Nivel 2 - Structured education (educación estructurada): capacitaciones regulares, centradas en lo técnico",
+    "Nivel 3 - Embedded practices (prácticas incorporadas): principios aplicados más allá de los equipos de proyecto",
+    "Nivel 4 - Cultural alignment (alineación cultural): competencia central, incluida en evaluaciones y carreras, con liderazgo que la impulsa",
+    "Nivel 5 - Innovative project culture (cultura de proyectos innovadora): motor de innovación y referente que atrae talento"
+   ]
+  },
+  {
+   "es": "Supervisión de la gobernanza",
+   "en": "Governance Oversight",
+   "que_mide": "Qué tan claras, aplicadas y útiles son las reglas y estructuras de gobierno de proyectos.",
+   "niveles": [
+    "Nivel 1 - Basic rules (reglas básicas): reglas poco seguidas y gobierno reactivo",
+    "Nivel 2 - Structured framework (marco estructurado): estructuras y roles definidos, reuniones más de reporte que de decisión",
+    "Nivel 3 - Active enforcement (cumplimiento activo): auditorías, consecuencias y apoyo, procesos documentados y capacitación",
+    "Nivel 4 - Adaptive governance (gobernanza adaptativa): marco que se revisa y se flexibiliza como facilitador del éxito",
+    "Nivel 5 - Value-driven governance (gobernanza orientada al valor): aporta valor con poca burocracia y es referente del sector"
+   ]
+  },
+  {
+   "es": "Gestión del cambio organizacional",
+   "en": "Organizational Change Management",
+   "que_mide": "Qué tan bien se prepara y acompaña a la organización ante los cambios que traen portafolios y programas.",
+   "niveles": [
+    "Nivel 1 - Reactive approach (enfoque reactivo): responde al impacto sin proceso formal; mucha resistencia",
+    "Nivel 2 - Planned approach (enfoque planificado): proceso formal pero no uniforme, con evaluaciones básicas de impacto",
+    "Nivel 3 - Integrated management (gestión integrada): enfoque completo en todos los portafolios y programas, con análisis detallado de interesados",
+    "Nivel 4 - Proactive enablement (habilitación proactiva): acelera transformaciones, modela impactos y actúa como centro de excelencia",
+    "Nivel 5 - Cultural embedding (arraigo cultural): el cambio está en la cultura, con analítica e IA, como ventaja competitiva"
+   ]
+  },
+  {
+   "es": "Gestión de portafolios",
+   "en": "Portfolio Management",
+   "que_mide": "Qué tan bien se seleccionan, priorizan y optimizan los componentes del portafolio.",
+   "niveles": [
+    "Nivel 1 - Basic project listing (listado básico): inventario de proyectos con selección ad hoc",
+    "Nivel 2 - Structured selection and prioritization (selección y priorización estructuradas): criterios y proceso formal, alineación sin imponer",
+    "Nivel 3 - Active portfolio management (gestión activa del portafolio): revisiones regulares, recursos optimizados y proyectos que se agregan o cancelan según el desempeño",
+    "Nivel 4 - Strategic alignment and optimization (alineación y optimización estratégicas): el portafolio ejecuta la estrategia, con analítica avanzada y escenarios",
+    "Nivel 5 - Dynamic portfolio optimization (optimización dinámica): modelos predictivos, IA y aprendizaje automático, líder del sector"
+   ]
+  },
+  {
+   "es": "Apoyo a la planificación estratégica",
+   "en": "Strategic Planning Support",
+   "que_mide": "Qué tanto participa la PMO en la formulación de la estrategia.",
+   "niveles": [
+    "Nivel 1 - Basic input provision (aporte básico): solo informa el estado de proyectos",
+    "Nivel 2 - Structured contribution (contribución estructurada): aportes regulares con análisis básico de alineación, en rol de apoyo",
+    "Nivel 3 - Active participation (participación activa): ayuda a dar forma a los planes con datos del portafolio",
+    "Nivel 4 - Strategic integration (integración estratégica): traduce la estrategia en planes de portafolio, con flujo en doble sentido",
+    "Nivel 5 - Strategy cocreation (cocreación de estrategia): los datos del portafolio guían la dirección estratégica"
+   ]
+  },
+  {
+   "es": "Gestión del conocimiento",
+   "en": "Knowledge Management",
+   "que_mide": "Qué tan sistemática es la captura y uso del conocimiento de proyectos.",
+   "niveles": [
+    "Nivel 1 - Ad hoc documentation (documentación ad hoc): captura esporádica y sin repositorio central",
+    "Nivel 2 - Basic knowledge repository (repositorio básico): repositorio central y plantillas, uso irregular",
+    "Nivel 3 - Active knowledge sharing (intercambio activo): sesiones regulares, reuniones de cierre y base de conocimiento usada",
+    "Nivel 4 - Integrated knowledge management (gestión integrada): en todo el ciclo de vida, con herramientas avanzadas e incentivos, y conocimiento tácito vía mentoría y comunidades",
+    "Nivel 5 - Knowledge-driven organization (organización guiada por conocimiento): activo estratégico ligado a la innovación"
+   ]
+  },
+  {
+   "es": "Gestión de metodologías y marcos",
+   "en": "Methodologies and Frameworks Management",
+   "que_mide": "Qué tan completas, estandarizadas y adaptables son las metodologías de la PMO.",
+   "niveles": [
+    "Nivel 1 - Basic guidelines (guías básicas): lineamientos sueltos y poco seguidos",
+    "Nivel 2 - Standardized methodology (metodología estandarizada): plantillas y herramientas, centrada en proyectos",
+    "Nivel 3 - Comprehensive framework (marco integral): cubre portafolios, programas y proyectos, con auditorías de cumplimiento",
+    "Nivel 4 - Adaptive methodology (metodología adaptativa): se actualiza con lecciones aprendidas y se ajusta al tipo de proyecto",
+    "Nivel 5 - Innovative good practice (buena práctica innovadora): a la vanguardia, integrada e incorpora IA"
+   ]
+  },
+  {
+   "es": "Gestión de recursos",
+   "en": "Resource Management",
+   "que_mide": "Qué tan bien se ven, asignan y optimizan los recursos entre proyectos.",
+   "niveles": [
+    "Nivel 1 - Basic allocation (asignación básica): poca visibilidad y conflictos tratados reactivamente",
+    "Nivel 2 - Centralized tracking (seguimiento centralizado): sistema central, pronóstico básico y consideración de habilidades",
+    "Nivel 3 - Proactive management (gestión proactiva): planificación de capacidad, conflictos resueltos y utilización optimizada",
+    "Nivel 4 - Strategic alignment (alineación estratégica): modelos sofisticados y analítica que previene cuellos de botella",
+    "Nivel 5 - Dynamic optimization (optimización dinámica): IA y ajustes en tiempo real"
+   ]
+  },
+  {
+   "es": "Gestión de sistemas y herramientas",
+   "en": "Systems and Tools Management",
+   "que_mide": "Qué tan integrados e inteligentes son los sistemas y herramientas de gestión.",
+   "niveles": [
+    "Nivel 1 - Basic tool provision (provisión básica): herramientas sueltas y mantenimiento reactivo",
+    "Nivel 2 - Standardized tool set (conjunto estandarizado): herramientas consistentes y algo integradas, con capacitación básica",
+    "Nivel 3 - Integrated management systems (sistemas integrados): flujo de datos fluido entre portafolio, programa y proyecto, con medición del impacto",
+    "Nivel 4 - Strategic technology enablement (habilitación tecnológica estratégica): sistemas alineados a la estrategia y ventaja competitiva",
+    "Nivel 5 - Intelligent management ecosystems (ecosistemas inteligentes): IA, optimización en tiempo real y mejoras sugeridas por el propio sistema"
+   ]
+  },
+  {
+   "es": "Capacitación y desarrollo",
+   "en": "Training and Development",
+   "que_mide": "Qué tan estratégico y adaptado es el desarrollo de competencias que ofrece la PMO.",
+   "niveles": [
+    "Nivel 1 - Basic skill training (capacitación básica): sesiones esporádicas y genéricas",
+    "Nivel 2 - Structured training program (programa estructurado): contenidos adaptados y vínculo inicial con la carrera",
+    "Nivel 3 - Comprehensive competency development (desarrollo integral de competencias): programa multinivel con evaluación de brechas",
+    "Nivel 4 - Strategic capability building (desarrollo estratégico de capacidades): alineado a capacidades estratégicas con análisis predictivo de necesidades",
+    "Nivel 5 - Transformational learning ecosystem (ecosistema de aprendizaje transformador): aprendizaje adaptativo y personalizado con tecnología avanzada"
+   ]
+  },
+  {
+   "es": "Evaluaciones de auditoría",
+   "en": "Audit Assessments",
+   "que_mide": "Qué tan rigurosas y útiles son las auditorías de proyectos.",
+   "niveles": [
+    "Nivel 1 - Basic compliance checks (revisiones básicas de cumplimiento): auditorías esporádicas y reactivas",
+    "Nivel 2 - Standardized audits (auditorías estandarizadas): metodología consistente y seguimiento básico",
+    "Nivel 3 - Comprehensive assessments (evaluaciones integrales): cubren todo, buscan mejorar el desempeño además de cumplir",
+    "Nivel 4 - Proactive performance optimization (optimización proactiva del desempeño): auditorías predictivas que alimentan el aprendizaje",
+    "Nivel 5 - Continuous intelligent oversight (supervisión inteligente continua): IA y vigilancia en tiempo real"
+   ]
+  },
+  {
+   "es": "Gestión del control de cambios",
+   "en": "Change Control Management",
+   "que_mide": "Qué tan ordenado y eficiente es el control de cambios al alcance, cronograma y recursos.",
+   "niveles": [
+    "Nivel 1 - Reactive change handling (manejo reactivo): sin proceso estándar y poco control",
+    "Nivel 2 - Basic change process (proceso básico): pasos definidos y comité de control de cambios con eficacia limitada",
+    "Nivel 3 - Integrated change management (gestión integrada): sistema completo, análisis de impacto detallado y escalamiento claro",
+    "Nivel 4 - Proactive change management (gestión proactiva): predice cambios, previene y usa flujos automatizados",
+    "Nivel 5 - Strategic change enablement (habilitación estratégica del cambio): activo estratégico que da agilidad, con IA"
+   ]
+  },
+  {
+   "es": "Gestión de la relación con el cliente",
+   "en": "Customer Relationship Management",
+   "que_mide": "Qué tan bien se gestiona la relación con los clientes de proyectos.",
+   "niveles": [
+    "Nivel 1 - Basic customer interaction (interacción básica): comunicación reactiva y sin seguimiento de satisfacción",
+    "Nivel 2 - Standardized customer management (gestión estandarizada): procesos consistentes y medición básica de satisfacción",
+    "Nivel 3 - Integrated customer engagement (compromiso integrado): estrategias completas y comunicación proactiva",
+    "Nivel 4 - Strategic customer partnership (alianza estratégica con el cliente): análisis predictivo y cocreación de valor",
+    "Nivel 5 - Transformational customer collaboration (colaboración transformadora): IA y ajuste en tiempo real de estrategias"
+   ]
+  },
+  {
+   "es": "Análisis de datos y reportes",
+   "en": "Data Analytics and Reporting",
+   "que_mide": "Qué tan útiles, oportunos y predictivos son los datos y reportes de la PMO.",
+   "niveles": [
+    "Nivel 1 - Basic reporting (reporte básico): informes manuales, estáticos y descriptivos",
+    "Nivel 2 - Standardized reporting (reporte estandarizado): plantillas, validación de datos y tendencias básicas",
+    "Nivel 3 - Integrated analytics (analítica integrada): inteligencia de negocio, tableros en tiempo real y primeras predicciones",
+    "Nivel 4 - Strategic insight generation (generación de información estratégica): analítica prescriptiva que guía decisiones",
+    "Nivel 5 - Intelligent performance optimization (optimización inteligente): insights automatizados con IA y aprendizaje automático"
+   ]
+  },
+  {
+   "es": "Gestión de problemas (issues)",
+   "en": "Issue Management",
+   "que_mide": "Qué tan anticipada y sistemática es la gestión de problemas (issues).",
+   "niveles": [
+    "Nivel 1 - Reactive issue handling (manejo reactivo): sin sistema de seguimiento",
+    "Nivel 2 - Basic issue tracking (seguimiento básico): registro de problemas y priorización básica",
+    "Nivel 3 - Proactive issue management (gestión proactiva): causa raíz, escalamiento e integración con riesgos",
+    "Nivel 4 - Strategic issue prevention (prevención estratégica): analítica predictiva y lecciones que cambian prácticas",
+    "Nivel 5 - Continuous improvement ecosystem (ecosistema de mejora continua): base central, alertas automáticas, IA y terceros integrados"
+   ]
+  },
+  {
+   "es": "Mentoría y coaching",
+   "en": "Mentoring and Coaching",
+   "que_mide": "Qué tan estructurado y estratégico es el apoyo de mentoría y coaching.",
+   "niveles": [
+    "Nivel 1 - Ad hoc support (apoyo ad hoc): informal y reactivo",
+    "Nivel 2 - Structured mentoring program (programa de mentoría estructurado): relaciones formales, enfocado en gerentes nuevos o con dificultades",
+    "Nivel 3 - Comprehensive coaching framework (marco integral de coaching): diferencia mentoría y coaching, cubre todos los niveles y mide mejoras",
+    "Nivel 4 - Strategic talent development (desarrollo estratégico del talento): emparejamiento sofisticado y vínculo con la sucesión",
+    "Nivel 5 - Transformational leadership development (desarrollo de liderazgo transformador): IA para experiencias personalizadas"
+   ]
+  },
+  {
+   "es": "Gestión del desempeño",
+   "en": "Performance Management",
+   "que_mide": "Qué tan completa y predictiva es la medición del desempeño de programas y proyectos.",
+   "niveles": [
+    "Nivel 1 - Basic monitoring (monitoreo básico): solo tiempo y costo, reporte reactivo",
+    "Nivel 2 - Standardized tracking (seguimiento estandarizado): indicadores clave regulares y revisiones más frecuentes",
+    "Nivel 3 - Integrated performance management (gestión integrada): análisis sofisticado, valor ganado y vínculo con la estrategia",
+    "Nivel 4 - Predictive performance optimization (optimización predictiva): pronóstico, seguimiento en tiempo real y alertas automáticas",
+    "Nivel 5 - Intelligent performance enhancement (mejora inteligente): IA y aprendizaje automático con recomendaciones automatizadas"
+   ]
+  },
+  {
+   "es": "Gestión de programas",
+   "en": "Program Management",
+   "que_mide": "Qué tan experimentados y estratégicos son los gerentes de programa que provee la PMO.",
+   "niveles": [
+    "Nivel 1 - Basic coordination (coordinación básica): gerentes de programa ad hoc con poca autoridad",
+    "Nivel 2 - Structured program management (gestión estructurada): objetivos ligados a la estrategia y reporte básico",
+    "Nivel 3 - Integrated program governance (gobernanza integrada de programas): gerentes con experiencia, dependencias bien manejadas y beneficios gestionados",
+    "Nivel 4 - Strategic program alignment (alineación estratégica): programas como motores de la estrategia, con modelos y analítica",
+    "Nivel 5 - Transformational program leadership (liderazgo transformador): gerentes de élite que crean nuevas capacidades"
+   ]
+  },
+  {
+   "es": "Gestión de proyectos",
+   "en": "Project Management",
+   "que_mide": "Qué tan preparados, estandarizados y dedicados son los gerentes de proyecto que provee la PMO.",
+   "niveles": [
+    "Nivel 1 - Basic execution (ejecución básica): gerentes a tiempo parcial con poca estandarización",
+    "Nivel 2 - Standardized processes (procesos estandarizados): plantillas y herramientas, mejor seguimiento",
+    "Nivel 3 - Integrated management (gestión integrada): prácticas completas ligadas a la estrategia, riesgos y comunicación con interesados",
+    "Nivel 4 - Optimized performance (desempeño optimizado): mezcla de tiempo parcial y completo, con analítica predictiva",
+    "Nivel 5 - Innovative leadership (liderazgo innovador): gerentes de vanguardia que usan IA y entregan valor transformacional"
+   ]
+  },
+  {
+   "es": "Servicios de apoyo a proyectos",
+   "en": "Project Support Services",
+   "que_mide": "Qué tan proactivo e integrado es el apoyo administrativo a los equipos de proyecto.",
+   "niveles": [
+    "Nivel 1 - Basic administrative support (apoyo administrativo básico): a pedido y reactivo",
+    "Nivel 2 - Standardized support services (servicios estandarizados): conjunto definido con plantillas y niveles de servicio",
+    "Nivel 3 - Comprehensive project enablement (habilitación integral): apoyo proactivo e integrado con niveles de servicio cumplidos",
+    "Nivel 4 - Strategic support optimization (optimización estratégica del apoyo): analítica para prever necesidades",
+    "Nivel 5 - Intelligent project assistance (asistencia inteligente): IA y automatización de tareas rutinarias"
+   ]
+  },
+  {
+   "es": "Aseguramiento de la calidad",
+   "en": "Quality Assurance",
+   "que_mide": "Qué tan preventiva y predictiva es la gestión de la calidad.",
+   "niveles": [
+    "Nivel 1 - Basic quality checks (revisiones básicas): al final del proyecto, enfocadas en detectar defectos",
+    "Nivel 2 - Standardized quality processes (procesos estandarizados): estándares y controles en hitos",
+    "Nivel 3 - Integrated quality management (gestión integrada): prevención junto con detección y mejora continua",
+    "Nivel 4 - Predictive quality optimization (optimización predictiva): predice problemas y los estándares son referentes",
+    "Nivel 5 - Intelligent quality enhancement (mejora inteligente): IA y ajustes de calidad en tiempo real"
+   ]
+  },
+  {
+   "es": "Gestión de riesgos",
+   "en": "Risk Management",
+   "que_mide": "Qué tan completo e integrado es el tratamiento del riesgo.",
+   "niveles": [
+    "Nivel 1 - Basic identification (identificación básica): documentación mínima y respuestas reactivas",
+    "Nivel 2 - Standardized process (proceso estandarizado): análisis cualitativo básico y revisiones regulares",
+    "Nivel 3 - Integrated approach (enfoque integrado): métodos cuantitativos y agregación de riesgos en el programa",
+    "Nivel 4 - Strategic risk management (gestión estratégica del riesgo): modelos y escenarios, apetito de riesgo definido y gestión de oportunidades",
+    "Nivel 5 - Predictive risk intelligence (inteligencia predictiva del riesgo): IA, evaluación en tiempo real y modelado de impactos en cascada"
+   ]
+  },
+  {
+   "es": "Servicios especializados",
+   "en": "Specialized Services",
+   "que_mide": "Qué tan organizada y estratégica es la oferta de expertos especializados.",
+   "niveles": [
+    "Nivel 1 - Ad hoc expertise (expertos ad hoc): se buscan caso por caso, a menudo externos",
+    "Nivel 2 - Defined specialty areas (áreas definidas): servicios definidos y primeros expertos internos",
+    "Nivel 3 - Integrated specialized support (apoyo especializado integrado): red de expertos internos y externos, integrados en los equipos",
+    "Nivel 4 - Strategic capability enhancement (refuerzo estratégico de capacidades): centro de excelencia alineado a capacidades estratégicas",
+    "Nivel 5 - Innovative specialization leadership (liderazgo en especialización innovadora): expertos de talla mundial que incorporan IA"
+   ]
+  },
+  {
+   "es": "Participación de interesados",
+   "en": "Stakeholder Engagement",
+   "que_mide": "Qué tan analítica y estratégica es la gestión de los interesados.",
+   "niveles": [
+    "Nivel 1 - Basic stakeholder identification (identificación básica): poco análisis y comunicación reactiva",
+    "Nivel 2 - Structured stakeholder analysis (análisis estructurado): procesos consistentes y planes básicos de participación",
+    "Nivel 3 - Comprehensive stakeholder engagement (participación integral): análisis sofisticado de influencia e interés, integrado a los procesos",
+    "Nivel 4 - Strategic stakeholder alignment (alineación estratégica): análisis predictivo y relaciones a nivel de portafolio",
+    "Nivel 5 - Transformational stakeholder collaboration (colaboración transformadora): estrategias ajustadas en tiempo real con IA"
+   ]
+  }
+ ],
+ "terminos": [
+  {
+   "es": "Madurez del servicio",
+   "en": "Service maturity",
+   "definicion": "Grado de complejidad, capacidad e impacto con que la PMO presta un servicio, medido en una escala de 1 a 5."
+  },
+  {
+   "es": "Análisis de brechas",
+   "en": "Gap analysis",
+   "definicion": "Comparación entre el nivel de madurez actual y el deseado de cada servicio para decidir dónde mejorar."
+  },
+  {
+   "es": "Madurez estratégica, táctica y operativa",
+   "en": "Strategic, tactical and operational maturity",
+   "definicion": "Tres porcentajes calculados sobre las categorías de servicios; muestran en qué dimensión está la PMO más o menos madura."
+  },
+  {
+   "es": "Volante de la PMO que genera valor",
+   "en": "Value-generating PMO flywheel",
+   "definicion": "Ciclo del PMO Value Ring; el paso 8 es la mejora de servicios y esta evaluación es su instrumento."
+  }
+ ],
+ "trampas": [
+  "Creer que todo servicio debe llegar al nivel 5. El texto dice que el nivel máximo no siempre es necesario ni adecuado.",
+  "Pensar que los niveles tienen los mismos nombres en todos los servicios. Cada servicio nombra sus niveles de forma distinta, aunque con un patrón parecido.",
+  "Confundir madurez con cantidad de servicios: la medición califica qué tan bien se presta cada servicio.",
+  "Confundir el X3 con el X2: el X3 evalúa la PMO y el X2 recoge lo que esperan los clientes."
+ ],
+ "reflexion": [
+  "Elija tres servicios de su PMO y ubíquelos en un nivel del 1 al 5. ¿Qué evidencia respalda cada puntaje?",
+  "¿Cuál es el nivel deseado de cada uno según la estrategia y los recursos de su entidad? ¿Por qué no sería necesario el nivel 5?",
+  "¿Qué servicios operativos concentran más brechas y cuáles de esas brechas afectan resultados que piden sus clientes (X2)?"
+ ],
+ "tarjetas": [
+  {
+   "frente": "¿Cuántos servicios y cuántos niveles tiene el X3?",
+   "reverso": "26 servicios, cada uno con 5 niveles de madurez."
+  },
+  {
+   "frente": "¿Cómo se agrupan los 26 servicios en el X3?",
+   "reverso": "Estratégicos 1-7, tácticos 8-12 y operativos 13-26."
+  },
+  {
+   "frente": "¿Qué escala de puntaje se usa?",
+   "reverso": "De 1 (baja madurez) a 5 (alta madurez) por servicio."
+  },
+  {
+   "frente": "¿Cómo se calcula el porcentaje de madurez de una categoría?",
+   "reverso": "Suma de puntos de la categoría / (n.º de servicios x 5) x 100."
+  },
+  {
+   "frente": "¿Cuáles son los 7 pasos para usar la evaluación?",
+   "reverso": "Evaluación, brechas, priorización, planes de acción, implementación, monitoreo y ajuste, reevaluación."
+  },
+  {
+   "frente": "¿Cómo se determina el nivel deseado de madurez?",
+   "reverso": "Según las necesidades y los objetivos estratégicos; el nivel máximo no siempre es necesario."
+  },
+  {
+   "frente": "¿Con qué paso del PMO Value Ring se relaciona el X3?",
+   "reverso": "Con el paso 8 del volante de generación de valor (mejora de servicios, Section 21)."
+  },
+  {
+   "frente": "¿Qué caracteriza al nivel 1 de un servicio?",
+   "reverso": "Es reactivo o ad hoc, sin proceso estándar ni medición sistemática."
+  },
+  {
+   "frente": "¿Qué caracteriza al nivel 3?",
+   "reverso": "Procesos completos, integrados y proactivos con el resto de la gestión."
+  },
+  {
+   "frente": "¿Qué caracteriza al nivel 5?",
+   "reverso": "Innovación, IA y aprendizaje automático, y reconocimiento como referente del sector."
+  },
+  {
+   "frente": "¿Qué criterios se usan para priorizar mejoras?",
+   "reverso": "El tamaño de la brecha y el impacto potencial en el desempeño de la organización."
+  },
+  {
+   "frente": "¿Qué tres porcentajes resultan de la evaluación?",
+   "reverso": "Madurez estratégica, táctica y operativa."
+  }
+ ],
+ "preguntas": [
+  {
+   "enunciado": "La PMO de una entidad evalúa sus servicios y obtiene 24 puntos en los siete estratégicos. ¿Qué porcentaje de madurez estratégica tiene?",
+   "opciones": [
+    "24 %",
+    "48 %",
+    "68,6 %",
+    "100 %"
+   ],
+   "correcta": 2,
+   "explicacion": "El total posible es 7 x 5 = 35. El porcentaje es 24 / 35 x 100, aproximadamente 68,6 %.",
+   "nivel": "aplicar"
+  },
+  {
+   "enunciado": "Tras la evaluación, el director pide llevar todos los servicios al nivel 5. ¿Qué responde el X3?",
+   "opciones": [
+    "Es el objetivo obligatorio de toda PMO",
+    "Solo aplica a servicios operativos",
+    "El nivel deseado depende de las necesidades y la estrategia; el máximo no siempre es necesario",
+    "El nivel 5 no existe para los servicios tácticos"
+   ],
+   "correcta": 2,
+   "explicacion": "El análisis de brechas compara contra el nivel deseado, que se fija según necesidades y estrategia. No es obligatorio alcanzar el nivel 5.",
+   "nivel": "comprender"
+  },
+  {
+   "enunciado": "Después de medir los niveles actuales y los deseados, ¿qué paso sigue en el uso de la evaluación?",
+   "opciones": [
+    "Reevaluación",
+    "Implementación",
+    "Priorización de áreas de mejora",
+    "Monitoreo y ajuste"
+   ],
+   "correcta": 2,
+   "explicacion": "El orden es evaluación, análisis de brechas, priorización, planificación, implementación, monitoreo y reevaluación.",
+   "nivel": "recordar"
+  },
+  {
+   "enunciado": "¿En qué categoría está el servicio de Knowledge Management?",
+   "opciones": [
+    "Estratégico",
+    "Táctico",
+    "Operativo",
+    "No se clasifica"
+   ],
+   "correcta": 1,
+   "explicacion": "Los tácticos son los servicios 8 a 12: Knowledge Management, Methodologies and Frameworks, Resource Management, Systems and Tools y Training and Development.",
+   "nivel": "recordar"
+  },
+  {
+   "enunciado": "Una PMO tiene un servicio con repositorio central y plantillas estándar, pero el uso es desigual. ¿En qué nivel del patrón común encaja?",
+   "opciones": [
+    "Nivel 1, reactivo",
+    "Nivel 2, estandarizado",
+    "Nivel 4, estratégico",
+    "Nivel 5, innovador"
+   ],
+   "correcta": 1,
+   "explicacion": "Procesos y plantillas definidos pero aplicados de forma irregular es lo propio del nivel 2.",
+   "nivel": "aplicar"
+  },
+  {
+   "enunciado": "¿Qué instrumento del PMO Value Ring respalda el X3?",
+   "opciones": [
+    "Paso 8 del volante de valor: mejora de servicios",
+    "La definición de tipos de PMO",
+    "Las competencias críticas del X4",
+    "La lista de 30 resultados del X2"
+   ],
+   "correcta": 0,
+   "explicacion": "El texto dice que debe usarse para aplicar el paso 8 del volante de la PMO que genera valor, descrito en Section 21.",
+   "nivel": "comprender"
+  },
+  {
+   "enunciado": "Una PMO presta 5 servicios operativos y obtiene 15 puntos. Según el procedimiento, ¿cuál es su madurez operativa?",
+   "opciones": [
+    "15 %",
+    "30 %",
+    "60 %",
+    "75 %"
+   ],
+   "correcta": 2,
+   "explicacion": "El total posible es 5 x 5 = 25; 15 / 25 x 100 = 60 %.",
+   "nivel": "aplicar"
+  }
+ ]
+}

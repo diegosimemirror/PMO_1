@@ -1,0 +1,616 @@
+{
+  "id": "c23",
+  "numero": 23,
+  "parte": 3,
+  "titulo_es": "Paso 10: Reconocimiento del valor",
+  "titulo_en": "Step 10: Value Recognition",
+  "paginas": "231-243",
+  "idea_central": "El reconocimiento del valor cierra el volante asegurando que los clientes perciban, aprecien y hagan suyo el valor que la PMO entrega, cerrando la brecha entre valor entregado y valor percibido.",
+  "por_que_importa": "Entregar resultados no basta: si los clientes no los reconocen, la PMO pierde apoyo, recursos y credibilidad. Este paso sostiene la PMO en el tiempo y prepara el siguiente ciclo, porque clientes que reconocen el valor son más receptivos a la nueva construcción de conciencia.",
+  "resumen": [
+    "El paso 10 (Value Recognition) garantiza que los clientes no solo reciban beneficios, sino que los reconozcan, aprecien e interioricen. Convierte resultados tangibles en activos organizacionales reconocidos y es clave para la sostenibilidad de la PMO.",
+    "Se conecta con varios pasos del PMO Value Ring: se apoya en la construcción de conciencia (paso 1) y la evaluación de necesidades (paso 2), complementa la propuesta de valor (3), el desarrollo del servicio (4) y la entrega de valor (9) como mecanismo de validación, y prepara el siguiente ciclo del volante.",
+    "El contraste central con el paso 9: la entrega de valor está orientada a la evidencia, con indicadores cuantitativos que responden si la PMO alcanzó sus metas. El reconocimiento está orientado a la percepción, con indicadores en gran parte cualitativos (satisfacción, alineación estratégica, reputación de confiabilidad) que responden si los clientes sienten que la PMO es un socio valioso. Juntos dan una visión completa.",
+    "La tabla 23-1 da ejemplos de indicadores por resultado, y el libro añade ocho indicadores generales (por ejemplo NPS, confianza, percepción como socio estratégico) y cinco categorías posibles para agruparlos.",
+    "La implementación tiene seis grupos de actividades: encuestas de percepción de valor, talleres de reconocimiento, un tablero de reconocimiento, campañas de narración (storytelling), un sistema de retroalimentación de 360 grados y eventos de reconocimiento.",
+    "Autoevaluación de 30 preguntas (6 secciones de 5; 30 a 150 puntos). El capítulo cierra el recorrido del volante: cada rotación abre nuevas oportunidades y la recepción positiva informa la próxima construcción de conciencia y la evaluación de necesidades."
+  ],
+  "puntos_clave": [
+    "Reconocimiento del valor = que los clientes perciban, aprecien e interioricen el valor entregado.",
+    "Paso 9 es evidencia y datos cuantitativos; paso 10 es percepción y datos mayormente cualitativos.",
+    "La pregunta guía del paso 10: ¿los clientes sienten que la PMO es un socio valioso?",
+    "El reconocimiento busca cerrar la brecha entre valor entregado y valor percibido.",
+    "Los indicadores generales incluyen NPS, nivel de confianza, percepción como socio estratégico, satisfacción global, reputación de innovación, alineación cultural, contribución al aprendizaje y percepción del impacto organizacional.",
+    "Cinco categorías de indicadores: satisfacción con la entrega, alineación estratégica, confianza y credibilidad, relación y colaboración, e innovación y mejora continua.",
+    "Seis grupos de actividades: encuestas, talleres, tablero, storytelling, retroalimentación 360 y eventos.",
+    "Una brecha grande entre valor entregado (paso 9) y percibido (paso 10) puede señalar problemas de comunicación o expectativas.",
+    "El propio proceso de encuesta se usa como herramienta de relación con el cliente.",
+    "El reconocimiento alimenta el siguiente ciclo, empezando otra vez en el paso 1."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Entrega de valor frente a reconocimiento del valor (pasos 9 y 10)",
+      "nombre_en": "Value Delivery (Step 9) vs. Value Recognition (Step 10)",
+      "pagina": 233,
+      "nota": "Cuadro de síntesis propio, armado a partir de la comparación que hace el libro entre ambos pasos.",
+      "items": [
+        {
+          "es": "Paso 9: entrega de valor",
+          "en": "Step 9: Value Delivery",
+          "detalle": "Orientado a la evidencia; indicadores cuantitativos, objetivos y de resultados; responde si la PMO alcanzó sus metas; la satisfacción se mide respecto a resultados específicos."
+        },
+        {
+          "es": "Paso 10: reconocimiento del valor",
+          "en": "Step 10: Value Recognition",
+          "detalle": "Orientado a la percepción; indicadores en gran parte cualitativos y subjetivos (satisfacción, alineación, reputación); responde si los clientes ven a la PMO como un socio valioso."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Tabla 23-1: ejemplos de indicadores de reconocimiento por resultado",
+      "nombre_en": "Table 23-1. Examples of Value Recognition Performance Indicators",
+      "pagina": 234,
+      "nota": "Patrón: el mismo resultado de la tabla 22-1 pero medido desde la percepción del cliente.",
+      "items": [
+        {
+          "es": "Mayor disponibilidad de recursos calificados: percepción del cliente sobre la pericia de los recursos",
+          "en": "Better availability of skilled resources: PMO customer perception of resource expertise",
+          "detalle": "Mide la satisfacción con la pericia de gerentes de programas y proyectos y la confianza en la calidad de recursos."
+        },
+        {
+          "es": "Mejor priorización de proyectos: percepción de la efectividad de la priorización",
+          "en": "Better project prioritization: PMO customer perception of project prioritization effectiveness",
+          "detalle": "Mide la satisfacción de ejecutivos con la alineación de la priorización a metas estratégicas."
+        },
+        {
+          "es": "Mejor disponibilidad de información: satisfacción con la accesibilidad de la información",
+          "en": "Improved availability of information: PMO customer satisfaction with information accessibility",
+          "detalle": "Evalúa qué tan accesible y útil encuentran los usuarios los datos de proyectos para decidir."
+        },
+        {
+          "es": "Mejores tasas de éxito: percepción de la consistencia del éxito de los proyectos",
+          "en": "Improved success rates: PMO customer perception of project success consistency",
+          "detalle": "Evalúa la confianza en que la PMO habilita proyectos exitosos de forma consistente."
+        },
+        {
+          "es": "Menor exposición al riesgo: confianza del cliente en la gestión de riesgos",
+          "en": "Reduction of risk exposure: PMO customer confidence in risk management",
+          "detalle": "Mide la confianza en los esfuerzos proactivos de mitigación de la PMO."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Indicadores generales de reconocimiento del valor",
+      "nombre_en": "General value recognition indicators",
+      "pagina": 234,
+      "nota": "Miden la reputación y el valor percibido global de la PMO, no un resultado puntual.",
+      "items": [
+        {
+          "es": "Índice Net Promoter (NPS) de la PMO",
+          "en": "Net Promoter Score (NPS) for the PMO",
+          "detalle": "Probabilidad de que los clientes recomienden los servicios; refleja satisfacción general y lealtad."
+        },
+        {
+          "es": "Nivel general de confianza en la PMO",
+          "en": "General trust level in the PMO",
+          "detalle": "Confianza de líderes ejecutivos y clientes clave en que la PMO entrega servicios valiosos y confiables."
+        },
+        {
+          "es": "Percepción de la PMO como socio estratégico",
+          "en": "Perception of the PMO as a strategic partner",
+          "detalle": "Si se la ve alineada con metas de largo plazo y actor crítico para lograr objetivos estratégicos."
+        },
+        {
+          "es": "Puntaje de satisfacción global con los servicios",
+          "en": "Overall satisfaction score with PMO services",
+          "detalle": "Visión de alto nivel de la satisfacción con calidad, relevancia y eficacia del apoyo."
+        },
+        {
+          "es": "Reputación de innovación y adaptabilidad",
+          "en": "Reputation for innovation and adaptability",
+          "detalle": "Percepción de la capacidad de evolucionar e introducir nuevas prácticas o herramientas."
+        },
+        {
+          "es": "Alineación con la cultura y los valores de la organización",
+          "en": "Alignment with organizational culture and values",
+          "detalle": "Qué tanto se siente que la PMO encarna y respalda los valores y normas centrales."
+        },
+        {
+          "es": "Contribución al aprendizaje y a la madurez organizacional",
+          "en": "PMO contributions to organizational learning and maturity development",
+          "detalle": "Percepción de su papel en una cultura de aprendizaje y en la madurez de la dirección de proyectos."
+        },
+        {
+          "es": "Percepción del impacto en el éxito organizacional",
+          "en": "Customer perceptions of the PMO's impact on organizational success",
+          "detalle": "Cómo se ve su aporte al éxito global, más allá de proyectos o iniciativas individuales."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Categorías de indicadores de reconocimiento del valor",
+      "nombre_en": "Value recognition indicator categories",
+      "pagina": 235,
+      "nota": "El libro las presenta como categorías posibles (some possible categories), no como lista cerrada.",
+      "items": [
+        {
+          "es": "Satisfacción con la entrega",
+          "en": "Delivery satisfaction indicators",
+          "detalle": "Percepción de la calidad de los resultados, por ejemplo con la calidad de proyectos completados."
+        },
+        {
+          "es": "Alineación estratégica",
+          "en": "Strategic alignment indicators",
+          "detalle": "Cuánto se percibe que la PMO se alinea con las metas, por ejemplo la opinión de ejecutivos sobre su contribución."
+        },
+        {
+          "es": "Confianza y credibilidad",
+          "en": "Trust and credibility indicators",
+          "detalle": "Confianza en la PMO, por ejemplo en la exactitud y confiabilidad de sus reportes y datos."
+        },
+        {
+          "es": "Relación y colaboración",
+          "en": "Relationship and collaboration indicators",
+          "detalle": "Calidad de la interacción, por ejemplo satisfacción con el apoyo y la comunicación en las etapas de los proyectos."
+        },
+        {
+          "es": "Innovación y mejora continua",
+          "en": "Innovation and continuous improvement indicators",
+          "detalle": "Percepción de capacidad para innovar y mejorar, por ejemplo la respuesta a necesidades cambiantes."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Los seis grupos de actividades del reconocimiento del valor",
+      "nombre_en": "Implementing the Value Recognition Step (6 groups)",
+      "pagina": 236,
+      "nota": "Sirve recordar: encuestar, conversar en talleres, mostrar en tablero, contar historias, escuchar 360 y celebrar en eventos.",
+      "items": [
+        {
+          "es": "Encuestas de percepción de valor del cliente",
+          "en": "Conducting PMO Customer Value Perception Surveys",
+          "detalle": "Diseño y análisis, reporte y relación con el cliente."
+        },
+        {
+          "es": "Talleres de reconocimiento del valor",
+          "en": "Facilitating PMO Value Recognition Workshops",
+          "detalle": "Talleres interactivos, documentación de ideas y seguimiento posterior."
+        },
+        {
+          "es": "Tablero de reconocimiento del valor",
+          "en": "Developing and Maintaining a PMO Value Recognition Dashboard",
+          "detalle": "Tablero dinámico, accesible, personalizable, con visibilidad y gamificación."
+        },
+        {
+          "es": "Campañas de narración del valor",
+          "en": "Conducting PMO Value Storytelling Campaigns",
+          "detalle": "Historias, calendario de contenido, eventos y medición."
+        },
+        {
+          "es": "Sistema de retroalimentación de 360 grados",
+          "en": "Implementing a 360-Degree PMO Value Feedback System",
+          "detalle": "Proceso de retroalimentación, tendencias y foros."
+        },
+        {
+          "es": "Eventos de reconocimiento del valor",
+          "en": "Organizing PMO Value Recognition Events",
+          "detalle": "Eventos pequeños y grandes, expansión, colaboración externa, participación ejecutiva y medición."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Encuestas de percepción de valor",
+      "nombre_en": "Conducting PMO Customer Value Perception Surveys",
+      "pagina": 236,
+      "items": [
+        {
+          "es": "Diseño y análisis de la encuesta",
+          "en": "Survey design and analysis",
+          "detalle": "Escalas cuantitativas y preguntas abiertas, segmentación por grupo de clientes y análisis de brechas entre valor esperado y percibido."
+        },
+        {
+          "es": "Reporte de la encuesta",
+          "en": "Survey reporting",
+          "detalle": "Informes con visualizaciones, uso para estrategias futuras, repetición periódica y atención a brechas entre valor entregado y percibido."
+        },
+        {
+          "es": "Relación con el cliente",
+          "en": "Customer engagement",
+          "detalle": "Usar la encuesta como herramienta de relación y devolver hallazgos y planes de acción a los participantes."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Talleres de reconocimiento del valor",
+      "nombre_en": "Facilitating PMO Value Recognition Workshops",
+      "pagina": 236,
+      "items": [
+        {
+          "es": "Talleres interactivos",
+          "en": "Interactive workshops",
+          "detalle": "Grupos diversos de clientes; inicio con logros y métricas; ejercicios como el mapeo de valor."
+        },
+        {
+          "es": "Documentación de ideas",
+          "en": "Insights documentation",
+          "detalle": "Documentar sugerencias, compartir un resumen y repetir los talleres de forma regular (trimestral o semestral)."
+        },
+        {
+          "es": "Seguimiento posterior al taller",
+          "en": "Post-workshop engagement",
+          "detalle": "Ver cómo cambiaron percepciones o acciones."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Tablero de reconocimiento del valor",
+      "nombre_en": "Developing and Maintaining a PMO Value Recognition Dashboard",
+      "pagina": 237,
+      "items": [
+        {
+          "es": "Tablero de reconocimiento del valor",
+          "en": "Value recognition dashboard",
+          "detalle": "Métricas clave como puntajes de satisfacción, uso de servicios, solicitudes de participación de la PMO y menciones en comunicaciones ejecutivas."
+        },
+        {
+          "es": "Accesibilidad del tablero",
+          "en": "Dashboard accessibility",
+          "detalle": "Disponible para equipo y clientes; usado en reuniones; revisado según retroalimentación."
+        },
+        {
+          "es": "Tableros personalizados",
+          "en": "Customized dashboards",
+          "detalle": "Vistas por grupo de clientes y entrada de observaciones por los propios clientes."
+        },
+        {
+          "es": "Visibilidad de la PMO",
+          "en": "Provide visibility of the PMO",
+          "detalle": "Sección de historia de valor del mes y alertas por cambios significativos."
+        },
+        {
+          "es": "Enfoque de gamificación",
+          "en": "Gamification approach",
+          "detalle": "Competencias entre áreas o reconocimiento individual; el tablero también como herramienta de aprendizaje."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Campañas de narración del valor",
+      "nombre_en": "Conducting PMO Value Storytelling Campaigns",
+      "pagina": 238,
+      "items": [
+        {
+          "es": "Campañas de narración",
+          "en": "Storytelling campaigns",
+          "detalle": "Recoger historias diversas, capacitar al equipo y usar formatos variados (casos, video, podcast, mapas de recorrido)."
+        },
+        {
+          "es": "Calendario de contenido",
+          "en": "Storytelling content calendar",
+          "detalle": "Flujo constante de historias; colaboración con comunicaciones; animar a los clientes a contar las suyas."
+        },
+        {
+          "es": "Eventos de narración",
+          "en": "Storytelling events",
+          "detalle": "Aprovechar el Día Internacional de la PMO (segundo martes de mayo) y crear un repositorio de historias."
+        },
+        {
+          "es": "Medición de la campaña",
+          "en": "Storytelling campaign measurement",
+          "detalle": "Participación en historias, cambios en solicitudes de servicio y mejora en encuestas de percepción."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Sistema de retroalimentación de 360 grados",
+      "nombre_en": "Implementing a 360-Degree PMO Value Feedback System",
+      "pagina": 238,
+      "items": [
+        {
+          "es": "Proceso de retroalimentación",
+          "en": "Feedback process",
+          "detalle": "Mapear puntos de contacto y usar encuestas rápidas, entrevistas en hitos, formularios en línea y chatbots con IA."
+        },
+        {
+          "es": "Identificar tendencias",
+          "en": "Identifying trends",
+          "detalle": "Detectar tendencias, puntos de dolor y valor excepcional; ciclo cerrado con los clientes."
+        },
+        {
+          "es": "Foros de retroalimentación",
+          "en": "Feedback forums",
+          "detalle": "Sesiones grupales facilitadas; alertas de valor que notifican a la dirección de la PMO."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Eventos de reconocimiento del valor",
+      "nombre_en": "Organizing PMO Value Recognition Events",
+      "pagina": 239,
+      "items": [
+        {
+          "es": "Eventos de reconocimiento",
+          "en": "PMO value recognition events",
+          "detalle": "Sesiones pequeñas y frecuentes (PMO Value Spotlight) y eventos de exposición (PMO Value Expo)."
+        },
+        {
+          "es": "Difusión del reconocimiento en la organización",
+          "en": "Spreading PMO value recognition within the organization",
+          "detalle": "Una gira por áreas y sedes (PMO Value Roadshow) y competencias (PMO Value Challenge)."
+        },
+        {
+          "es": "Colaboración externa",
+          "en": "External collaboration",
+          "detalle": "Invitar expertos externos para dar perspectiva y validar; recoger retroalimentación con encuestas en vivo."
+        },
+        {
+          "es": "Participación ejecutiva",
+          "en": "Executive engagement",
+          "detalle": "Que altos directivos participen y compartan su visión; documentar con videos, fotos y resúmenes."
+        },
+        {
+          "es": "Medición del impacto",
+          "en": "Impact measurement",
+          "detalle": "Asistencia, participación y encuestas de seguimiento sobre percepción de valor."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Niveles de interpretación de la autoevaluación (30-150 puntos)",
+      "nombre_en": "Scoring and Interpretation",
+      "pagina": 242,
+      "nota": "Seis secciones de cinco preguntas, que reproducen los seis grupos de actividades.",
+      "items": [
+        {
+          "es": "Excelente",
+          "en": "Excellent",
+          "detalle": "134 a 150 puntos."
+        },
+        {
+          "es": "Bueno",
+          "en": "Good",
+          "detalle": "114 a 133 puntos."
+        },
+        {
+          "es": "Promedio",
+          "en": "Average",
+          "detalle": "89 a 113 puntos."
+        },
+        {
+          "es": "Deficiente",
+          "en": "Poor",
+          "detalle": "59 a 88 puntos."
+        },
+        {
+          "es": "Crítico",
+          "en": "Critical",
+          "detalle": "30 a 58 puntos: empezar con canales de comunicación, medición de percepción y cierre de brechas."
+        }
+      ]
+    }
+  ],
+  "terminos": [
+    {
+      "es": "Reconocimiento del valor",
+      "en": "Value recognition",
+      "definicion": "Paso 10: lograr que los clientes reconozcan, aprecien e interioricen el valor entregado, cerrando la brecha entre valor entregado y percibido."
+    },
+    {
+      "es": "Valor percibido",
+      "en": "Perceived value",
+      "definicion": "Cómo entienden y valoran los clientes lo que la PMO aporta; se mide con indicadores mayormente cualitativos."
+    },
+    {
+      "es": "Índice Net Promoter (NPS)",
+      "en": "Net Promoter Score (NPS)",
+      "definicion": "Indicador de la probabilidad de que los clientes recomienden los servicios de la PMO; refleja satisfacción y lealtad (es una marca registrada)."
+    },
+    {
+      "es": "Retroalimentación de 360 grados",
+      "en": "360-degree feedback",
+      "definicion": "Sistema que recoge percepciones del valor en todos los puntos de contacto con los clientes."
+    },
+    {
+      "es": "Mapeo de valor",
+      "en": "Value mapping",
+      "definicion": "Ejercicio de taller en que los participantes representan visualmente cómo los servicios conectan con resultados de la organización."
+    },
+    {
+      "es": "Día Internacional de la PMO",
+      "en": "International PMO Day",
+      "definicion": "Celebración mundial el segundo martes de mayo, que el libro sugiere aprovechar para eventos de narración del valor."
+    }
+  ],
+  "trampas": [
+    "Confundir entregar valor con que sea reconocido: se puede haber logrado resultados medibles sin que los clientes lo perciban, y viceversa.",
+    "Creer que el reconocimiento es publicidad vacía: el libro lo construye sobre resultados reales del paso 9 y sobre datos de percepción, no solo comunicación.",
+    "Pensar que los indicadores del paso 10 son idénticos a los del paso 9: aquí son perceptuales; incluso los de satisfacción son sobre percepción general.",
+    "Considerar el ciclo terminado en el paso 10: el volante es continuo y el reconocimiento prepara la construcción de conciencia del siguiente ciclo.",
+    "Usar la encuesta solo para obtener datos: también es una herramienta de relación, y debe devolverse a los participantes lo hallado y hecho."
+  ],
+  "reflexion": [
+    "¿Los directivos de tu entidad reconocen el aporte de la oficina de proyectos? ¿En qué evidencias lo notas (menciones, solicitudes de participación, presupuesto)?",
+    "¿Qué historia de impacto de la PMO podrías contar con un resultado concreto y un cliente dispuesto a testificar?",
+    "¿Qué brecha percibes entre lo que la PMO entrega y lo que los usuarios creen que entrega, y a qué se debe?"
+  ],
+  "paso": {
+    "numero": 10,
+    "objetivo": "Asegurar que los clientes perciban, aprecien e interioricen el valor que la PMO entrega, y usar esa percepción para sostener apoyo y alimentar el siguiente ciclo.",
+    "entradas": [
+      "Resultados medibles y reportes de valor del paso 9",
+      "Expectativas y necesidades identificadas en los pasos 1 y 2 (inferido)",
+      "Percepciones y retroalimentación de los clientes"
+    ],
+    "actividades": [
+      "Realizar encuestas de percepción de valor",
+      "Facilitar talleres de reconocimiento del valor",
+      "Desarrollar y mantener un tablero de reconocimiento",
+      "Llevar a cabo campañas de narración (storytelling)",
+      "Implementar un sistema de retroalimentación de 360 grados",
+      "Organizar eventos de reconocimiento del valor"
+    ],
+    "salidas": [
+      "Informes de percepción y de brecha entre valor entregado y percibido",
+      "Tablero de reconocimiento del valor",
+      "Historias de valor, repositorio de casos y eventos realizados",
+      "Apoyo y credibilidad renovados de los clientes y la dirección"
+    ],
+    "conecta_con": "Cierra el ciclo y vuelve al paso 1 (construcción de conciencia) y al paso 2 (evaluación de necesidades): clientes que reconocen el valor son más receptivos y proactivos en el siguiente ciclo."
+  },
+  "tarjetas": [
+    {
+      "frente": "¿Qué es el reconocimiento del valor (paso 10)?",
+      "reverso": "Que los clientes perciban, aprecien e interioricen el valor que entrega la PMO; cierra la brecha entre valor entregado y percibido."
+    },
+    {
+      "frente": "¿Cuál es la diferencia entre paso 9 y paso 10?",
+      "reverso": "El 9 es evidencia con indicadores cuantitativos (¿se lograron las metas?); el 10 es percepción con indicadores mayormente cualitativos (¿me ven como socio valioso?)."
+    },
+    {
+      "frente": "¿Cuáles son los 6 grupos de actividades del paso 10?",
+      "reverso": "Encuestas de percepción, talleres, tablero, campañas de storytelling, retroalimentación 360 y eventos de reconocimiento."
+    },
+    {
+      "frente": "¿Cuáles son las 5 categorías de indicadores de reconocimiento?",
+      "reverso": "Satisfacción con la entrega; alineación estratégica; confianza y credibilidad; relación y colaboración; innovación y mejora continua."
+    },
+    {
+      "frente": "Menciona 4 indicadores generales de reconocimiento.",
+      "reverso": "NPS, nivel de confianza, percepción como socio estratégico y satisfacción global (también innovación, cultura, aprendizaje e impacto organizacional)."
+    },
+    {
+      "frente": "¿Cuántos indicadores generales presenta el libro?",
+      "reverso": "Ocho."
+    },
+    {
+      "frente": "Ejemplo de indicador de la tabla 23-1 para mejor éxito de proyectos.",
+      "reverso": "Percepción del cliente sobre la consistencia del éxito de los proyectos."
+    },
+    {
+      "frente": "¿Qué es el mapeo de valor en un taller?",
+      "reverso": "Ejercicio visual para representar cómo los servicios de la PMO conectan con resultados de la organización."
+    },
+    {
+      "frente": "¿Qué métricas puede mostrar el tablero de reconocimiento?",
+      "reverso": "Satisfacción, uso de servicios, solicitudes de participación de la PMO y menciones en comunicaciones ejecutivas."
+    },
+    {
+      "frente": "¿Qué es la historia de valor del mes?",
+      "reverso": "Una sección del tablero que destaca un ejemplo de impacto de la PMO."
+    },
+    {
+      "frente": "¿Cuándo es el Día Internacional de la PMO?",
+      "reverso": "El segundo martes de mayo; sirve para eventos como un Día de Impacto de la PMO."
+    },
+    {
+      "frente": "¿Qué eventos menciona el libro para reconocer el valor?",
+      "reverso": "PMO Value Spotlight, PMO Value Expo, PMO Value Roadshow y PMO Value Challenge."
+    },
+    {
+      "frente": "¿Qué señala una gran brecha entre valor entregado y percibido?",
+      "reverso": "Posibles problemas de comunicación o desalineación de expectativas."
+    },
+    {
+      "frente": "¿Cuántas preguntas y qué rango tiene la autoevaluación del paso 10?",
+      "reverso": "30 preguntas (6 secciones de 5); de 30 a 150 puntos."
+    }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "La PMO muestra que redujo 20 % los retrasos de proyectos, pero en las entrevistas los directivos dicen que casi no notan su aporte. ¿Qué paso del volante debe reforzar?",
+      "opciones": [
+        "Paso 9, midiendo más indicadores",
+        "Paso 10, para cerrar la brecha entre valor entregado y percibido",
+        "Paso 6, operando más rápido",
+        "Paso 8, mejorando madurez"
+      ],
+      "correcta": 1,
+      "explicacion": "El valor ya se entregó; falta que se reconozca. El paso 10 se ocupa de la percepción y de comunicar el valor.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Qué tipo de pregunta responde mejor el paso 10?",
+      "opciones": [
+        "¿Alcanzó la PMO el 95 % de entrega a tiempo?",
+        "¿Sienten los clientes que la PMO es un socio valioso?",
+        "¿Cuánto ahorró la PMO en costos?",
+        "¿Cuántos SLA se cumplieron este mes?"
+      ],
+      "correcta": 1,
+      "explicacion": "El paso 10 es perceptual. Las otras preguntas son de entrega del servicio o de resultados cuantitativos.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "¿Cuál de estas NO es uno de los seis grupos de actividades del paso 10?",
+      "opciones": [
+        "Campañas de narración del valor",
+        "Sistema de retroalimentación 360",
+        "Análisis cuantitativo de impacto financiero",
+        "Eventos de reconocimiento del valor"
+      ],
+      "correcta": 2,
+      "explicacion": "El análisis cuantitativo de impacto pertenece al paso 9. Las otras tres son actividades del paso 10.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Un ejecutivo propone medir el valor de la PMO solo con el NPS. ¿Qué observación coincide con el libro?",
+      "opciones": [
+        "El NPS es el único indicador válido",
+        "El NPS es un indicador general de percepción; conviene complementarlo con otros y con los datos del paso 9",
+        "El NPS no sirve",
+        "El NPS solo mide eficiencia"
+      ],
+      "correcta": 1,
+      "explicacion": "El libro presenta el NPS entre varios indicadores generales y subraya que entrega y reconocimiento se complementan.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "En un taller de reconocimiento, los participantes dibujan cómo cada servicio de la PMO se conecta con resultados de la organización. ¿Cómo se llama el ejercicio?",
+      "opciones": [
+        "Mapeo de valor",
+        "Análisis de brechas",
+        "Priorización de solicitudes",
+        "Planificación gradual"
+      ],
+      "correcta": 0,
+      "explicacion": "El texto cita el mapeo de valor como ejercicio de los talleres. Las otras son técnicas de otros pasos.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una PMO obtiene 120 puntos en la autoevaluación del paso 10. ¿Cuál es su nivel?",
+      "opciones": [
+        "Excelente",
+        "Bueno",
+        "Promedio",
+        "Deficiente"
+      ],
+      "correcta": 1,
+      "explicacion": "114 a 133 puntos es Bueno; Excelente comienza en 134.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Tras terminar el paso 10, ¿qué ocurre en el volante según el libro?",
+      "opciones": [
+        "El proceso termina definitivamente",
+        "El ciclo se reinicia y el reconocimiento informa la construcción de conciencia y la evaluación de necesidades",
+        "Se vuelve directamente al paso 6",
+        "Se retira la PMO"
+      ],
+      "correcta": 1,
+      "explicacion": "El volante es continuo: el valor reconocido prepara el siguiente ciclo.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Los datos del paso 9 son excelentes pero la encuesta del paso 10 muestra baja percepción en un grupo de clientes. ¿Qué debe hacer la PMO?",
+      "opciones": [
+        "Ignorar la encuesta",
+        "Analizar la brecha entre valor entregado y percibido, que puede revelar problemas de comunicación o expectativas, y actuar",
+        "Eliminar los servicios",
+        "Cambiar de clientes"
+      ],
+      "correcta": 1,
+      "explicacion": "El libro pide atención especial a las brechas entre valor entregado y percibido como señal de problemas de comunicación o de expectativas.",
+      "nivel": "aplicar"
+    }
+  ]
+}

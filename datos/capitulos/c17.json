@@ -1,0 +1,713 @@
+{
+  "id": "c17",
+  "numero": 17,
+  "parte": 3,
+  "titulo_es": "Paso 4: Desarrollo de servicios",
+  "titulo_en": "Step 4: Service Development",
+  "paginas": "169-179",
+  "idea_central": "El desarrollo de servicios convierte la propuesta de valor en servicios concretos y entregables, con enfoque de entrega, procesos, catálogo, métricas, recursos, acuerdos de nivel de servicio y plan de implementación.",
+  "por_que_importa": "Una promesa de valor sin servicios bien diseñados no se cumple. Este paso reúne las decisiones prácticas que hacen que la PMO pueda entregar lo prometido con calidad, con roles claros, indicadores y compromisos que los clientes aceptan.",
+  "resumen": [
+    "El desarrollo de servicios (Service Development) es el paso 4 del volante. Toma los hallazgos de la evaluación de necesidades y las promesas de la propuesta de valor, y los convierte en servicios tangibles que la PMO puede entregar. Es el puente entre entender qué necesitan los clientes y proporcionar las soluciones, y es un proceso iterativo que permite responder a retos cambiantes.",
+    "El capítulo describe siete bloques. Primero, el diseño del enfoque de entrega: se evalúa para cada servicio un espectro que va del servicio completo (la PMO asume toda la responsabilidad) al autoservicio (los clientes operan por sí mismos con herramientas de la PMO), y se construye una matriz de entrega, se valida con clientes y se prevé su evolución.",
+    "Segundo, el diseño de procesos a medida: mapeo de extremo a extremo, gestión de riesgos de los servicios, guía de adaptación (tailoring), documentación con matrices RACI, gestión de cambios en el catálogo y estrategia de comunicación. Tercero, el catálogo de servicios, con 14 elementos que lo vuelven una herramienta clara de comunicación.",
+    "Cuarto, los indicadores y metas específicos de cada servicio: tres tipos de métricas (eficiencia, producto y resultado), definiciones detalladas, metas acordadas con cada cliente, tablero de desempeño, revisión periódica y mejora continua. Quinto, la asignación de recursos y el mapeo de competencias, con análisis de competencias, capacidades actuales, descripciones de rol, necesidades, asignación y brechas.",
+    "Sexto, los acuerdos de nivel de servicio (SLA) y su validación con los clientes, con metas realistas y generación de confianza. Séptimo, la planificación de la implementación: hoja de ruta, plan, transición de la incorporación a la operación, gestión del cambio, enfoque por fases y gobierno. El capítulo incluye una autoevaluación de siete secciones y anuncia el paso 5, la incorporación de servicios."
+  ],
+  "puntos_clave": [
+    "Service Development es el paso 4: convierte la propuesta de valor en servicios entregables.",
+    "El enfoque de entrega se ubica en un espectro entre servicio completo y autoservicio, y puede variar según el cliente o el proyecto, incluso para el mismo servicio.",
+    "El libro propone siete bloques de implementación.",
+    "El catálogo de servicios tiene 14 elementos.",
+    "Cada servicio tiene tres tipos de métricas: eficiencia, producto (output) y resultado (outcome).",
+    "Las metas de cada métrica se fijan con cada cliente, a partir de una línea base, ya que pueden variar según su contexto.",
+    "Los SLA deben ser realistas: es mejor metas conservadoras que se cumplan que ambiciosas que fallen, y sirven para construir confianza.",
+    "Se debe preparar el traspaso de la incorporación (onboarding) a la operación desde el desarrollo.",
+    "La autoevaluación tiene 35 preguntas en 7 secciones."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Bloques de implementación del paso 4",
+      "nombre_en": "Implementing the Service Development Step",
+      "pagina": 169,
+      "nota": "Siete bloques, en orden: enfoque, procesos, catálogo, indicadores, recursos, SLA e implementación.",
+      "items": [
+        {
+          "es": "Diseño del enfoque de entrega del servicio de la PMO",
+          "en": "PMO Service Delivery Approach Design",
+          "detalle": "Decidir cómo se entregará cada servicio."
+        },
+        {
+          "es": "Diseño de procesos de servicio a medida",
+          "en": "Tailored PMO Service Process Design",
+          "detalle": "Definir procesos, variantes, riesgos y documentación."
+        },
+        {
+          "es": "Desarrollo del catálogo de servicios de la PMO",
+          "en": "PMO Service Catalog Development",
+          "detalle": "Comunicar la oferta con elementos estandarizados."
+        },
+        {
+          "es": "Indicadores de desempeño y metas específicos de cada servicio",
+          "en": "PMO-Service-Specific Performance Indicators and Goals",
+          "detalle": "Definir métricas, metas y tableros."
+        },
+        {
+          "es": "Asignación de recursos y mapeo de competencias de la PMO",
+          "en": "PMO Resource Allocation and Competency Mapping",
+          "detalle": "Asegurar el equipo con las habilidades necesarias."
+        },
+        {
+          "es": "Acuerdos de nivel de servicio (SLA) y validación con los clientes",
+          "en": "Service-Level Agreements (SLAs) and PMO Customer Validation",
+          "detalle": "Pactar compromisos de servicio y validarlos."
+        },
+        {
+          "es": "Planificación de la implementación del servicio de la PMO",
+          "en": "PMO Service Implementation Planning",
+          "detalle": "Planificar el paso del desarrollo a la incorporación y a la operación."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de diseño del enfoque de entrega",
+      "nombre_en": "PMO Service Delivery Approach Design",
+      "pagina": 169,
+      "items": [
+        {
+          "es": "Espectro de enfoques de entrega",
+          "en": "Service delivery approach spectrum",
+          "detalle": "Evaluar para cada servicio un espectro que va de servicio completo a autoservicio, según madurez y capacidad del cliente, complejidad del servicio, recursos de la PMO y cultura."
+        },
+        {
+          "es": "Matriz de entrega del servicio",
+          "en": "Service delivery matrix",
+          "detalle": "Matriz con descripción del servicio, enfoque elegido, roles y responsabilidades de PMO y clientes, puntos de contacto y modelos de interacción."
+        },
+        {
+          "es": "Validación del enfoque de entrega",
+          "en": "Service delivery approach validation",
+          "detalle": "Validar con los clientes si los enfoques propuestos se alinean con sus necesidades y refinarlos."
+        },
+        {
+          "es": "Evolución del enfoque de entrega",
+          "en": "Service delivery approach evolution",
+          "detalle": "Prever cómo cambiará el enfoque cuando crezcan la madurez de los clientes o las capacidades de la PMO; crear una hoja de ruta de cambio."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de diseño de procesos de servicio a medida",
+      "nombre_en": "Tailored PMO Service Process Design",
+      "pagina": 171,
+      "items": [
+        {
+          "es": "Mapeo de procesos del servicio",
+          "en": "Service process mapping",
+          "detalle": "Mapear el proceso de extremo a extremo (pasos, decisiones, traspasos) con diagramas de flujo o de carriles; crear variantes para distintos tipos, tamaños o complejidades de proyecto."
+        },
+        {
+          "es": "Gestión de riesgos del servicio de la PMO",
+          "en": "PMO service risk management",
+          "detalle": "Plan de riesgos para todos los servicios: identificar y evaluar riesgos, mitigación, monitoreo, contingencias y mejora continua."
+        },
+        {
+          "es": "Guía de adaptación de procesos",
+          "en": "Process tailoring guide",
+          "detalle": "Define qué elementos se pueden personalizar, cuándo y con qué criterios, sin perder integridad ni calidad."
+        },
+        {
+          "es": "Documentación de procesos",
+          "en": "Process documentation",
+          "detalle": "Diagramas de flujo, instrucciones paso a paso, matrices RACI y especificaciones de entradas y salidas."
+        },
+        {
+          "es": "Gestión de cambios en los procesos",
+          "en": "Process change management",
+          "detalle": "Gobierno para actualizar el catálogo: revisión y aprobación de cambios, control de versiones, revisiones regulares y dueños de proceso."
+        },
+        {
+          "es": "Estrategia de comunicación",
+          "en": "Communication strategy",
+          "detalle": "Cómo se darán a conocer los procesos a los clientes; versiones amigables como guías interactivas o videos."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Elementos de un catálogo de servicios de la PMO",
+      "nombre_en": "PMO Service Catalog Development: key elements",
+      "pagina": 172,
+      "nota": "Catorce elementos; el libro los lista en este orden.",
+      "items": [
+        {
+          "es": "Nombre y descripción del servicio",
+          "en": "Service name and description",
+          "detalle": "Nombre oficial y breve resumen de lo que implica."
+        },
+        {
+          "es": "Propuesta de valor",
+          "en": "Value proposition",
+          "detalle": "Valor único, problemas que resuelve y beneficios esperados."
+        },
+        {
+          "es": "Público objetivo",
+          "en": "Target audience",
+          "detalle": "Clientes, grupos o departamentos a los que apunta."
+        },
+        {
+          "es": "Dueño del servicio",
+          "en": "Service owner",
+          "detalle": "Persona o equipo responsable."
+        },
+        {
+          "es": "Modelo de entrega del servicio",
+          "en": "Service delivery model",
+          "detalle": "Cómo se entregará."
+        },
+        {
+          "es": "Características del servicio",
+          "en": "Service features",
+          "detalle": "Componentes o funciones específicos."
+        },
+        {
+          "es": "Integración tecnológica",
+          "en": "Technology integration",
+          "detalle": "Tecnología apropiada para mejorar eficiencia y efectividad."
+        },
+        {
+          "es": "Acuerdos de nivel de servicio (SLA)",
+          "en": "Service-level agreements (SLAs)",
+          "detalle": "Compromisos sobre el nivel de servicio esperado."
+        },
+        {
+          "es": "Procedimientos de solicitud y acceso",
+          "en": "Request and access procedures",
+          "detalle": "Cómo pedir o acceder al servicio."
+        },
+        {
+          "es": "Plazos de entrega",
+          "en": "Delivery timeframes",
+          "detalle": "Tiempos esperados de entrega."
+        },
+        {
+          "es": "Requisitos de recursos",
+          "en": "Resource requirements",
+          "detalle": "Recursos humanos, herramientas y materiales."
+        },
+        {
+          "es": "Métricas de desempeño",
+          "en": "Performance metrics",
+          "detalle": "Cómo se medirá el éxito del servicio."
+        },
+        {
+          "es": "Mecanismo de retroalimentación",
+          "en": "Feedback mechanism",
+          "detalle": "Cómo los clientes dan su opinión."
+        },
+        {
+          "es": "Capacitación y documentación",
+          "en": "Training and documentation",
+          "detalle": "Materiales y documentos para usar el servicio."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Tipos de métricas de un servicio de la PMO",
+      "nombre_en": "Types of metrics",
+      "pagina": 172,
+      "nota": "Eficiencia = cómo se entrega; producto = qué resulta directamente; resultado = qué impacto tiene.",
+      "items": [
+        {
+          "es": "Métricas de eficiencia",
+          "en": "Efficiency metrics",
+          "detalle": "Miden qué tan bien se entrega el servicio."
+        },
+        {
+          "es": "Métricas de producto",
+          "en": "Output metrics",
+          "detalle": "Cuantifican los resultados directos del servicio."
+        },
+        {
+          "es": "Métricas de resultado",
+          "en": "Outcome metrics",
+          "detalle": "Evalúan el impacto del servicio en las metas del cliente y de la organización."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de indicadores y metas específicos del servicio",
+      "nombre_en": "PMO-Service-Specific Performance Indicators and Goals",
+      "pagina": 172,
+      "items": [
+        {
+          "es": "Tipos de métricas",
+          "en": "Types of metrics",
+          "detalle": "Definir un conjunto de métricas por servicio: eficiencia, producto y resultado."
+        },
+        {
+          "es": "Definición de métricas del servicio",
+          "en": "PMO service metrics definition",
+          "detalle": "Definición detallada de cada indicador: nombre, descripción, método de cálculo, fuentes, frecuencia y responsable; considerar la disponibilidad de datos y el esfuerzo de recolección."
+        },
+        {
+          "es": "Diseño colaborativo",
+          "en": "Collaborative design",
+          "detalle": "Fijar metas por cliente: partir de una línea base y hacer sesiones colaborativas; clientes distintos pueden tener metas distintas para el mismo servicio."
+        },
+        {
+          "es": "Tablero de desempeño de la PMO",
+          "en": "PMO performance dashboard",
+          "detalle": "Plantilla flexible por cliente, con métricas, metas y desempeño real; distingue las métricas de monitoreo interno del servicio de las de resultados (valor entregado y valor reconocido)."
+        },
+        {
+          "es": "Proceso de revisión",
+          "en": "Review process",
+          "detalle": "Revisión regular de métricas y metas, por ejemplo revisiones trimestrales con clientes, recogiendo comentarios cualitativos."
+        },
+        {
+          "es": "Mejora continua",
+          "en": "Continuous improvement",
+          "detalle": "Analizar tendencias, detectar áreas de mejora e implementar cambios, con reuniones de revisión del servicio dentro del equipo."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de asignación de recursos y mapeo de competencias",
+      "nombre_en": "PMO Resource Allocation and Competency Mapping",
+      "pagina": 173,
+      "items": [
+        {
+          "es": "Análisis de competencias",
+          "en": "Competencies analysis",
+          "detalle": "Identificar competencias necesarias por servicio, incluyendo habilidades blandas; crear un marco de competencias."
+        },
+        {
+          "es": "Capacidades actuales",
+          "en": "Current capabilities",
+          "detalle": "Evaluar las capacidades del equipo y crear una matriz de habilidades contra el marco."
+        },
+        {
+          "es": "Descripciones de roles",
+          "en": "Role descriptions",
+          "detalle": "Descripciones por servicio con responsabilidades, habilidades y expectativas, flexibles porque los miembros pueden participar en varios servicios."
+        },
+        {
+          "es": "Necesidades de recursos",
+          "en": "Resource needs",
+          "detalle": "Determinar el volumen de recursos por servicio según complejidad, enfoque de entrega y demanda; detectar brechas."
+        },
+        {
+          "es": "Asignación de recursos",
+          "en": "Resource allocation",
+          "detalle": "Plan que asigna personas según habilidades; considerar gestión matricial y gestión de capacidad."
+        },
+        {
+          "es": "Gestión de brechas de competencias",
+          "en": "Managing competency gaps",
+          "detalle": "Plan para cerrar brechas con capacitación o contratación; programa de capacitación cruzada para dar redundancia."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de SLA y validación con los clientes",
+      "nombre_en": "Service-Level Agreements (SLAs) and PMO Customer Validation",
+      "pagina": 174,
+      "items": [
+        {
+          "es": "Creación de SLA",
+          "en": "Creating SLAs",
+          "detalle": "Borradores por servicio: alcance (qué se cubre y qué no), tiempos de respuesta y entrega, estándares de calidad y criterios de aceptación, roles, procedimientos de escalamiento, métricas y frecuencia de reportes."
+        },
+        {
+          "es": "Niveles de servicio",
+          "en": "Service levels",
+          "detalle": "Definiciones medibles de desempeño y calidad, acordadas con los clientes: tiempos, plazos, exactitud, satisfacción."
+        },
+        {
+          "es": "Fijación de metas del servicio",
+          "en": "Setting service goals",
+          "detalle": "Metas realistas; mejor metas conservadoras que se cumplan que ambiciosas que fallen."
+        },
+        {
+          "es": "Adaptación de SLA",
+          "en": "Tailoring SLAs",
+          "detalle": "Niveles diferentes según cliente o tipo de proyecto, por ejemplo un SLA estándar y uno reforzado para iniciativas prioritarias."
+        },
+        {
+          "es": "Validación de SLA",
+          "en": "Validating SLAs",
+          "detalle": "Sesiones con clientes para presentar y negociar los borradores."
+        },
+        {
+          "es": "Generación de confianza",
+          "en": "Building trust",
+          "detalle": "Los SLA son una herramienta para construir confianza y alianza, y no solo para fijar metas y medir."
+        },
+        {
+          "es": "Monitoreo y reporte de SLA",
+          "en": "Monitoring and reporting SLAs",
+          "detalle": "Plantillas de reportes y reuniones de revisión mensuales o trimestrales."
+        },
+        {
+          "es": "Comunicación de SLA",
+          "en": "Communicating SLAs",
+          "detalle": "Plan de comunicaciones para que todos los clientes conozcan los SLA y sus implicancias."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de planificación de la implementación",
+      "nombre_en": "PMO Service Implementation Planning",
+      "pagina": 175,
+      "items": [
+        {
+          "es": "Hoja de ruta de implementación",
+          "en": "Implementation roadmap",
+          "detalle": "Hitos y actividades desde el desarrollo hasta la operación plena, con dependencias entre servicios."
+        },
+        {
+          "es": "Plan de implementación",
+          "en": "Implementation plan",
+          "detalle": "Cronograma con fechas, asignación de recursos, presupuesto, riesgos y criterios de éxito para la implementación y la incorporación."
+        },
+        {
+          "es": "Plan de transición de la incorporación a la operación",
+          "en": "Service onboarding transition plan",
+          "detalle": "Criterios para pasar a operación plena, procedimientos de traspaso, revisiones regulares y mecanismos de apoyo y mejora continuos."
+        },
+        {
+          "es": "Estrategia de gestión del cambio",
+          "en": "Change management strategy",
+          "detalle": "Atender el lado humano del cambio; comunicaciones a medida: anuncios, guías, preguntas frecuentes y capacitación."
+        },
+        {
+          "es": "Estrategia de enfoque por fases",
+          "en": "Phased approach strategy",
+          "detalle": "Comenzar con grupos piloto o subconjuntos de servicios antes de la implementación total."
+        },
+        {
+          "es": "Gobierno de la implementación",
+          "en": "Implementation governance",
+          "detalle": "Estructuras para supervisar la implementación, la incorporación y la transición, con revisiones periódicas con clientes."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Secciones de la autoevaluación del paso 4",
+      "nombre_en": "Self-Assessment: Gauge the Effectiveness of PMO Service Development",
+      "pagina": 176,
+      "nota": "7 secciones x 5 preguntas = 35 preguntas; escala de 1 a 5.",
+      "items": [
+        {
+          "es": "Sección 1: Diseño del enfoque de entrega del servicio",
+          "en": "Section 1: PMO Service Delivery Approach Design",
+          "detalle": "Evaluación de enfoques, matriz, validación, evolución y revisión."
+        },
+        {
+          "es": "Sección 2: Diseño de procesos de servicio a medida",
+          "en": "Section 2: Tailored PMO Service Process Design",
+          "detalle": "Mapeo de procesos, variantes, riesgos, guía de adaptación y documentación."
+        },
+        {
+          "es": "Sección 3: Desarrollo del catálogo de servicios",
+          "en": "Section 3: PMO Service Catalog Development",
+          "detalle": "Catálogo, segmentación, guía de solicitud, actualización y promoción."
+        },
+        {
+          "es": "Sección 4: Indicadores y metas específicos del servicio",
+          "en": "Section 4: PMO-Service-Specific Performance Indicators and Goals",
+          "detalle": "Métricas de eficiencia, producto y resultado, definiciones, metas, tableros y revisión."
+        },
+        {
+          "es": "Sección 5: Asignación de recursos y mapeo de competencias",
+          "en": "Section 5: PMO Resource Allocation and Competency Mapping",
+          "detalle": "Análisis de habilidades, capacidades, roles, necesidades de recursos y plan de desarrollo."
+        },
+        {
+          "es": "Sección 6: SLA y validación con los clientes",
+          "en": "Section 6: Service-Level Agreements (SLAs) and PMO Customer Validation",
+          "detalle": "Borradores de SLA, metas realistas, adaptación, validación y reporte."
+        },
+        {
+          "es": "Sección 7: Planificación de la implementación del servicio",
+          "en": "Section 7: PMO Service Implementation Planning",
+          "detalle": "Hojas de ruta, planes, transición, despliegue por fases y gobierno."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Escala de interpretación de la autoevaluación (35 preguntas)",
+      "nombre_en": "Scoring and Interpretation",
+      "pagina": 179,
+      "nota": "Ambigüedad del libro: se indican 35 preguntas pero el rango Excelente llega solo a 160 puntos (35 preguntas con máximo 5 darían 175); se transcriben los rangos tal como aparecen.",
+      "items": [
+        {
+          "es": "Excelente: 154-160 puntos",
+          "en": "Excellent",
+          "detalle": "Proceso de desarrollo de servicios muy efectivo; seguir refinando."
+        },
+        {
+          "es": "Bueno: 131-153 puntos",
+          "en": "Good",
+          "detalle": "Va bien; mejorar áreas de menor puntaje."
+        },
+        {
+          "es": "Promedio: 102-130 puntos",
+          "en": "Average",
+          "detalle": "Proceso básico; priorizar documentación de procesos, validación con clientes y monitoreo de SLA."
+        },
+        {
+          "es": "Deficiente: 68-101 puntos",
+          "en": "Poor",
+          "detalle": "Requiere mejora sustancial en recursos, métricas y compromiso con clientes."
+        },
+        {
+          "es": "Crítico: 35-67 puntos",
+          "en": "Critical",
+          "detalle": "Hay que establecer un proceso estructurado: procesos claros, validación con clientes y SLA sólidos."
+        }
+      ]
+    }
+  ],
+  "terminos": [
+    {
+      "es": "Desarrollo de servicios",
+      "en": "Service development",
+      "definicion": "Paso 4 del volante: proceso sistemático para convertir la propuesta de valor en servicios concretos que la PMO entrega a sus clientes."
+    },
+    {
+      "es": "Espectro de enfoques de entrega",
+      "en": "Service delivery approach spectrum",
+      "definicion": "Rango que va desde el servicio completo, donde la PMO asume toda la responsabilidad, hasta el autoservicio, donde los clientes operan por sí mismos con herramientas de la PMO."
+    },
+    {
+      "es": "Matriz de entrega del servicio",
+      "en": "Service delivery matrix",
+      "definicion": "Documento que describe, por servicio, el enfoque de entrega, los roles de la PMO y de los clientes y los puntos de contacto."
+    },
+    {
+      "es": "Guía de adaptación de procesos",
+      "en": "Process tailoring guide",
+      "definicion": "Documento que dice qué partes de un proceso se pueden adaptar, cuándo y con qué criterios, sin perder su integridad."
+    },
+    {
+      "es": "Matriz RACI",
+      "en": "RACI matrix",
+      "definicion": "Matriz de responsable, quien rinde cuentas, consultado e informado para aclarar roles en un proceso."
+    },
+    {
+      "es": "Catálogo de servicios de la PMO",
+      "en": "PMO service catalog",
+      "definicion": "Herramienta bien estructurada que comunica con claridad la oferta de la PMO a sus clientes, con 14 elementos por servicio."
+    },
+    {
+      "es": "Acuerdo de nivel de servicio",
+      "en": "Service-level agreement (SLA)",
+      "definicion": "Compromiso sobre el nivel de servicio que el cliente puede esperar: alcance, tiempos, calidad, roles, escalamiento y métricas."
+    },
+    {
+      "es": "Capacitación cruzada",
+      "en": "Cross-training",
+      "definicion": "Programa para que varios miembros del equipo dominen las mismas habilidades clave y dar continuidad ante ausencias o rotación."
+    },
+    {
+      "es": "Gestión matricial de recursos",
+      "en": "Matrix management approach",
+      "definicion": "Esquema en que cada persona tiene un servicio principal pero puede apoyar otros según se necesite."
+    }
+  ],
+  "trampas": [
+    "Pensar que hay un único enfoque de entrega correcto: puede variar entre servicios, clientes y proyectos, e incluso evolucionar con el tiempo.",
+    "Confundir métricas de eficiencia, producto y resultado: las primeras miden cómo se entrega; las segundas, lo que se produce; las terceras, el impacto.",
+    "Prometer más en los SLA para impresionar: el libro recomienda metas conservadoras que se cumplan.",
+    "Considerar a los SLA solo como un control: también son herramienta para construir confianza y alianza.",
+    "Dejar el plan de implementación para después: se pide planificar desde ahora la transición de la incorporación a la operación.",
+    "Confundir las métricas para monitoreo interno del servicio (paso 7) con las de resultados (pasos 9 y 10)."
+  ],
+  "reflexion": [
+    "Para qué servicios de tu entidad convendría un enfoque de servicio completo y para cuáles un autoservicio?",
+    "Qué tiene hoy tu catálogo de servicios, si lo hay, y cuáles de los 14 elementos faltan?",
+    "Qué metas de nivel de servicio podrías cumplir de forma consistente, y cuáles serían demasiado ambiciosas?",
+    "Qué competencias faltan en tu equipo para entregar los servicios que prometes?"
+  ],
+  "tarjetas": [
+    {
+      "frente": "Qué hace el paso 4 del volante?",
+      "reverso": "Service Development: convierte la propuesta de valor y las necesidades en servicios tangibles y entregables."
+    },
+    {
+      "frente": "Cuáles son los 7 bloques de implementación del paso 4?",
+      "reverso": "Enfoque de entrega, procesos a medida, catálogo, indicadores y metas, recursos y competencias, SLA y validación, y planificación de la implementación."
+    },
+    {
+      "frente": "Qué extremos tiene el espectro de enfoques de entrega?",
+      "reverso": "Servicio completo (la PMO asume toda la responsabilidad) y autoservicio (los clientes operan por sí mismos con herramientas de la PMO)."
+    },
+    {
+      "frente": "Qué factores se evalúan para elegir el enfoque de entrega?",
+      "reverso": "Capacidad y madurez del cliente, complejidad del servicio, recursos de la PMO y cultura y preferencias de la organización."
+    },
+    {
+      "frente": "Cuántos elementos tiene el catálogo de servicios y cuáles son?",
+      "reverso": "14: nombre y descripción, propuesta de valor, público objetivo, dueño, modelo de entrega, características, integración tecnológica, SLA, solicitud y acceso, plazos, recursos, métricas, retroalimentación y capacitación y documentación."
+    },
+    {
+      "frente": "Cuáles son los 3 tipos de métricas por servicio?",
+      "reverso": "Eficiencia, producto (output) y resultado (outcome)."
+    },
+    {
+      "frente": "Qué incluye la definición de una métrica?",
+      "reverso": "Nombre, descripción, método de cálculo, fuentes de datos, frecuencia y responsable de recolección y reporte."
+    },
+    {
+      "frente": "Qué es un SLA y qué debe incluir?",
+      "reverso": "Compromiso de nivel de servicio: alcance, tiempos de respuesta y entrega, calidad y aceptación, roles, escalamiento, métricas y frecuencia de reporte."
+    },
+    {
+      "frente": "Qué recomienda el libro al fijar las metas de un SLA?",
+      "reverso": "Metas realistas y conservadoras que se cumplan de forma consistente, y evitar prometer de más."
+    },
+    {
+      "frente": "Cuáles son las 6 actividades de recursos y competencias?",
+      "reverso": "Análisis de competencias, capacidades actuales, descripciones de roles, necesidades de recursos, asignación de recursos y gestión de brechas."
+    },
+    {
+      "frente": "Cuáles son las 6 actividades de planificación de la implementación?",
+      "reverso": "Hoja de ruta, plan de implementación, plan de transición a operación, gestión del cambio, enfoque por fases y gobierno de la implementación."
+    },
+    {
+      "frente": "Para qué sirve la guía de adaptación de procesos?",
+      "reverso": "Para indicar qué elementos del proceso se pueden personalizar y cuándo, sin comprometer su integridad ni la calidad."
+    },
+    {
+      "frente": "Cuántas preguntas tiene la autoevaluación del paso 4?",
+      "reverso": "35 preguntas en 7 secciones, escala 1 a 5; el libro da rangos de 35 a 160 puntos."
+    }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Una PMO tiene clientes con poca madurez en gestión de proyectos para un servicio de planificación. Qué enfoque de entrega sería más consistente con el espectro del libro?",
+      "opciones": [
+        "Un enfoque más cercano al servicio completo, evaluando capacidad del cliente y complejidad.",
+        "Autoservicio puro con plantillas.",
+        "Eliminar el servicio.",
+        "Dejar que cada cliente lo decida sin evaluación."
+      ],
+      "correcta": 0,
+      "explicacion": "El enfoque se elige evaluando madurez y capacidad del cliente, complejidad y recursos; con baja madurez conviene más acompañamiento. El autoservicio puro supone clientes que operan solos.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Qué tipo de métrica evalúa el impacto del servicio en las metas del cliente y de la organización?",
+      "opciones": [
+        "Métrica de eficiencia",
+        "Métrica de producto (output)",
+        "Métrica de resultado (outcome)",
+        "Métrica de actividad"
+      ],
+      "correcta": 2,
+      "explicacion": "Las métricas de resultado miden el impacto. La eficiencia mide qué tan bien se entrega y el producto cuantifica los resultados directos. La métrica de actividad no es una de las tres del libro.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Un cliente pide un SLA con tiempos de respuesta muy ambiciosos que la PMO no podría cumplir de forma consistente. Qué recomienda el libro?",
+      "opciones": [
+        "Aceptar para no perder al cliente.",
+        "No firmar ningún SLA.",
+        "Prometer lo máximo y compensarlo con más horas extra.",
+        "Fijar metas realistas y conservadoras, y negociar en la validación del SLA."
+      ],
+      "correcta": 3,
+      "explicacion": "El texto aconseja evitar prometer de más y preferir metas conservadoras que se cumplan o superen. La validación con clientes permite negociar.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Cuál de los siguientes elementos NO figura entre los 14 del catálogo de servicios del libro?",
+      "opciones": [
+        "Dueño del servicio",
+        "Presupuesto anual de la PMO",
+        "Procedimientos de solicitud y acceso",
+        "Mecanismo de retroalimentación"
+      ],
+      "correcta": 1,
+      "explicacion": "El catálogo incluye dueño, solicitud y acceso, retroalimentación, entre otros, pero no el presupuesto anual de la PMO.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Por qué el libro propone un programa de capacitación cruzada en la gestión de brechas de competencias?",
+      "opciones": [
+        "Para reducir el número de personas de la PMO.",
+        "Para que todos hagan siempre la misma tarea.",
+        "Para construir redundancia en habilidades clave y asegurar continuidad ante ausencias o rotación.",
+        "Para evitar cualquier contratación."
+      ],
+      "correcta": 2,
+      "explicacion": "La capacitación cruzada crea redundancia y da continuidad del servicio, además de oportunidades de desarrollo. No elimina la necesidad de contratar si hace falta.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Qué documento del paso 4 define cómo se pasa de la incorporación de un servicio a su operación plena?",
+      "opciones": [
+        "Plan de transición de la incorporación a la operación",
+        "Matriz de entrega del servicio",
+        "Guía de adaptación de procesos",
+        "Tablero de desempeño"
+      ],
+      "correcta": 0,
+      "explicacion": "El service onboarding transition plan fija criterios, traspasos, revisiones y apoyo. La matriz de entrega define el enfoque y los roles; la guía de adaptación personaliza procesos; el tablero muestra desempeño.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Una PMO quiere que su tablero de desempeño no mezcle indicadores. Cómo debería diferenciarlos según el libro?",
+      "opciones": [
+        "Mostrar solo métricas de eficiencia.",
+        "Mostrar solo métricas de satisfacción.",
+        "Usar un único indicador general.",
+        "Separar métricas de monitoreo interno del servicio (paso 7) de las que miden resultados (pasos 9 y 10)."
+      ],
+      "correcta": 3,
+      "explicacion": "El texto pide que el tablero distinga las métricas de monitoreo interno de las de resultados del servicio, para capturar el desempeño de corto plazo y la creación de valor de largo plazo.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Cuál es el papel de la gestión de riesgos en el diseño de procesos de servicio?",
+      "opciones": [
+        "Es opcional si hay SLA.",
+        "Se desarrolla un plan para todos los servicios: identificar y evaluar riesgos, mitigar, monitorear y preparar contingencias.",
+        "Solo aplica a los servicios con más clientes.",
+        "Reemplaza la documentación de procesos."
+      ],
+      "correcta": 1,
+      "explicacion": "El plan de riesgos de los servicios de la PMO mejora la fiabilidad y la confianza del cliente e incluye contingencias para riesgos de alto impacto.",
+      "nivel": "comprender"
+    }
+  ],
+  "paso": {
+    "numero": 4,
+    "objetivo": "Diseñar en detalle los servicios de la PMO para que puedan entregarse con calidad y cumplir las promesas de la propuesta de valor.",
+    "entradas": [
+      "Conceptos de servicio, esquema y plano de servicios de la propuesta de valor (inferido)",
+      "Hallazgos de la evaluación de necesidades",
+      "Acuerdos de valor del cliente y hoja de ruta de evolución (inferido)",
+      "Capacidades actuales del equipo de la PMO"
+    ],
+    "actividades": [
+      "Diseñar el enfoque de entrega: espectro, matriz de entrega, validación y evolución",
+      "Diseñar procesos a medida: mapeo, riesgos, guía de adaptación, documentación, gestión de cambios y comunicación",
+      "Desarrollar el catálogo de servicios con sus 14 elementos",
+      "Definir indicadores y metas por servicio (eficiencia, producto y resultado), tablero, revisión y mejora continua",
+      "Mapear competencias y asignar recursos; gestionar brechas",
+      "Crear, validar, monitorear y comunicar los SLA con los clientes",
+      "Planificar la implementación: hoja de ruta, plan, transición a operación, gestión del cambio, fases y gobierno"
+    ],
+    "salidas": [
+      "Matriz de entrega, procesos documentados con variantes y guías de adaptación",
+      "Catálogo de servicios",
+      "Métricas definidas, metas por cliente y tablero de desempeño",
+      "Marco de competencias, matriz de habilidades, descripciones de roles y plan de recursos",
+      "SLA validados con los clientes",
+      "Hoja de ruta y plan de implementación, plan de transición y estrategia de cambio"
+    ],
+    "conecta_con": "Entrega al paso 5 (Service Onboarding) los servicios diseñados, el catálogo, los SLA y los planes de implementación y de cambio, listos para presentarlos a los clientes y ponerlos en uso."
+  }
+}

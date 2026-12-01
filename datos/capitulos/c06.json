@@ -1,0 +1,259 @@
+{
+  "id": "c06",
+  "numero": 6,
+  "parte": 1,
+  "titulo_es": "Adoptar la orientación al cliente de la PMO",
+  "titulo_en": "Embracing PMO Customer Centricity",
+  "paginas": "57-70",
+  "idea_central": "Una PMO justifica su existencia al poner a sus clientes en el centro: entender qué resultados esperan, no qué herramientas ofrecer, y organizar sus servicios para producirlos.",
+  "por_que_importa": "Muchas PMO se justifican por sus métodos, plantillas y reportes, y por eso se perciben como una oficina administrativa que impone trámites. Este capítulo da un modo de identificar a los clientes, entender lo que de verdad necesitan (en forma de resultados) y priorizar servicios con base en eso. Con ello la PMO deja de verse como un costo y pasa a verse como un socio.",
+  "resumen": [
+    "El capítulo parte de definir quiénes son los clientes de la PMO. Un cliente tiene una interacción directa con la oferta de la PMO o depende de ella, y tiene necesidades específicas que la PMO busca cubrir. Quien solo se ve afectado de manera indirecta por los resultados es un interesado (stakeholder), pero no necesariamente un cliente. El libro agrupa a los clientes frecuentes en siete grupos (figura 6-1).",
+    "Luego explica la orientación al cliente (customer centricity): una filosofía que prioriza entender, anticipar y satisfacer las necesidades del cliente para crear valor a largo plazo. Para una PMO, que es un proveedor interno de servicios, esto significa dejar de justificarse por sus productos técnicos y alinear su propuesta de valor con las necesidades de la organización. Se sintetiza en seis principios (figura 6-2).",
+    "Después trata cómo identificar las expectativas de los clientes. Los clientes hablan en lenguaje de resultados y beneficios, mientras que la PMO habla en lenguaje de servicios. Por eso es un error mostrarles un menú de servicios para que elijan: sería como pedir a un paciente que escoja su propio medicamento. La analogía médica del libro es que cada «dolor» (resultado deseado) requiere su «medicina» (servicio).",
+    "La alternativa propuesta es pedir a cada cliente que elija y priorice los resultados que más valora, y luego evaluar qué servicios generan mejor cada resultado. Para ello el libro presenta 30 resultados potenciales de una PMO (tabla 6-1), obtenidos de investigación con la comunidad global de PMO, cada uno con un horizonte de tiempo en el que suele percibirse.",
+    "El capítulo menciona una herramienta complementaria, la Evaluación de Expectativas del Cliente de la PMO (PMO Customer Expectation Assessment, apéndice X2). Para cada uno de los 30 resultados incluye evidencia de la necesidad, cómo interrogar al cliente y servicios recomendados.",
+    "Cierra con cinco beneficios de una PMO orientada al cliente: más creación de valor, mejores relaciones, respuestas flexibles, mejor encaje estratégico y mayor relevancia. Cada beneficio viene con un ejemplo empresarial del libro. El capítulo termina anunciando que el siguiente trata los servicios y su madurez."
+  ],
+  "puntos_clave": [
+    "Un cliente de la PMO es quien interactúa directamente con sus ofertas o depende de ellas; quien solo se ve afectado de forma indirecta es un interesado, no un cliente.",
+    "Hay siete grupos frecuentes de clientes: gerentes de proyecto, de programa, de portafolio, directivos, equipos de proyecto, gerentes y equipos funcionales, y socios o clientes externos.",
+    "La orientación al cliente cambia la imagen de la PMO: de entidad administrativa orientada a procesos a socio que aporta valor.",
+    "Los clientes expresan lo que necesitan como resultados y beneficios, no como servicios, herramientas o productos técnicos.",
+    "Dar a los clientes un menú de servicios para elegir es un enfoque defectuoso por la diferencia entre el lenguaje técnico de la PMO y el lenguaje de resultados del cliente.",
+    "El método correcto: el cliente elige y prioriza resultados; la PMO evalúa qué servicios generan mejor cada resultado y decide cuáles entregar.",
+    "Hay seis principios de una PMO centrada en el cliente (figura 6-2) y 30 resultados potenciales de una PMO (tabla 6-1).",
+    "Los resultados tardan distinto en percibirse: solo el n.º 26 (visibilidad del avance) se percibe en el corto plazo; el retorno de la inversión (ROI) es el único de largo plazo.",
+    "Los cinco beneficios de la orientación al cliente son valor agregado, mejores relaciones, respuestas flexibles, mejor encaje estratégico y mayor relevancia de la PMO.",
+    "Medir el éxito, la satisfacción, el compromiso y la defensa (advocacy) de los clientes, y recoger retroalimentación de modo continuo, sostiene el enfoque."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Grupos comunes de clientes de la PMO",
+      "nombre_en": "Common PMO Customer Groups",
+      "pagina": 57,
+      "nota": "Siete grupos (figura 6-1). Van de quienes ejecutan (proyectos) hacia arriba (portafolio, directivos) y hacia los lados (áreas funcionales, externos). En la figura aparecen alrededor de la PMO con los servicios que cada grupo suele esperar.",
+      "items": [
+        { "es": "Gerentes de proyecto", "en": "Project managers", "detalle": "Suelen ser los clientes principales. Dependen de la PMO para metodologías, herramientas, plantillas y apoyo en la gestión de sus proyectos." },
+        { "es": "Gerentes de programa", "en": "Program managers", "detalle": "Necesitan apoyo a nivel de programa: asignación de recursos, dependencias entre proyectos y alineación estratégica." },
+        { "es": "Gerentes de portafolio", "en": "Portfolio managers", "detalle": "Buscan en la PMO información a nivel de portafolio, marcos de priorización y apoyo para decisiones estratégicas." },
+        { "es": "Directivos y alta gerencia", "en": "Executives and senior management", "detalle": "Reciben de la PMO información estratégica, reportes de desempeño y servicios de apoyo a la decisión." },
+        { "es": "Miembros del equipo de proyecto", "en": "Project team members", "detalle": "Usan a diario las herramientas y los procesos que provee la PMO en su trabajo de proyecto." },
+        { "es": "Gerentes y equipos funcionales", "en": "Functional managers and teams", "detalle": "Dependen de la PMO para coordinar entre áreas, gestionar recursos y alinear los resultados de los proyectos con los objetivos funcionales." },
+        { "es": "Socios o clientes externos", "en": "External partners or clients", "detalle": "En algunos casos son clientes de la PMO si se benefician directamente de sus servicios o interactúan con ellos." }
+      ]
+    },
+    {
+      "nombre_es": "Principios de una PMO centrada en el cliente",
+      "nombre_en": "Principles of a Customer-Centric PMO",
+      "pagina": 60,
+      "nota": "Seis principios (figura 6-2). Para recordarlos: mentalidad, valor, personalización, proactividad, medición y mejora continua.",
+      "items": [
+        { "es": "Mentalidad de cliente primero", "en": "Customer-first mindset", "detalle": "Toda decisión, proceso y servicio se evalúa según cómo atiende las necesidades del cliente. Así se construyen confianza y relaciones de largo plazo." },
+        { "es": "Entrega de valor", "en": "Value delivery", "detalle": "El foco está en el valor para el cliente y no en hacer cumplir procedimientos. Exige entender qué es valor para cada cliente, sea estratégico, táctico u operativo." },
+        { "es": "Experiencias personalizadas", "en": "Customized experiences", "detalle": "Los servicios y la interacción se adaptan a las necesidades, la cultura y la madurez del cliente, lo que exige conocer bien su contexto." },
+        { "es": "Interacción proactiva", "en": "Proactive interaction", "detalle": "La PMO busca activamente las inquietudes del cliente en vez de esperar a que las planteen, para detectar problemas pronto." },
+        { "es": "Medición del éxito y la satisfacción del cliente", "en": "Customer success and satisfaction measurement", "detalle": "Se definen y siguen métricas de éxito, satisfacción, compromiso y defensa del cliente para saber dónde mejorar." },
+        { "es": "Ciclos constantes de retroalimentación y mejora continua", "en": "Constant feedback loops and continuous improvement", "detalle": "Se recoge retroalimentación de modo regular para mejorar los puntos de contacto y los resultados del servicio." }
+      ]
+    },
+    {
+      "nombre_es": "Resultados potenciales de una PMO (30)",
+      "nombre_en": "Potential Outcomes of a PMO (Table 6-1)",
+      "pagina": 64,
+      "nota": "Tabla 6-1 completa, en el orden del libro. Se indica el horizonte en que suele percibirse cada resultado, según el libro.",
+      "items": [
+        { "es": "Mejor disponibilidad de recursos calificados", "en": "Better availability of skilled resources", "detalle": "Que la organización cuente con gerentes de proyecto y programa muy capaces. Se percibe en el mediano a largo plazo." },
+        { "es": "Mejor gestión del cambio organizacional", "en": "Better organizational change management", "detalle": "Aplicar prácticas estructuradas para que las transiciones sean fluidas y causen poca disrupción. Mediano a largo plazo." },
+        { "es": "Mejor control de los equipos de proyecto", "en": "Better control over project teams", "detalle": "Estructuras de reporte y medidas de responsabilidad claras para gestionar a los equipos. Corto a mediano plazo." },
+        { "es": "Mejor definición de roles y responsabilidades", "en": "Better definition of roles and responsibilities", "detalle": "Que todos entiendan sus deberes y su contribución. Corto a mediano plazo." },
+        { "es": "Mejor priorización de proyectos", "en": "Better project prioritization", "detalle": "Priorizar por valor estratégico e impacto para asignar bien los recursos. Mediano plazo." },
+        { "es": "Mejor calidad de los resultados de los proyectos", "en": "Better quality of project results", "detalle": "Que los proyectos entreguen resultados que cumplan o superen las expectativas de los interesados. Mediano a largo plazo." },
+        { "es": "Mejor gestión del talento", "en": "Better talent management", "detalle": "Estrategias para atraer, retener y desarrollar talento en gestión de proyectos. Mediano a largo plazo." },
+        { "es": "Transferencia efectiva de conocimiento", "en": "Effective knowledge transfer", "detalle": "Difundir conocimiento y buenas prácticas para mantener consistencia y experiencia. Mediano plazo." },
+        { "es": "Toma de decisiones mejorada", "en": "Enhanced decision-making", "detalle": "Información precisa y oportuna que mejora las decisiones de portafolio, programa o proyecto. Corto a mediano plazo." },
+        { "es": "Mejor experiencia del cliente del proyecto", "en": "Enhanced project customer experience", "detalle": "Entregar proyectos que cumplan o superen las expectativas del cliente, con más satisfacción y lealtad. Mediano plazo." },
+        { "es": "Mejor gestión de recursos", "en": "Enhanced resource management", "detalle": "Optimizar la asignación y el uso de recursos para que los proyectos estén bien dotados. Mediano plazo." },
+        { "es": "Mayor alineación con los objetivos estratégicos", "en": "Greater alignment with strategic objectives", "detalle": "Que programas y proyectos apoyen las metas estratégicas y maximicen su valor. Mediano a largo plazo." },
+        { "es": "Mayor integración entre áreas de la organización", "en": "Greater integration among organizational areas", "detalle": "Colaboración entre departamentos para una ejecución cohesionada; hay que superar silos. Mediano a largo plazo." },
+        { "es": "Mayor retorno de la inversión (ROI)", "en": "Higher return on investment (ROI)", "detalle": "Maximizar el retorno financiero de portafolios, programas y proyectos. Es el único resultado de largo plazo; puede tardar un año o más." },
+        { "es": "Mejor disponibilidad de información", "en": "Improved availability of information", "detalle": "Información oportuna y precisa de portafolio, programa y proyecto para decidir. Corto a mediano plazo." },
+        { "es": "Mejor colaboración y comunicación", "en": "Improved collaboration and communication", "detalle": "Canales de comunicación y colaboración que mantienen alineados e informados a equipos e interesados. Corto a mediano plazo." },
+        { "es": "Mayor compromiso organizacional con los resultados", "en": "Improved organizational commitment to results", "detalle": "Cultura de responsabilidad y foco en resultados alineados con las metas. Mediano a largo plazo." },
+        { "es": "Mejor gestión del presupuesto de los proyectos", "en": "Improved project budget management", "detalle": "Controles presupuestarios y supervisión financiera para mantener los proyectos dentro del presupuesto. Corto a mediano plazo." },
+        { "es": "Mejores relaciones con los clientes del proyecto", "en": "Improved project customer relationships", "detalle": "Relaciones sólidas mediante comunicación efectiva y cumplimiento de expectativas; requieren historial de buen desempeño. Mediano plazo." },
+        { "es": "Mejor gestión del desempeño", "en": "Improved performance management", "detalle": "Monitorear y gestionar el desempeño para detectar problemas pronto. Corto a mediano plazo." },
+        { "es": "Mejores tasas de éxito", "en": "Improved success rates", "detalle": "Que programas y proyectos terminen a tiempo, dentro del presupuesto y logrando sus objetivos. Mediano a largo plazo (6 meses a un año o más)." },
+        { "es": "Mayor confiabilidad de la información provista", "en": "Improved reliability of information provided", "detalle": "Información confiable, actualizada y exacta para decidir con fundamento. Corto a mediano plazo." },
+        { "es": "Mejor involucramiento de los interesados", "en": "Improved stakeholder engagement", "detalle": "Involucrar a los interesados en todo el ciclo de vida y gestionar sus expectativas. Corto a mediano plazo." },
+        { "es": "Mayor aprendizaje organizacional", "en": "Increased organizational learning", "detalle": "Cultura de aprendizaje y mejora continua mediante lecciones aprendidas. Mediano a largo plazo (un año o más)." },
+        { "es": "Mayor productividad en los proyectos", "en": "Increased productivity on projects", "detalle": "Buenas prácticas y herramientas que elevan la productividad y eficiencia de los equipos. Corto a mediano plazo." },
+        { "es": "Mayor visibilidad del avance de los proyectos", "en": "Increased visibility of project progress", "detalle": "Actualizaciones claras y regulares del avance. Es el único resultado de corto plazo (primeras semanas o meses)." },
+        { "es": "Pronósticos más precisos de los proyectos", "en": "More accurate project forecasting", "detalle": "Datos y metodologías confiables para pronosticar y planificar mejor; mejoran al acumular datos históricos. Mediano plazo." },
+        { "es": "Reducción de la exposición al riesgo", "en": "Reduction of risk exposure", "detalle": "Estrategias integrales para identificar, evaluar y mitigar riesgos. Mediano plazo." },
+        { "es": "Gobernanza y cumplimiento más sólidos", "en": "Stronger governance and compliance", "detalle": "Marcos de gobernanza que aseguren cumplimiento de normas y políticas. Mediano a largo plazo (meses a un año)." },
+        { "es": "Reducción del ciclo de vida de los proyectos", "en": "Reduction of project life cycle", "detalle": "Simplificar procesos para terminar proyectos y entregar resultados más rápido. Mediano plazo." }
+      ]
+    },
+    {
+      "nombre_es": "Beneficios de una PMO centrada en el cliente",
+      "nombre_en": "Benefits of a Customer-Centric PMO",
+      "pagina": 63,
+      "nota": "Cinco beneficios. Cada uno trae un ejemplo en el libro; las cifras de los ejemplos son del libro y no se pueden verificar aquí.",
+      "items": [
+        { "es": "Creación de valor agregado", "en": "Added value creation", "detalle": "Al alinear servicios con necesidades, la PMO aporta a las metas de la organización y se ve como socio. Ejemplo: una manufacturera global mapeó proyectos a objetivos estratégicos y logró 25 % más de proyectos alineados en 6 meses." },
+        { "es": "Relaciones más sólidas con los clientes de la PMO", "en": "Enhanced PMO customer relationships", "detalle": "Centrarse en el éxito y la satisfacción del cliente genera confianza y colaboración. Ejemplo: un programa de mentoría para gerentes novatos de una empresa tecnológica elevó el éxito de proyectos 40 % en un año." },
+        { "es": "Respuestas flexibles", "en": "Flexible responses", "detalle": "La retroalimentación permite adaptarse rápido a cambios de contexto. Ejemplo: un conglomerado usó un método ágil en TI y uno tradicional en construcción, y la adopción subió 60 % en 3 meses." },
+        { "es": "Mejor encaje estratégico", "en": "Better strategic fit", "detalle": "Entender al cliente permite alinear los servicios con la estrategia general. Ejemplo: una empresa minorista formó con anticipación a más de 100 profesionales antes de su transformación digital." },
+        { "es": "Mayor relevancia de la PMO", "en": "Increased PMO relevance", "detalle": "Demostrar valor resuelve la pregunta de si la PMO se necesita. Ejemplo: una financiera retiró servicios y herramientas ya injustificados y ahorró US$ 500 000 al año." }
+      ]
+    },
+    {
+      "nombre_es": "Componentes de la Evaluación de Expectativas del Cliente (apéndice X2)",
+      "nombre_en": "PMO Customer Expectation Assessment",
+      "pagina": 63,
+      "nota": "El capítulo solo describe estos tres elementos por cada uno de los 30 resultados; el detalle está en el apéndice X2.",
+      "items": [
+        { "es": "Evidencia de la necesidad", "en": "Evidence of Need", "detalle": "Señales de que el cliente tiene dificultades en un área específica." },
+        { "es": "Cómo interrogar al cliente", "en": "How to Question the Customer", "detalle": "Preguntas para iniciar la conversación y explorar necesidades y expectativas." },
+        { "es": "Servicios recomendados", "en": "Recommended Services", "detalle": "Servicios comunes de la PMO que podrían atender ese resultado." }
+      ]
+    }
+  ],
+  "terminos": [
+    { "es": "Orientación al cliente", "en": "Customer centricity", "definicion": "Filosofía de tomar decisiones y operar poniendo al cliente en el centro: entender, anticipar y cubrir sus necesidades para crear valor y satisfacción a largo plazo." },
+    { "es": "Cliente de la PMO", "en": "PMO customer", "definicion": "Persona con interacción directa con los servicios de la PMO o dependencia de ellos, con necesidades específicas que la PMO intenta cubrir." },
+    { "es": "Interesado afectado indirectamente", "en": "Indirectly affected stakeholder", "definicion": "Quien se ve impactado por lo que hace la PMO sin interactuar directamente con sus servicios; es interesado, pero no cliente. El libro ejemplifica con tiendas afectadas por una transformación." },
+    { "es": "Resultados esperados por el cliente", "en": "Customer outcomes / expectations", "definicion": "Beneficios que el cliente anticipa de la PMO, expresados como resultados y no como funciones, servicios o productos técnicos." },
+    { "es": "Analogía del médico", "en": "Physician analogy", "definicion": "Cada «dolor» del cliente requiere una «medicina» (servicio) específica; igual que el paciente no elige su medicamento, el cliente no debería elegir servicios de un menú." },
+    { "es": "Menú de servicios", "en": "Menu of services", "definicion": "Práctica de pedir a los clientes que escojan servicios de una lista. El libro la considera defectuosa por la brecha de lenguaje entre servicios y resultados." },
+    { "es": "Evaluación de Expectativas del Cliente de la PMO", "en": "PMO Customer Expectation Assessment", "definicion": "Herramienta del apéndice X2 que ayuda a determinar necesidades de forma sistemática y a priorizar servicios según los 30 resultados." }
+  ],
+  "trampas": [
+    "Creer que todo afectado por la PMO es su cliente: el cliente interactúa directamente o depende de los servicios; el afectado indirecto es solo un interesado.",
+    "Justificar la PMO por sus métodos, herramientas o reportes: el libro dice que ya no basta enfocarse en productos técnicos.",
+    "Preguntar al cliente qué servicios quiere: es el error del menú; lo correcto es preguntar qué resultados valora y luego derivar los servicios.",
+    "Pensar que la orientación al cliente es solo satisfacción: incluye también medición, retroalimentación continua y alineación estratégica.",
+    "Suponer que todos los resultados se perciben a la vez: los horizontes varían de corto plazo (visibilidad del avance) a largo plazo (ROI)."
+  ],
+  "reflexion": [
+    "En su entidad, ¿quiénes son clientes directos de la oficina de proyectos (o equivalente) y quiénes solo interesados afectados? ¿Hay grupos que se omiten?",
+    "¿Qué tres resultados de la tabla 6-1 valoraría más la alta dirección de su organización, y qué servicios los producirían mejor?",
+    "¿La oficina de proyectos de su entidad se justifica hoy por sus formatos y reportes o por resultados? ¿Qué servicio podría retirar sin que nadie lo extrañe?",
+    "¿Cómo medirían el éxito y la satisfacción de sus clientes internos, y con qué frecuencia recogen retroalimentación?"
+  ],
+  "tarjetas": [
+    { "frente": "¿Cuáles son los siete grupos comunes de clientes de la PMO?", "reverso": "Gerentes de proyecto, de programa y de portafolio; directivos; equipos de proyecto; gerentes y equipos funcionales; socios o clientes externos." },
+    { "frente": "¿Qué califica a alguien como cliente de la PMO?", "reverso": "Interacción directa con la oferta de la PMO o dependencia de ella, con necesidades específicas que la PMO atiende." },
+    { "frente": "¿Cuáles son los seis principios de una PMO centrada en el cliente?", "reverso": "Mentalidad de cliente primero, entrega de valor, experiencias personalizadas, interacción proactiva, medición del éxito y satisfacción, y retroalimentación continua con mejora continua." },
+    { "frente": "¿Qué es la orientación al cliente (customer centricity)?", "reverso": "Poner al cliente en el centro de decisiones y operaciones para crear valor y satisfacción a largo plazo." },
+    { "frente": "¿Cómo expresan sus necesidades los clientes de la PMO?", "reverso": "Como beneficios y resultados, no como funciones, servicios o productos técnicos." },
+    { "frente": "¿Por qué es un error presentar a los clientes un menú de servicios?", "reverso": "Por la brecha entre el lenguaje técnico de la PMO y el lenguaje de resultados del cliente; es como pedir al paciente que elija su medicina." },
+    { "frente": "¿Qué se hace en lugar del menú de servicios?", "reverso": "Pedir al cliente que elija y priorice resultados, y luego evaluar qué servicios los generan mejor." },
+    { "frente": "¿Cuántos resultados potenciales de una PMO presenta el libro y de dónde salen?", "reverso": "30, de investigación con la comunidad global de PMO (tabla 6-1)." },
+    { "frente": "¿Qué resultado de la tabla 6-1 se percibe en el corto plazo?", "reverso": "El n.º 26, mayor visibilidad del avance de los proyectos." },
+    { "frente": "¿Qué resultado de la tabla 6-1 es de largo plazo?", "reverso": "El n.º 14, mayor retorno de la inversión (ROI)." },
+    { "frente": "¿Cuáles son los cinco beneficios de una PMO centrada en el cliente?", "reverso": "Valor agregado, relaciones más sólidas, respuestas flexibles, mejor encaje estratégico y mayor relevancia de la PMO." },
+    { "frente": "¿Qué tres elementos tiene la Evaluación de Expectativas del Cliente (X2) por resultado?", "reverso": "Evidencia de la necesidad, cómo interrogar al cliente y servicios recomendados." },
+    { "frente": "Según la analogía del médico, ¿qué son el «dolor» y la «medicina»?", "reverso": "El dolor es el resultado o desafío del cliente; la medicina es el servicio de la PMO diseñado para atenderlo." },
+    { "frente": "Ejemplo de resultado y servicio: si el resultado es más recursos con competencia en proyectos, ¿qué servicio es más probable que lo genere?", "reverso": "Capacitación y desarrollo de competencias en proyectos, más que monitoreo y control de proyectos." }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Una PMO envía a todas las áreas una encuesta con 26 servicios para que marquen los que quieren. Los resultados son confusos y poco útiles. ¿Cuál es la causa más probable según el capítulo?",
+      "opciones": [
+        "La encuesta es demasiado larga y debería tener menos servicios.",
+        "Los clientes piensan en resultados y no en servicios técnicos, así que no pueden elegir bien de un menú.",
+        "Los clientes externos no deberían responder encuestas.",
+        "La PMO debió elegir los servicios sin consultar a nadie."
+      ],
+      "correcta": 1,
+      "explicacion": "El libro critica el menú de servicios por la brecha de lenguaje entre servicios (técnicos) y resultados (lo que el cliente entiende). Reducir la lista no corrige la brecha y decidir sin consultar contradice la orientación al cliente.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Cuál de los siguientes grupos NO figura entre los clientes comunes de la PMO listados en el capítulo?",
+      "opciones": [
+        "Gerentes y equipos funcionales",
+        "Socios o clientes externos",
+        "Entes reguladores del sector",
+        "Gerentes de portafolio"
+      ],
+      "correcta": 2,
+      "explicacion": "Los siete grupos son gerentes de proyecto, programa y portafolio, directivos, equipos de proyecto, equipos funcionales y externos. Los entes reguladores no se listan como grupo de clientes.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una cadena de tiendas pasa por una transformación liderada por la PMO. Los gerentes de tienda no usan ningún servicio de la PMO, pero sus operaciones cambiarán mucho. Según el capítulo, ¿cómo se les clasifica?",
+      "opciones": [
+        "Clientes directos de la PMO.",
+        "Interesados afectados indirectamente, no necesariamente clientes.",
+        "Patrocinadores del proyecto.",
+        "Clientes externos."
+      ],
+      "correcta": 1,
+      "explicacion": "Para ser cliente hace falta interacción directa o dependencia de la oferta de la PMO. Quienes solo sufren el impacto de los resultados son interesados indirectos.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "El director de la PMO afirma que hay que enfocarse en que cada informe y cada plantilla cumplan el procedimiento. ¿Qué principio de la PMO centrada en el cliente se está descuidando más?",
+      "opciones": [
+        "Medición del éxito y la satisfacción.",
+        "Entrega de valor.",
+        "Interacción proactiva.",
+        "Experiencias personalizadas."
+      ],
+      "correcta": 1,
+      "explicacion": "El principio de entrega de valor pide enfocarse en el valor para el cliente y no solo en hacer cumplir procedimientos o metodologías. Los otros principios también importan, pero el síntoma descrito es el foco en el procedimiento.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Un cliente le dice a la PMO: «Necesito poder confiar en la información para decidir». ¿Cómo debe interpretar la PMO esta frase?",
+      "opciones": [
+        "Como la solicitud de un tablero específico.",
+        "Como un resultado esperado (información confiable) al que luego se asocian servicios que lo generen.",
+        "Como una queja sin importancia para el diseño de servicios.",
+        "Como un requisito de capacitación obligatoria."
+      ],
+      "correcta": 1,
+      "explicacion": "El cliente expresa un resultado; corresponde a la PMO elegir los servicios (por ejemplo sistemas integrados y reporte de estado) que lo produzcan. No debe asumir una herramienta concreta.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Cuál de estos resultados de la tabla 6-1 se percibe, según el libro, en el corto plazo?",
+      "opciones": [
+        "Mayor retorno de la inversión.",
+        "Mayor aprendizaje organizacional.",
+        "Mayor visibilidad del avance de los proyectos.",
+        "Mayor integración entre áreas."
+      ],
+      "correcta": 2,
+      "explicacion": "La visibilidad del avance puede notarse en las primeras semanas o meses con nuevos reportes y herramientas. El ROI es de largo plazo y los otros dos son de mediano a largo plazo.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una PMO revisó sus servicios, descubrió que algunas herramientas ya no respondían a necesidades reales, las retiró y destinó esfuerzo a nuevos servicios. ¿Qué beneficio de la orientación al cliente ilustra mejor este caso?",
+      "opciones": [
+        "Respuestas flexibles.",
+        "Mejor encaje estratégico.",
+        "Relaciones más sólidas con los clientes.",
+        "Mayor relevancia de la PMO."
+      ],
+      "correcta": 3,
+      "explicacion": "El libro usa este caso (con ahorro anual de US$ 500 000) para mostrar relevancia: justificar su existencia al atender necesidades reales. Flexibilidad se refiere a adaptarse al contexto, no a depurar servicios.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "¿Qué describe mejor el papel de la Evaluación de Expectativas del Cliente (apéndice X2)?",
+      "opciones": [
+        "Mide la madurez de cada servicio de la PMO.",
+        "Para cada uno de los 30 resultados, ofrece evidencia de necesidad, preguntas para el cliente y servicios recomendados.",
+        "Lista las competencias críticas por servicio.",
+        "Evalúa el desempeño individual del equipo de la PMO."
+      ],
+      "correcta": 1,
+      "explicacion": "La evaluación del X2 trabaja sobre los 30 resultados. La madurez de servicios corresponde al X3 y los perfiles de competencia al X4.",
+      "nivel": "comprender"
+    }
+  ]
+}

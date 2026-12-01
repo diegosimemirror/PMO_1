@@ -1,0 +1,270 @@
+{
+  "id": "c20",
+  "numero": 20,
+  "parte": 3,
+  "titulo_es": "Paso 7: Monitoreo del servicio",
+  "titulo_en": "Step 7: Service Monitoring",
+  "paginas": "201-210",
+  "idea_central": "El monitoreo del servicio mide con indicadores de entrega, ligados a los SLA, si la PMO cumple lo prometido, y distingue esos productos inmediatos de los resultados, que se evalúan en los pasos 9 y 10.",
+  "por_que_importa": "Sin medición, la PMO no puede demostrar que cumple sus compromisos ni detectar problemas a tiempo. Este paso da evidencia concreta, funciona como sistema de alerta temprana y sostiene la confianza del cliente con datos.",
+  "resumen": [
+    "El paso 7 (Service Monitoring) es un proceso sistemático de seguimiento, medición y evaluación de los servicios frente a estándares predeterminados. Se centra en los productos tangibles de los servicios, usa indicadores clave (KPI) y el cumplimiento de SLA como evidencia, y actúa como alerta temprana antes de que los problemas escalen.",
+    "El libro insiste en distinguir dos tipos de indicadores. Los de entrega del servicio (service delivery) miden qué tan bien y con qué eficiencia ejecuta la PMO su servicio, normalmente frente a los SLA. Los de resultados (outcomes) miden el valor o impacto final, como mayor éxito de proyectos o ROI, y se evalúan en los pasos 9 (Value Delivery) y 10 (Value Recognition).",
+    "Los indicadores de entrega aportan tres beneficios: ayudan a detectar ineficiencias del servicio, apoyan la rendición de cuentas y sientan las bases del desempeño por resultados, porque una entrega eficiente y cumplidora de SLA hace más probable lograr los resultados deseados.",
+    "Se presentan nueve categorías de indicadores de entrega (eficiencia, calidad, cumplimiento, productividad, satisfacción, oportunidad, adaptabilidad, comunicación y gestión de riesgos), y la tabla 20-1 ofrece ejemplos por servicio.",
+    "La implementación se organiza en cuatro grupos: (1) un marco integral de monitoreo (proceso de medición, tablero, calendario, roles); (2) gestión del cumplimiento de SLA (sistema semáforo, revisiones, escalamiento de incumplimientos, documentación, revisión de los SLA y retroalimentación al desarrollo de servicios); (3) reporte y comunicación del desempeño; y (4) recolección y análisis de la retroalimentación del cliente.",
+    "El capítulo cierra con una autoevaluación de 20 preguntas (4 secciones de 5; 20 a 100 puntos) y anuncia que el siguiente paso, la mejora del servicio, usa estos datos y la retroalimentación para elevar la madurez de los servicios."
+  ],
+  "puntos_clave": [
+    "Monitorear es medir la entrega de los servicios frente a estándares y SLA; es el sistema de alerta temprana de la PMO.",
+    "Indicadores de entrega miden cómo se presta el servicio; indicadores de resultados miden el valor generado (pasos 9 y 10).",
+    "Un indicador de entrega no mide el éxito del proyecto ni la satisfacción final; mide la calidad del proceso y el cumplimiento del SLA.",
+    "Los SLA son el marco para fijar y medir expectativas del servicio.",
+    "Hay nueve categorías de indicadores de entrega listadas en el libro: eficiencia, calidad, cumplimiento, productividad, satisfacción, oportunidad, adaptabilidad, comunicación y gestión de riesgos.",
+    "Un sistema semáforo (rojo, ámbar, verde) permite ver qué servicios cumplen, están en riesgo o ya incumplen.",
+    "Todo incumplimiento de SLA se documenta con circunstancias, acciones y medidas preventivas.",
+    "Los aprendizajes de la revisión de SLA retroalimentan el desarrollo de servicios (paso 4).",
+    "La frecuencia del reporte debe ajustarse al ritmo de la organización y a cada grupo de clientes.",
+    "La retroalimentación del cliente se cierra con el ciclo completo: recoger, analizar, actuar y comunicar lo hecho."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Dos tipos de indicadores de desempeño",
+      "nombre_en": "Service delivery indicators vs. outcome indicators",
+      "pagina": 202,
+      "nota": "Entrega = cómo hago el servicio (monitoreo, paso 7). Resultados = qué valor produce (pasos 9 y 10).",
+      "items": [
+        { "es": "Indicadores de entrega del servicio", "en": "Service delivery indicators", "detalle": "Evalúan qué tan bien ejecuta la PMO el servicio según SLA y estándares internos: consistencia, puntualidad, seguimiento de metodologías y cumplimiento de SLA." },
+        { "es": "Indicadores de resultados", "en": "Outcome indicators", "detalle": "Evalúan el valor o impacto del servicio en el tiempo: mejora del éxito de proyectos, satisfacción con resultados, aumento de ROI o de eficiencia de recursos." }
+      ]
+    },
+    {
+      "nombre_es": "Beneficios de los indicadores de entrega ligados a SLA",
+      "nombre_en": "Benefits of service delivery indicators",
+      "pagina": 203,
+      "items": [
+        { "es": "Detectar ineficiencias o áreas de mejora", "en": "Identify inefficiencies", "detalle": "Si un servicio incumple SLA de puntualidad, puede requerir refinar procesos, capacitar o aclarar guías." },
+        { "es": "Apoyar la rendición de cuentas", "en": "Support accountability", "detalle": "Dan métricas concretas de si cada servicio cumple lo acordado." },
+        { "es": "Sentar la base del desempeño por resultados", "en": "Foundation for outcome-focused performance", "detalle": "Una entrega eficiente y conforme a SLA es el cimiento para lograr los resultados deseados." }
+      ]
+    },
+    {
+      "nombre_es": "Tipos de indicadores de entrega del servicio",
+      "nombre_en": "Main types of service delivery indicators",
+      "pagina": 205,
+      "nota": "El texto presenta nueve tipos, todos ligados a lo que el SLA compromete; el libro no los numera, el conteo es nuestro.",
+      "items": [
+        { "es": "Eficiencia", "en": "Efficiency indicators", "detalle": "Uso efectivo de tiempo, presupuesto y personal: tiempo por tarea, apego al presupuesto, utilización de recursos." },
+        { "es": "Calidad", "en": "Quality indicators", "detalle": "Exactitud, consistencia y confiabilidad: cumplimiento de estándares, tasas de error o retrabajo, satisfacción con la calidad." },
+        { "es": "Cumplimiento", "en": "Compliance indicators", "detalle": "Adhesión a políticas internas, requisitos regulatorios y gobierno según el SLA: metodologías, auditorías, normas." },
+        { "es": "Productividad", "en": "Productivity indicators", "detalle": "Eficacia del equipo al completar tareas: tasas de finalización, producto por hora, número de entregables." },
+        { "es": "Satisfacción", "en": "Satisfaction indicators", "detalle": "Percepciones del cliente sobre la entrega: encuestas, retroalimentación, calificaciones de calidad." },
+        { "es": "Oportunidad", "en": "Timeliness indicators", "detalle": "Rapidez de respuesta: tiempo de respuesta, de resolución, porcentaje de proyectos completados a tiempo." },
+        { "es": "Adaptabilidad", "en": "Adaptability indicators", "detalle": "Capacidad de responder a cambios dentro del SLA: éxito en cambios, tiempo de reasignar recursos, flexibilidad de prioridades." },
+        { "es": "Comunicación", "en": "Communication indicators", "detalle": "Claridad, transparencia y frecuencia: frecuencia de actualizaciones, claridad de reportes, opinión sobre la comunicación." },
+        { "es": "Gestión de riesgos", "en": "Risk management indicators", "detalle": "Identificar, evaluar y mitigar riesgos de la entrega: frecuencia de evaluaciones, porcentaje de riesgos mitigados, confianza del cliente." }
+      ]
+    },
+    {
+      "nombre_es": "Tabla 20-1: ejemplos de indicadores de desempeño de entrega por servicio",
+      "nombre_en": "Table 20-1. Examples of PMO Service Delivery Performance Indicators",
+      "pagina": 204,
+      "nota": "Patrón: cada servicio tiene un indicador de entrega (de proceso), no de resultado.",
+      "items": [
+        { "es": "Metodologías y marcos: tasa de adhesión a metodologías estandarizadas", "en": "Methodologies and frameworks management: Adherence rate to standardized methodologies", "detalle": "Porcentaje de proyectos que siguen las metodologías y marcos estandarizados por la PMO." },
+        { "es": "Sistemas y herramientas: tiempo medio de respuesta a solicitudes de soporte", "en": "Systems and tools management: Average response time for support requests", "detalle": "Tiempo promedio para responder y resolver problemas o pedidos de soporte sobre los sistemas y herramientas de la PMO." },
+        { "es": "Capacitación y desarrollo: tasa de participación en programas de formación", "en": "Training and development: Participation rate in training programs", "detalle": "Porcentaje de personal objetivo que asiste a las sesiones programadas." },
+        { "es": "Gestión de proyectos: tasa de entrega a tiempo de hitos", "en": "Project management: On-time delivery rate of project milestones", "detalle": "Porcentaje de hitos de proyecto entregados según el cronograma." },
+        { "es": "Participación de interesados: frecuencia de la comunicación con interesados", "en": "Stakeholder engagement: Frequency of stakeholder communication", "detalle": "Número de comunicaciones o actualizaciones formales a interesados en un período." }
+      ]
+    },
+    {
+      "nombre_es": "Grupos de actividades de implementación del monitoreo",
+      "nombre_en": "Implementing the Service Monitoring Step (4 groups)",
+      "pagina": 206,
+      "items": [
+        { "es": "Establecer un marco integral de monitoreo", "en": "Establishing a Comprehensive PMO Service Monitoring Framework", "detalle": "Proceso de medición, tablero, calendario de monitoreo y roles del equipo." },
+        { "es": "Gestionar el cumplimiento de los SLA", "en": "Managing SLA Compliance", "detalle": "Sistema de cumplimiento, proceso de revisión, escalamiento de incumplimientos, documentación, revisión de SLA y retroalimentación al desarrollo." },
+        { "es": "Reportar y comunicar el desempeño de los SLA", "en": "SLA Performance Reporting and Communication", "detalle": "Reporte, calendario, contenido y canales." },
+        { "es": "Recoger y analizar la retroalimentación del cliente", "en": "Gathering and Analyzing PMO Customer Feedback", "detalle": "Medición de satisfacción, recolección, análisis y respuesta." }
+      ]
+    },
+    {
+      "nombre_es": "Marco integral de monitoreo",
+      "nombre_en": "Establishing a Comprehensive PMO Service Monitoring Framework",
+      "pagina": 206,
+      "items": [
+        { "es": "Proceso de medición del desempeño del servicio", "en": "Service performance measurement process", "detalle": "Metodología estándar de recolección y análisis de datos, con seguimiento automático o herramientas integradas." },
+        { "es": "Tablero de desempeño del servicio", "en": "Service performance dashboard", "detalle": "Vista central en tiempo real, con visión general y detalle por servicio o métrica." },
+        { "es": "Calendario de monitoreo", "en": "Monitoring schedule", "detalle": "Chequeos diarios de métricas críticas, revisiones semanales y análisis mensuales según el servicio y el SLA." },
+        { "es": "Roles y responsabilidades del equipo", "en": "PMO team roles and responsibilities", "detalle": "Responsables de recolectar, analizar y reportar por servicio, con capacitación." }
+      ]
+    },
+    {
+      "nombre_es": "Actividades para gestionar el cumplimiento de SLA",
+      "nombre_en": "Managing SLA Compliance",
+      "pagina": 206,
+      "items": [
+        { "es": "Sistema de cumplimiento de SLA", "en": "SLA compliance system", "detalle": "Compara desempeño actual con metas; semáforo rojo, ámbar y verde." },
+        { "es": "Proceso de revisión del desempeño de SLA", "en": "SLA performance review process", "detalle": "Revisiones semanales y más profundas mensuales; ver cuán cerca se está de la meta y detectar tendencias." },
+        { "es": "Incumplimientos de SLA", "en": "SLA breaches", "detalle": "Escalamiento claro ante incumplimientos o casi-incumplimientos, documentado y conocido por el equipo." },
+        { "es": "Documentación de no cumplimiento", "en": "SLA noncompliance documentation", "detalle": "Registrar circunstancias, acciones y medidas para evitar repetición." },
+        { "es": "Revisión de los SLA", "en": "SLA reviews", "detalle": "Evaluar periódicamente su pertinencia y renegociar términos con base en lo observado." },
+        { "es": "Desarrollo del servicio", "en": "Service development", "detalle": "Lo aprendido sobre metas realistas y necesidades cambiantes retroalimenta el paso 4." }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de reporte y comunicación del desempeño de SLA",
+      "nombre_en": "SLA Performance Reporting and Communication",
+      "pagina": 207,
+      "items": [
+        { "es": "Reporte del desempeño", "en": "Performance reporting", "detalle": "Informes mensuales o trimestrales de cumplimiento, transparentes sobre incumplimientos." },
+        { "es": "Calendario de reportes", "en": "Reporting schedule", "detalle": "Resúmenes diarios, semanales, análisis mensuales y revisiones trimestrales ajustados a cada grupo de clientes." },
+        { "es": "Contenido del reporte", "en": "Reporting content", "detalle": "Visualización de datos y un relato claro sobre qué significan los datos, por qué importan y qué se hace." },
+        { "es": "Canales de reporte", "en": "Reporting channels", "detalle": "Correo, presentaciones en reuniones directivas, plataformas internas y sesiones de revisión." }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de retroalimentación del cliente",
+      "nombre_en": "Gathering and Analyzing PMO Customer Feedback",
+      "pagina": 207,
+      "items": [
+        { "es": "Medición de la satisfacción del cliente", "en": "Customer satisfaction measurement", "detalle": "Preguntas o métricas estandarizadas para comparar en el tiempo y entre servicios." },
+        { "es": "Recolección de retroalimentación", "en": "Customer feedback collection", "detalle": "Sistema con avisos inmediatos ante puntajes bajos o comentarios negativos." },
+        { "es": "Análisis de la retroalimentación", "en": "Customer feedback analysis", "detalle": "Tendencias, correlación con otras métricas, análisis de texto y de sentimiento." },
+        { "es": "Respuesta a la retroalimentación", "en": "Customer feedback response", "detalle": "Atender quejas individuales, incorporar tendencias y cerrar el ciclo informando al cliente." }
+      ]
+    },
+    {
+      "nombre_es": "Secciones de la autoevaluación (20 preguntas)",
+      "nombre_en": "Self-assessment sections",
+      "pagina": 208,
+      "items": [
+        { "es": "Sección 1: marco integral de monitoreo", "en": "Section 1", "detalle": "5 preguntas." },
+        { "es": "Sección 2: gestión del cumplimiento de SLA", "en": "Section 2", "detalle": "5 preguntas." },
+        { "es": "Sección 3: reporte y comunicación del desempeño de SLA", "en": "Section 3", "detalle": "5 preguntas." },
+        { "es": "Sección 4: recolección y análisis de retroalimentación", "en": "Section 4", "detalle": "5 preguntas." }
+      ]
+    },
+    {
+      "nombre_es": "Niveles de interpretación de la autoevaluación (20-100 puntos)",
+      "nombre_en": "Scoring and Interpretation",
+      "pagina": 210,
+      "items": [
+        { "es": "Excelente", "en": "Excellent", "detalle": "89 a 100 puntos." },
+        { "es": "Bueno", "en": "Good", "detalle": "76 a 88 puntos." },
+        { "es": "Promedio", "en": "Average", "detalle": "59 a 75 puntos." },
+        { "es": "Deficiente", "en": "Poor", "detalle": "39 a 58 puntos." },
+        { "es": "Crítico", "en": "Critical", "detalle": "20 a 38 puntos: urgente establecer recolección de datos, control de SLA y reportes." }
+      ]
+    }
+  ],
+  "terminos": [
+    { "es": "Monitoreo del servicio", "en": "Service monitoring", "definicion": "Seguimiento, medición y evaluación sistemática de los servicios de la PMO frente a estándares y SLA para asegurar que cumple sus compromisos." },
+    { "es": "Indicador de entrega del servicio", "en": "Service delivery indicator", "definicion": "Métrica que mide qué tan bien, a tiempo y conforme a SLA se ejecuta un servicio; no mide el impacto final." },
+    { "es": "Indicador de resultados", "en": "Outcome indicator", "definicion": "Métrica del valor o impacto que genera un servicio; se trabaja en los pasos 9 y 10." },
+    { "es": "Sistema semáforo", "en": "Traffic light system (RAG)", "definicion": "Código rojo, ámbar y verde para mostrar rápidamente si un servicio cumple, está en riesgo o incumple su SLA." },
+    { "es": "Cerrar el ciclo de retroalimentación", "en": "Closing the feedback loop", "definicion": "Informar a los clientes cómo se usó su opinión para mejorar los servicios." },
+    { "es": "Alerta temprana", "en": "Early warning system", "definicion": "Función del monitoreo: detectar problemas potenciales antes de que se vuelvan graves." }
+  ],
+  "trampas": [
+    "Creer que cumplir los SLA prueba el valor final de la PMO: solo prueba que la entrega es eficiente; el valor se evalúa con indicadores de resultados (pasos 9 y 10).",
+    "Confundir monitorear con mejorar: este paso mide y reporta; mejorar la madurez de los servicios es el paso 8.",
+    "Usar solo métricas cuantitativas de entrega y no escuchar al cliente; el paso incluye retroalimentación, con análisis de texto y de sentimiento.",
+    "Pensar que los SLA son fijos; el capítulo pide revisarlos periódicamente y renegociarlos si cambian las necesidades.",
+    "Dejar los incumplimientos sin registro; se deben documentar con causas, acciones y prevención."
+  ],
+  "reflexion": [
+    "En tu entidad, ¿qué indicadores de entrega existen para los servicios de la oficina de proyectos y cuáles de ellos son en realidad indicadores de resultados?",
+    "¿Con qué frecuencia y en qué formato se informa a los directivos sobre cumplimiento de plazos? ¿Hay un semáforo o algo similar?",
+    "¿Qué hacen hoy con las quejas o comentarios de los usuarios de la PMO? ¿Reciben respuesta sobre cómo se usaron?"
+  ],
+  "paso": {
+    "numero": 7,
+    "objetivo": "Medir y evaluar de forma sistemática si los servicios se entregan según los SLA y estándares, y detectar desviaciones a tiempo.",
+    "entradas": [
+      "Servicios en operación (paso 6) y sus registros",
+      "SLA y estándares definidos para cada servicio",
+      "Retroalimentación de los clientes (inferido)"
+    ],
+    "actividades": [
+      "Establecer el marco de monitoreo (proceso de medición, tablero, calendario, roles)",
+      "Gestionar el cumplimiento de SLA (semáforo, revisiones, escalamiento, documentación, revisión de SLA)",
+      "Reportar y comunicar el desempeño de SLA",
+      "Recoger y analizar la retroalimentación del cliente y responder"
+    ],
+    "salidas": [
+      "Reportes de desempeño y de cumplimiento de SLA",
+      "Datos de desempeño de la entrega y registros de incumplimientos",
+      "Análisis de la retroalimentación del cliente",
+      "Aprendizajes sobre metas realistas de SLA para el desarrollo de servicios"
+    ],
+    "conecta_con": "Entrega al paso 8 (mejora del servicio) los datos de desempeño y la retroalimentación para identificar brechas y oportunidades de mejora."
+  },
+  "tarjetas": [
+    { "frente": "¿Qué es el monitoreo del servicio (paso 7)?", "reverso": "Seguimiento, medición y evaluación sistemática de los servicios de la PMO frente a estándares y SLA; funciona como alerta temprana." },
+    { "frente": "¿Qué diferencia hay entre indicadores de entrega e indicadores de resultados?", "reverso": "Los de entrega miden cómo se presta el servicio frente a los SLA; los de resultados miden el valor generado y se evalúan en los pasos 9 y 10." },
+    { "frente": "¿Cuáles son los 3 beneficios de los indicadores de entrega?", "reverso": "Detectan ineficiencias, apoyan la rendición de cuentas y sientan la base para lograr resultados." },
+    { "frente": "¿Cuáles son los tipos de indicadores de entrega que presenta el libro?", "reverso": "Eficiencia, calidad, cumplimiento, productividad, satisfacción, oportunidad, adaptabilidad, comunicación y gestión de riesgos." },
+    { "frente": "¿Qué son indicadores de oportunidad (timeliness)?", "reverso": "Miden rapidez de respuesta y plazos: tiempo de respuesta, de resolución y porcentaje de proyectos a tiempo." },
+    { "frente": "¿Cuáles son los 4 grupos de implementación del paso 7?", "reverso": "Marco integral de monitoreo; gestión del cumplimiento de SLA; reporte y comunicación del desempeño de SLA; retroalimentación del cliente." },
+    { "frente": "¿Qué ejemplo de indicador se da para gestión de metodologías?", "reverso": "Tasa de adhesión a metodologías estandarizadas (porcentaje de proyectos que las siguen)." },
+    { "frente": "¿Qué ejemplo de indicador se da para sistemas y herramientas?", "reverso": "Tiempo medio de respuesta a solicitudes de soporte." },
+    { "frente": "¿Para qué sirve el sistema semáforo en SLA?", "reverso": "Resaltar con rojo, ámbar y verde los servicios que incumplen, están en riesgo o cumplen." },
+    { "frente": "¿Qué debe documentarse de un incumplimiento de SLA?", "reverso": "Las circunstancias, las acciones tomadas y las medidas para evitar que se repita." },
+    { "frente": "¿Cómo se cierra el ciclo de retroalimentación?", "reverso": "Comunicando a los clientes cómo su opinión se usó para mejorar los servicios." },
+    { "frente": "¿Cuántas preguntas tiene la autoevaluación del paso 7 y cuál es su rango?", "reverso": "20 preguntas (4 secciones de 5); de 20 a 100 puntos." },
+    { "frente": "¿Qué aporta el análisis de sentimiento a la retroalimentación?", "reverso": "Ayuda a medir el tono general de los comentarios cualitativos." }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Una PMO mide el porcentaje de hitos de proyectos entregados según cronograma. ¿Qué tipo de indicador es, según el capítulo?",
+      "opciones": ["De resultados, porque mide éxito de proyectos", "De entrega del servicio, porque mide cumplimiento del servicio de gestión de proyectos", "De reconocimiento del valor", "De madurez del servicio"],
+      "correcta": 1,
+      "explicacion": "La tabla 20-1 lo presenta como indicador de entrega para el servicio de gestión de proyectos. Los indicadores de resultados se evalúan en los pasos 9 y 10.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "El tablero muestra tres servicios en rojo, dos en ámbar y el resto en verde. ¿Qué significa el ámbar en el sistema semáforo?",
+      "opciones": ["Servicio cumpliendo todos los SLA", "Servicio en riesgo de incumplir su SLA", "Servicio cancelado", "Servicio sin datos"],
+      "correcta": 1,
+      "explicacion": "El texto describe rojo, ámbar y verde para servicios que cumplen, están en riesgo de incumplir o ya incumplen. Ámbar es el riesgo.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Un director felicita a la PMO porque cumple 98 % de sus SLA y concluye que los proyectos son más exitosos gracias a ella. ¿Qué observación coincide con el capítulo?",
+      "opciones": ["Es correcto: cumplir SLA demuestra el éxito de proyectos", "El cumplimiento de SLA indica entrega eficiente, pero el impacto en el éxito de proyectos se evalúa con indicadores de resultados", "Los SLA no tienen relación con el valor", "Solo la satisfacción importa"],
+      "correcta": 1,
+      "explicacion": "Los indicadores de entrega sientan la base de los resultados, pero no los miden. El valor se mide en los pasos 9 y 10.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Tras varios meses, la PMO descubre que una meta de SLA era irrealista dado los recursos. ¿Qué indica el capítulo?",
+      "opciones": ["Ocultar el incumplimiento", "Revisar el SLA y retroalimentar el desarrollo de servicios con lo aprendido", "Despedir al analista", "Eliminar el monitoreo"],
+      "correcta": 1,
+      "explicacion": "El libro pide revisar periódicamente los SLA, negociar cambios y alimentar el paso de desarrollo de servicios con estos aprendizajes.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Cuál de las siguientes categorías NO aparece entre los indicadores de entrega del paso 7?",
+      "opciones": ["Adaptabilidad", "Comunicación", "Reconocimiento de marca", "Cumplimiento"],
+      "correcta": 2,
+      "explicacion": "El reconocimiento es parte del paso 10 y no una categoría de indicadores de entrega. Las otras tres sí aparecen.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una PMO obtiene 70 puntos en la autoevaluación de monitoreo del servicio. ¿En qué nivel está?",
+      "opciones": ["Bueno", "Promedio", "Deficiente", "Crítico"],
+      "correcta": 1,
+      "explicacion": "El nivel Promedio abarca 59 a 75 puntos. Bueno va de 76 a 88.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "La encuesta de satisfacción de la PMO envía una alerta inmediata cuando un usuario da una calificación muy baja. ¿Qué actividad ilustra?",
+      "opciones": ["Medición estandarizada de satisfacción", "Sistema de recolección de retroalimentación con avisos para seguimiento rápido", "Revisión de SLA", "Calendario de reportes"],
+      "correcta": 1,
+      "explicacion": "El texto describe un sistema de recolección con notificaciones inmediatas ante puntajes bajos para actuar rápido.",
+      "nivel": "aplicar"
+    }
+  ]
+}

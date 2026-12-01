@@ -1,0 +1,198 @@
+{
+  "id": "c10",
+  "numero": 10,
+  "parte": 2,
+  "titulo_es": "Los elementos base organizacionales",
+  "titulo_en": "The Organizational Baseline Elements",
+  "paginas": "107-114",
+  "idea_central": "Estrategia, estructura, cultura y madurez, y perfil de industria forman el ADN organizacional que condiciona el diseño, la operación y el impacto de toda PMO.",
+  "por_que_importa": "Una PMO que ignora su contexto se aísla y no logra demostrar valor. Este capítulo da las cuatro dimensiones para analizar la organización antes de diseñar la PMO. Sirve a quien debe adaptar la PMO a una entidad concreta, sea pública, privada o regulada.",
+  "resumen": [
+    "La PMO no existe en el vacío: es parte del ecosistema de su organización, como un organismo que depende de su entorno. El primer componente del marco son los elementos base, cuatro factores que determinan cómo diseñar y operar la PMO. Juntos forman el «ADN» organizacional, y entenderlo es el primer paso de una relación mutuamente beneficiosa.",
+    "La estrategia organizacional es la brújula de la PMO. Filtra la selección y priorización de proyectos, influye en la elección de metodología, en el desarrollo de capacidades, en la adopción de tecnología y en la estructura de gobernanza. Las PMO bien alineadas pasan de ser nodos de ejecución a socios estratégicos que además informan y dan forma a la estrategia. La alineación no se hace una sola vez: se ajusta constantemente.",
+    "La cultura y la madurez son fuerzas invisibles que impulsan o frenan a la PMO. La cultura abarca valores, creencias y prácticas; la madurez indica cuán avanzada está la organización en gestión de proyectos, programas y portafolios. En entornos poco maduros conviene empezar con procesos simples. También importa la historia previa de la organización con PMO, sus éxitos y fracasos.",
+    "La estructura organizacional es el plano en el que la PMO debe integrarse. Conviene conocer la «estructura real», porque las dependencias, el poder y la influencia suelen diferir del organigrama. Si hay una reestructuración, la PMO debe aclarar su nuevo rol y responsabilidades.",
+    "El perfil específico de industria agrupa regulaciones, tipos de proyecto, tecnología, mercado, riesgos, grupos de interés, estándares y factores culturales o de madurez del sector. Ejemplos: construcción, energía, servicios financieros, gobierno, salud y tecnologías de la información, cada uno con prioridades distintas.",
+    "Los cuatro elementos se conectan entre sí y no son estáticos: un desajuste puede provocar reacciones en cadena que reducen la efectividad y el valor de la PMO. Por eso la PMO debe ajustar sus estrategias a medida que cambian el mercado, el crecimiento o los desafíos estratégicos."
+  ],
+  "puntos_clave": [
+    "Los cuatro elementos base son estrategia, estructura, cultura y madurez, y perfil específico de industria (figura 10-1).",
+    "Juntos forman el «ADN organizacional» que da forma al diseño y la operación de la PMO.",
+    "La estrategia organizacional actúa como brújula y como filtro de selección y priorización de proyectos.",
+    "La estrategia influye en cinco áreas: portafolio, metodología, capacidades, tecnología y gobernanza.",
+    "Hay que entender la estructura real (poder e influencia), no solo el organigrama.",
+    "Cultura y madurez son fuerzas invisibles; en baja madurez se empieza por procesos simples.",
+    "El perfil de industria incluye regulaciones, tipos de proyecto, riesgos y estándares propios del sector.",
+    "Los elementos son dinámicos y están interconectados; un desajuste genera efectos en cadena.",
+    "La alineación con la estrategia requiere ajuste constante, no una configuración única."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Los cuatro elementos base organizacionales",
+      "nombre_en": "Organizational baseline elements",
+      "pagina": 107,
+      "nota": "Figura 10-1. Los cuatro forman el ADN organizacional. Regla mnemotécnica: Estrategia (dirección), Estructura (plano), Cultura y madurez (fuerzas invisibles), Industria (contexto externo).",
+      "items": [
+        { "es": "Estrategia organizacional", "en": "Organizational strategy", "detalle": "Da dirección y propósito a la PMO como brújula; la convierte en catalizadora de la ejecución estratégica." },
+        { "es": "Estructura organizacional", "en": "Organizational structure", "detalle": "Marco dentro del cual opera la PMO; debe integrarse con jerarquías y canales ya existentes y entender la estructura real." },
+        { "es": "Cultura y madurez organizacional", "en": "Organizational culture and maturity", "detalle": "Fuerzas invisibles que impulsan o frenan a la PMO; la PMO eleva gradualmente la madurez según las normas culturales." },
+        { "es": "Perfil específico de industria", "en": "Industry-specific profile", "detalle": "Contexto amplio con regulaciones, prácticas y desafíos propios del sector, que obliga a ajustar estrategias y metodologías." }
+      ]
+    },
+    {
+      "nombre_es": "Áreas donde la estrategia organizacional influye en la PMO",
+      "nombre_en": "Areas of strategic influence on PMO operations",
+      "pagina": 110,
+      "items": [
+        { "es": "Gestión de portafolio", "en": "Portfolio management", "detalle": "La estrategia es el filtro para seleccionar y priorizar proyectos y dirigir recursos a lo que aporta a las metas." },
+        { "es": "Selección de metodología", "en": "Methodology selection", "detalle": "Decide entre enfoques adaptativo, predictivo o híbrido; la innovación rápida tiende al ágil y la previsibilidad al tradicional." },
+        { "es": "Desarrollo de capacidades", "en": "Capability development", "detalle": "Una PMO con visión de futuro cultiva habilidades para necesidades futuras y no solo actuales." },
+        { "es": "Adopción de tecnología", "en": "Technology adoption", "detalle": "Las herramientas acompañan las prioridades; por ejemplo, decisiones basadas en datos pueden llevar a plataformas analíticas o IA." },
+        { "es": "Estructura de gobernanza", "en": "Governance structure", "detalle": "El enfoque de riesgo e innovación define cuánto control y supervisión ejerce la PMO; una expansión rápida pide gobernanza más flexible." }
+      ]
+    },
+    {
+      "nombre_es": "Aspectos críticos de cultura y madurez",
+      "nombre_en": "Critical aspects of organizational culture and maturity",
+      "pagina": 111,
+      "items": [
+        { "es": "Valores y normas", "en": "Values and norms", "detalle": "Principios básicos que guían las decisiones en la organización." },
+        { "es": "Patrones de comunicación", "en": "Communication patterns", "detalle": "Cómo fluye la información: plana o jerárquica." },
+        { "es": "Tolerancia al riesgo", "en": "Risk tolerance", "detalle": "Capacidad de manejar la incertidumbre, incluida la innovación." },
+        { "es": "Procesos de toma de decisiones", "en": "Decision-making processes", "detalle": "Si se decide por consenso o de arriba hacia abajo." },
+        { "es": "Dinámicas de colaboración", "en": "Collaborative dynamics", "detalle": "Cómo trabajan juntos los distintos departamentos." },
+        { "es": "Disposición al cambio y adaptabilidad", "en": "Change readiness and adaptability", "detalle": "Capacidad de aceptar y absorber ideas nuevas." },
+        { "es": "Madurez de la gestión de proyectos organizacional", "en": "Organizational project management maturity", "detalle": "Nivel de conocimiento y aplicación de prácticas de portafolio, programa y proyecto." },
+        { "es": "Intereses ocultos y autoridad informal", "en": "Hidden interests and informal authority", "detalle": "Estructuras de poder no oficiales que influyen en decisiones y reportes." }
+      ]
+    },
+    {
+      "nombre_es": "Aspectos de la estructura organizacional que afectan a la PMO",
+      "nombre_en": "Organizational structure aspects",
+      "pagina": 112,
+      "nota": "El texto dice «tales como, pero sin limitarse a»; la lista no es exhaustiva.",
+      "items": [
+        { "es": "Niveles jerárquicos", "en": "Hierarchy levels", "detalle": "Capas de gestión y líneas de reporte." },
+        { "es": "Autoridad de decisión", "en": "Decision-making authority", "detalle": "Dónde y cómo se toman decisiones." },
+        { "es": "Límites departamentales", "en": "Departmental boundaries", "detalle": "Cómo se dividen responsabilidades entre unidades." },
+        { "es": "Canales de comunicación", "en": "Communication channels", "detalle": "Vías formales e informales de información." },
+        { "es": "Asignación de recursos", "en": "Resource allocation", "detalle": "Distribución de recursos humanos y financieros." },
+        { "es": "Modelos de gobernanza", "en": "Governance models", "detalle": "Marcos de supervisión y rendición de cuentas." },
+        { "es": "Dinámicas culturales", "en": "Cultural dynamics", "detalle": "Interacción entre estructura y cultura." }
+      ]
+    },
+    {
+      "nombre_es": "Factores que moldean la PMO según la industria",
+      "nombre_en": "Key factors across industries",
+      "pagina": 113,
+      "items": [
+        { "es": "Entorno regulatorio", "en": "Regulatory environment", "detalle": "Cambia por sector y región; define cumplimiento y marcos operativos." },
+        { "es": "Tipos de proyecto", "en": "Project types", "detalle": "Generan variaciones de metodología y gestión." },
+        { "es": "Panorama tecnológico", "en": "Technology landscape", "detalle": "Distinto nivel de integración tecnológica afecta la ejecución." },
+        { "es": "Dinámicas de mercado", "en": "Market dynamics", "detalle": "Condiciones económicas, competencia y tendencias influyen en prioridades y plazos." },
+        { "es": "Perfil de riesgo", "en": "Risk profile", "detalle": "Cada industria exige estrategias de riesgo propias." },
+        { "es": "Ecosistemas de grupos de interés", "en": "Stakeholder ecosystems", "detalle": "La diversidad y expectativas de los clientes de la PMO varían por industria." },
+        { "es": "Estándares y prácticas de la industria", "en": "Industry standards and practices", "detalle": "Las normas aplicables al sector influyen en las metodologías." },
+        { "es": "Factores culturales y de madurez", "en": "Cultural and maturity factors", "detalle": "Dependen de la madurez del sector y de las normas culturales del país." }
+      ]
+    },
+    {
+      "nombre_es": "Ejemplos de industrias y su enfoque",
+      "nombre_en": "Industry examples",
+      "pagina": 113,
+      "items": [
+        { "es": "Construcción", "en": "Construction", "detalle": "Proyectos grandes y largos, con fuerte énfasis en seguridad, regulación ambiental y grupos de interés complejos." },
+        { "es": "Energía", "en": "Energy", "detalle": "Cumplimiento regulatorio en proyectos intensivos en capital y cambios tecnológicos rápidos, en especial energías renovables." },
+        { "es": "Servicios financieros", "en": "Financial services", "detalle": "Retos de ciberseguridad, cumplimiento regulatorio y rápida adopción tecnológica." },
+        { "es": "Gobierno", "en": "Government", "detalle": "Rendición de cuentas pública, grupos de interés complejos, leyes de contratación estrictas y planificación de largo plazo." },
+        { "es": "Salud", "en": "Healthcare", "detalle": "Seguridad del paciente, privacidad de datos, cumplimiento y una innovación equilibrada con la eficiencia." },
+        { "es": "Tecnologías de la información", "en": "Information technology", "detalle": "Ciclos rápidos, metodologías ágiles, innovación, integración y despliegue continuos." }
+      ]
+    }
+  ],
+  "terminos": [
+    { "es": "ADN organizacional", "en": "Organizational DNA", "definicion": "Conjunto de los cuatro elementos base; representa las características únicas de cada organización y da una huella propia que exige enfoques a medida." },
+    { "es": "Estructura real", "en": "True structure", "definicion": "Red efectiva de dependencias, poder e influencia, que suele diferir del organigrama formal." },
+    { "es": "Madurez en gestión de proyectos", "en": "Project management maturity", "definicion": "Qué tan avanzada está la organización en técnicas de proyectos, programas y portafolios." },
+    { "es": "Cultura organizacional", "en": "Organizational culture", "definicion": "Valores, creencias, actitudes y prácticas visibles en reglas de operación, conductas premiadas y mentalidades dominantes." },
+    { "es": "Perfil específico de industria", "en": "Industry-specific profile", "definicion": "Características, desafíos y prácticas aceptadas del sector económico en que opera la organización." }
+  ],
+  "trampas": [
+    "Diseñar la PMO solo con el organigrama formal e ignorar la estructura real de poder e influencia.",
+    "Pensar que alinear la PMO con la estrategia es una tarea inicial única; requiere ajuste constante.",
+    "Tratar cada elemento base por separado: lo que da sentido a la PMO es la conexión entre ellos, y un desajuste puede provocar efectos en cadena.",
+    "Introducir procesos sofisticados en entornos de poca madurez en lugar de comenzar con procesos simples.",
+    "Suponer que los elementos base son estables: cambian con el mercado, el crecimiento y nuevos retos estratégicos."
+  ],
+  "reflexion": [
+    "Describe el ADN de tu organización con los cuatro elementos. ¿Cuál de ellos pesa más en las decisiones de tu PMO?",
+    "¿Cuál es la diferencia entre el organigrama y la estructura real de tu entidad? ¿Quién tiene influencia sin tener cargo formal?",
+    "¿Qué normas, regulaciones o leyes de tu sector (por ejemplo, contratación pública o protección de datos de pacientes) restringen más la forma de trabajar de una PMO?"
+  ],
+  "tarjetas": [
+    { "frente": "¿Cuáles son los cuatro elementos base organizacionales?", "reverso": "Estrategia organizacional, estructura organizacional, cultura y madurez organizacional, y perfil específico de industria." },
+    { "frente": "¿Qué es el ADN organizacional?", "reverso": "El conjunto de los cuatro elementos base, que da a cada organización una huella única y condiciona su PMO." },
+    { "frente": "¿Qué metáfora se usa para la estrategia organizacional?", "reverso": "Una brújula (o mapa y brújula) que da dirección y propósito a la PMO." },
+    { "frente": "¿En qué cinco áreas influye la estrategia sobre la PMO?", "reverso": "Gestión de portafolio, selección de metodología, desarrollo de capacidades, adopción de tecnología y estructura de gobernanza." },
+    { "frente": "¿Por qué hay que conocer la «estructura real»?", "reverso": "Porque las dependencias, el poder y la influencia reales suelen diferir de lo que muestra el organigrama." },
+    { "frente": "¿Qué son la cultura y la madurez en este capítulo?", "reverso": "Fuerzas invisibles: la cultura son valores y prácticas; la madurez es qué tan avanzada está la gestión de proyectos, programas y portafolios." },
+    { "frente": "¿Qué hacer en un entorno de baja madurez?", "reverso": "Comenzar con procesos más simples antes de introducir enfoques avanzados." },
+    { "frente": "Nombra los ocho aspectos de cultura y madurez.", "reverso": "Valores y normas, patrones de comunicación, tolerancia al riesgo, toma de decisiones, colaboración, disposición al cambio, madurez de gestión de proyectos, intereses ocultos y autoridad informal." },
+    { "frente": "Nombra los siete aspectos de estructura.", "reverso": "Niveles jerárquicos, autoridad de decisión, límites departamentales, canales de comunicación, asignación de recursos, modelos de gobernanza y dinámicas culturales." },
+    { "frente": "Nombra los ocho factores del perfil de industria.", "reverso": "Entorno regulatorio, tipos de proyecto, panorama tecnológico, dinámicas de mercado, perfil de riesgo, ecosistemas de grupos de interés, estándares y prácticas, factores culturales y de madurez." },
+    { "frente": "¿Qué seis industrias ejemplifica el capítulo?", "reverso": "Construcción, energía, servicios financieros, gobierno, salud y tecnologías de la información." },
+    { "frente": "¿Qué pasa si hay un desajuste entre los elementos base?", "reverso": "Puede causar reacciones en cadena que disminuyen la efectividad y el valor de la PMO." },
+    { "frente": "¿Qué ocurre si la PMO ignora su fundamento organizacional?", "reverso": "Puede quedar alienada y fallar en demostrar valor y ganar tracción." }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Una organización cambia su estrategia hacia la innovación. ¿Qué debería hacer la PMO según el capítulo?",
+      "opciones": ["Mantener su enfoque porque la alineación ya se hizo al inicio", "Realinear su foco, por ejemplo desarrollando metodologías para proyectos innovadores", "Esperar a que cambie la estructura organizacional", "Reducir su participación en portafolio"],
+      "correcta": 1,
+      "explicacion": "La alineación con la estrategia es continua; ante un cambio de prioridades, la PMO realinea foco, metodologías y capacidades. No es una tarea de una sola vez.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Cuál de las siguientes opciones NO es un elemento base organizacional?",
+      "opciones": ["Perfil específico de industria", "Mandato de la PMO", "Cultura y madurez", "Estructura organizacional"],
+      "correcta": 1,
+      "explicacion": "El mandato es un componente estructural de la PMO (capítulo 11), no un elemento base.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una PMO diseñó su rol con base en el organigrama, pero sus iniciativas son bloqueadas por personas sin cargo formal. ¿Qué falló?",
+      "opciones": ["No identificó la estructura real, con su poder e influencia informales", "No tenía una metodología predictiva", "Su perfil de industria era erróneo", "Faltaba un catálogo de servicios"],
+      "correcta": 0,
+      "explicacion": "El capítulo advierte que la red real de poder e influencia difiere del organigrama; la PMO debe entender esa estructura real, y también los intereses ocultos y la autoridad informal.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "En una organización con baja madurez en gestión de proyectos, ¿qué se recomienda?",
+      "opciones": ["Implantar de inmediato prácticas avanzadas de portafolio", "Empezar con procesos más simples antes de introducir enfoques sofisticados", "Evitar medir el desempeño", "Cambiar la cultura antes de actuar"],
+      "correcta": 1,
+      "explicacion": "El valor percibido y la capacidad de ejecutar prácticas complejas dependen de la madurez y del criterio de los clientes; por eso se comienza simple.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Una entidad pública evalúa su PMO. ¿Qué consideraciones del sector gobierno cita el capítulo?",
+      "opciones": ["Rápidos ciclos y despliegue continuo", "Rendición de cuentas pública, grupos de interés complejos, leyes de contratación estrictas y planificación de largo plazo", "Ciberseguridad y adopción tecnológica acelerada", "Seguridad del paciente y privacidad de datos"],
+      "correcta": 1,
+      "explicacion": "La primera es de TI, la tercera de servicios financieros y la cuarta de salud; la segunda describe al gobierno.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "¿Por qué se llama «ADN organizacional» al conjunto de los cuatro elementos base?",
+      "opciones": ["Porque son inmutables", "Porque representan las características únicas de la organización y moldean la PMO en cada paso", "Porque se heredan de la casa matriz", "Porque lo define el área de recursos humanos"],
+      "correcta": 1,
+      "explicacion": "El texto indica que no es solo metáfora: es la huella propia de cada organización. Además, los elementos no son estáticos, por lo que la opción de inmutables es incorrecta.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Una estrategia que enfatiza la toma de decisiones basada en datos influye en la PMO principalmente a través de:",
+      "opciones": ["La adopción de tecnología, como plataformas de análisis o IA", "El perfil regulatorio", "La asignación de salas", "La definición de la cultura"],
+      "correcta": 0,
+      "explicacion": "El capítulo da ese ejemplo en el área de adopción de tecnología. Las otras opciones no corresponden al ejemplo.",
+      "nivel": "comprender"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "c01",
+  "numero": 1,
+  "parte": 0,
+  "titulo_es": "Introducción y cómo leer esta guía",
+  "titulo_en": "Introduction and How to Read This Guide",
+  "paginas": "1-12",
+  "idea_central": "La guía propone ver la PMO como socio estratégico orientado al cliente y al valor, y se organiza en cuatro partes que se construyen una sobre otra y conviene leer en orden.",
+  "por_que_importa": "Antes de memorizar capítulos sueltos hace falta el mapa: saber qué promete la guía, a quién le habla y cómo encajan sus 24 secciones y apéndices. Este mapa permite ubicar cualquier tema (por ejemplo, el flywheel o los servicios) dentro del conjunto y decidir qué repasar según la necesidad práctica.",
+  "resumen": [
+    "La introducción plantea que el éxito de las organizaciones depende cada vez más de la dirección de proyectos y que, por eso, la PMO es más importante que nunca. La guía busca unir la teoría con la práctica y dar estrategias adaptables a cada contexto, de modo que la PMO se convierta en un activo estratégico con resultados medibles. Entre los desafíos que aborda están demostrar valor, alinearse con visión, misión y estrategia, y mejorar de forma continua.",
+    "La guía se dirige a seis públicos: líderes de PMO, consultores de PMO, ejecutivos que supervisan PMO, miembros del equipo de la PMO, profesionales que quieren pasar a la PMO, y clientes de la PMO u otros profesionales interesados. Está pensada como material al que se vuelve durante toda la carrera.",
+    "El conocimiento proviene de varias fuentes combinadas: revisión de literatura académica y empresarial, encuestas y entrevistas a cientos de profesionales, un panel de expertos que incluyó áreas ajenas a la gestión de proyectos (como experiencia del cliente), el análisis de decenas de PMO premiadas en los PMO Global Awards, talleres durante 6 años y una revisión final por una amplia comunidad.",
+    "Cinco rasgos innovadores distinguen a la guía: un cambio de paradigma (de entidad administrativa a socio estratégico guiado por valor), el enfoque centrado en el cliente, un modelo de madurez multidimensional para servicios, la integración de principios ágiles para apoyar entornos predictivos y adaptativos, y la idea de percepción de valor, junto con una mirada hacia el futuro con estructuras flexibles.",
+    "El capítulo 2 explica cómo leer el libro: cada sección se apoya en la anterior, y se recomienda leerlo completo de principio a fin para captar la lógica y la mentalidad de fondo; también sirve como referencia rápida. Se advierte que al aplicar una sección hay que considerar el contexto global.",
+    "El libro tiene cuatro partes. La Parte 1 construye la nueva mentalidad PMO (secciones 3 a 8). La Parte 2 presenta el marco PMO Value Ring™ (secciones 9 a 12). La Parte 3 recorre el flywheel generador de valor, con sus 10 pasos (secciones 13 a 23, más la conclusión en la 24). La Parte 4 reúne los apéndices (X1 a X4). Cada sección del mapa trae «ideas clave» que se resumen en las listas de este capítulo."
+  ],
+  "puntos_clave": [
+    "La guía quiere convertir la PMO en activo estratégico con resultados medibles, no solo en unidad administrativa.",
+    "Está dirigida a seis públicos, incluidos los clientes de la PMO.",
+    "Su base combina literatura, encuestas, entrevistas, panel de expertos, análisis de PMO premiadas, talleres de 6 años y revisión externa.",
+    "Cinco aportes distintivos: paradigma de valor, enfoque en el cliente, madurez de servicios multidimensional, agilidad y percepción de valor.",
+    "Se recomienda leerla completa y en orden; también sirve de consulta puntual.",
+    "Cuatro partes: nueva mentalidad, PMO Value Ring™, flywheel y apéndices.",
+    "Números que conviene recordar: 8 escenarios de contexto, 30 resultados potenciales, 26 servicios, 30 competencias, 5 elementos del Value Ring, 5 etapas del ciclo de experiencia y 10 pasos del flywheel."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Resumen de las cuatro partes del libro",
+      "nombre_en": "The four parts of the guide",
+      "pagina": 5,
+      "nota": "Mapa global: Parte 1 es el porqué y el qué, Parte 2 es el marco, Parte 3 es el cómo paso a paso, Parte 4 son herramientas de evaluación.",
+      "items": [
+        { "es": "Parte 1: Construir una nueva mentalidad PMO", "en": "Part 1—Building a New PMO Mindset", "detalle": "Secciones 3 a 8. Define qué es una PMO, en qué contextos vive, por qué debe ser prestadora de servicios orientada a valor, quiénes son sus clientes, qué servicios ofrece y qué competencias necesita su gente." },
+        { "es": "Parte 2: El marco PMO Value Ring™", "en": "Part 2—The PMO Value Ring™ Framework", "detalle": "Secciones 9 a 12. Presenta el modelo de PMI para crear y operar PMO centradas en el cliente: visión general, elementos base de la organización, componentes estructurales y ciclo de experiencia del cliente." },
+        { "es": "Parte 3: Inmersión en el flywheel generador de valor", "en": "Part 3—Diving Into the Value-Generating PMO Flywheel", "detalle": "Secciones 13 a 23, más la conclusión (24). Explica el modelo de 10 pasos que pone en marcha el ciclo de experiencia del cliente, desde generar conciencia hasta lograr el reconocimiento del valor." },
+        { "es": "Parte 4: Apéndices", "en": "Part 4—Appendices", "detalle": "X1 a X4. Colaboradores y revisores (X1, sin contenido de estudio), evaluación de expectativas del cliente (X2), evaluación de madurez de servicios (X3) y perfiles de competencias críticas por servicio (X4)." }
+      ]
+    },
+    {
+      "nombre_es": "Parte 1: secciones e idea clave",
+      "nombre_en": "Part 1—Building a New PMO Mindset",
+      "pagina": 5,
+      "nota": "Capítulos 3 a 8 de este sitio.",
+      "items": [
+        { "es": "Sección 3: Comprender la PMO", "en": "Section 3—Understanding the PMO", "detalle": "Idea clave: la PMO centraliza la gestión de portafolios, programas y proyectos, evolucionó de apoyo administrativo a socio estratégico y su rol varía según necesidad y madurez de la organización." },
+        { "es": "Sección 4: Navegar los paisajes organizacionales", "en": "Section 4—Navigating Organizational Landscapes", "detalle": "Idea clave: existen 8 escenarios de contexto (potential, kickoff, growing, thriving, crisis, decline, collapse, resurgence); cada uno pide estrategias distintas y la PMO debe adaptarse al contexto cambiante." },
+        { "es": "Sección 5: La PMO como proveedora de servicios orientada a valor", "en": "Section 5—The PMO as a Value-Driven Service Provider", "detalle": "Idea clave: pasar de un enfoque centrado en procesos a uno centrado en el cliente y el valor, con agilidad como capacidad de adaptarse y con foco en beneficios tangibles." },
+        { "es": "Sección 6: Adoptar el centrado en el cliente de la PMO", "en": "Section 6—Embracing PMO Customer Centricity", "detalle": "Idea clave: identificar y priorizar clientes y sus necesidades, usar los 30 resultados potenciales más comunes, adaptar los servicios a las expectativas y recoger retroalimentación de forma continua." },
+        { "es": "Sección 7: Servicios y madurez de la PMO", "en": "Section 7—PMO Services and PMO Maturity", "detalle": "Idea clave: 26 servicios comunes en niveles estratégico, táctico y operativo; seis enfoques de servicio (consultative, supportive, facilitation, directive, controlling, managed); la madurez se entiende como mejora de sofisticación y eficacia de los servicios." },
+        { "es": "Sección 8: Modelo de competencias de la PMO", "en": "Section 8—PMO Competence Model", "detalle": "Idea clave: 30 competencias centrales aplicables a tres dominios (diseño, operación y mejora); alinear competencias con servicios y necesidades, y planificar el desarrollo continuo del equipo." }
+      ]
+    },
+    {
+      "nombre_es": "Parte 2: secciones e idea clave",
+      "nombre_en": "Part 2—The PMO Value Ring™ Framework",
+      "pagina": 7,
+      "nota": "Capítulos 9 a 12 de este sitio.",
+      "items": [
+        { "es": "Sección 9: Visión general del marco", "en": "Section 9—Framework Overview", "detalle": "Idea clave: el PMO Value Ring™ tiene cinco elementos (cliente de la PMO, elementos base organizacionales, componentes estructurales de la PMO, ciclo de experiencia del cliente y flywheel generador de valor) y destaca la entrega continua de valor." },
+        { "es": "Sección 10: Elementos base de la organización", "en": "Section 10—The Organizational Baseline Elements", "detalle": "Idea clave: estrategia, estructura, cultura y madurez, y perfil de la industria condicionan el diseño y la operación de la PMO." },
+        { "es": "Sección 11: Componentes estructurales de la PMO", "en": "Section 11—The PMO Structural Components", "detalle": "Idea clave: el mandato define propósito, responsabilidades y autoridad; la gobernanza fija decisiones y rendición de cuentas; la estrategia indica cómo se entregará valor en el tiempo." },
+        { "es": "Sección 12: Ciclo de experiencia del cliente de la PMO", "en": "Section 12—The PMO Customer Experience Cycle", "detalle": "Idea clave: cinco etapas (exploración, diseño, despliegue, mejora y realización), iterativas, con participación y retroalimentación permanente del cliente." }
+      ]
+    },
+    {
+      "nombre_es": "Parte 3: secciones e idea clave",
+      "nombre_en": "Part 3—Diving Into the Value-Generating PMO Flywheel",
+      "pagina": 8,
+      "nota": "Capítulos 13 a 24 de este sitio. Los pasos 1 a 10 siguen el orden del flywheel.",
+      "items": [
+        { "es": "Sección 13: Visión general del flywheel", "en": "Section 13—Flywheel Overview", "detalle": "Idea clave: modelo de 10 pasos que operacionaliza el ciclo de experiencia del cliente, genera impulso para crear valor continuo y depende de la interconexión de las actividades." },
+        { "es": "Sección 14, paso 1: Generar conciencia", "en": "Section 14—Step 1: Awareness Building", "detalle": "Idea clave: educar a los interesados sobre capacidades y valor de la PMO, abrir canales regulares de comunicación y construir una marca PMO." },
+        { "es": "Sección 15, paso 2: Evaluar necesidades", "en": "Section 15—Step 2: Needs Assessment", "detalle": "Idea clave: detectar dolores y expectativas, usar lenguaje basado en resultados para hallar las necesidades reales y priorizarlas según impacto organizacional." },
+        { "es": "Sección 16, paso 3: Propuesta de valor", "en": "Section 16—Step 3: Value Proposition", "detalle": "Idea clave: explicar cómo la PMO atenderá las necesidades, alinear servicios con expectativas y armar una narrativa convincente que gane apoyo." },
+        { "es": "Sección 17, paso 4: Desarrollo de servicios", "en": "Section 17—Step 4: Service Development", "detalle": "Idea clave: crear o mejorar servicios según las necesidades, definir enfoques de entrega e indicadores, y alinear recursos y competencias." },
+        { "es": "Sección 18, paso 5: Incorporación de servicios", "en": "Section 18—Step 5: Service Onboarding", "detalle": "Idea clave: introducir servicios nuevos o mejorados con capacitación, apoyo y gestión del cambio para lograr adopción y valor temprano." },
+        { "es": "Sección 19, paso 6: Operación de servicios", "en": "Section 19—Step 6: Service Operation", "detalle": "Idea clave: gestionar el día a día del servicio, cumplir los acuerdos de nivel de servicio (SLA) y manejar bien recursos y carga de trabajo." },
+        { "es": "Sección 20, paso 7: Monitoreo de servicios", "en": "Section 20—Step 7: Service Monitoring", "detalle": "Idea clave: dar seguimiento al desempeño con indicadores (KPI), verificar el cumplimiento de SLA y reunir datos para la mejora continua." },
+        { "es": "Sección 21, paso 8: Mejora de servicios", "en": "Section 21—Step 8: Service Improvement", "detalle": "Idea clave: elevar la madurez y eficacia del servicio, aplicar cambios basados en datos y retroalimentación, y mantener alineados los servicios con necesidades que evolucionan." },
+        { "es": "Sección 22, paso 9: Entrega de valor", "en": "Section 22—Step 9: Value Delivery", "detalle": "Idea clave: lograr y demostrar beneficios tangibles, cuantificar el impacto y comunicar el valor a los interesados." },
+        { "es": "Sección 23, paso 10: Reconocimiento de valor", "en": "Section 23—Step 10: Value Recognition", "detalle": "Idea clave: lograr que los clientes reconozcan el valor, reforzar su percepción y crear un círculo positivo de retroalimentación que sostenga el apoyo a la PMO." },
+        { "es": "Sección 24: Conclusión", "en": "Section 24—Conclusion", "detalle": "Cierre del libro; el índice de la guía no le asigna ideas clave." }
+      ]
+    },
+    {
+      "nombre_es": "Parte 4: apéndices e idea clave",
+      "nombre_en": "Part 4—Appendices",
+      "pagina": 11,
+      "nota": "El apéndice X1 solo lista contribuyentes y revisores; no se estudia.",
+      "items": [
+        { "es": "Apéndice X1: Colaboradores y revisores", "en": "Appendix X1—Contributors and Reviewers", "detalle": "Reconocimiento de quienes participaron; no aporta contenido conceptual." },
+        { "es": "Apéndice X2: Evaluación de expectativas del cliente de la PMO", "en": "Appendix X2—PMO Customer Expectation Assessment", "detalle": "Idea clave: evaluar de forma sistemática y estandarizada qué resultados esperan los clientes, y traducir esas expectativas a servicios útiles alineados con sus prioridades." },
+        { "es": "Apéndice X3: Evaluación de madurez de servicios", "en": "Appendix X3—PMO Service Maturity Assessment", "detalle": "Idea clave: modelo de cinco niveles para evaluar los 26 servicios comunes, interpretar resultados y armar planes de acción para elevar la madurez." },
+        { "es": "Apéndice X4: Perfiles de competencias críticas por servicio", "en": "Appendix X4—Critical Competency Profiles for PMO Service Delivery", "detalle": "Idea clave: para cada uno de los 26 servicios señala las competencias más críticas entre las 30 centrales, y sirve de guía para enfocar el desarrollo de habilidades." }
+      ]
+    },
+    {
+      "nombre_es": "Públicos a los que se dirige la guía",
+      "nombre_en": "Target audience",
+      "pagina": 1,
+      "nota": "Seis públicos; el último incluye a los propios clientes de la PMO.",
+      "items": [
+        { "es": "Líderes de PMO", "en": "PMO leaders", "detalle": "Directores, gerentes y profesionales sénior que crean, operan o transforman PMO." },
+        { "es": "Consultores de PMO", "en": "PMO consultants", "detalle": "Asesoran a organizaciones en buenas prácticas e implementación." },
+        { "es": "Ejecutivos que supervisan PMO", "en": "Executives overseeing PMOs", "detalle": "Obtienen una visión estratégica para decidir inversiones y dirección de la PMO." },
+        { "es": "Miembros del equipo de la PMO", "en": "PMO team members", "detalle": "Personal de apoyo que busca entender prácticas y tendencias para contribuir y crecer." },
+        { "es": "Profesionales que aspiran a pasar a la PMO", "en": "Project management practitioners aspiring to transition into PMO roles", "detalle": "Directores de proyecto u otras disciplinas que quieren una ruta para desarrollar habilidades de PMO." },
+        { "es": "Clientes de la PMO y otros profesionales", "en": "PMO customers and other professionals", "detalle": "Quienes desean saber cómo beneficiarse de una PMO y cómo trabajar con ella y apoyarla." }
+      ]
+    },
+    {
+      "nombre_es": "Fuentes del conocimiento de la guía",
+      "nombre_en": "Sources of knowledge",
+      "pagina": 2,
+      "nota": "Seis fuentes combinadas.",
+      "items": [
+        { "es": "Revisión de literatura académica y empresarial", "en": "Literature review", "detalle": "Ancla los conceptos en marcos teóricos; la bibliografía permite profundizar." },
+        { "es": "Encuestas y entrevistas", "en": "Surveys and interviews", "detalle": "Cientos de líderes, consultores, miembros y ejecutivos de PMO de todo el mundo." },
+        { "es": "Panel de expertos", "en": "Expert panel", "detalle": "Pensadores de la gestión de proyectos y áreas vecinas, como experiencia del cliente, que es central en el marco." },
+        { "es": "Análisis de PMO premiadas", "en": "PMO Global Awards analysis", "detalle": "Estudio de decenas de PMO destacadas y de otras con dificultades importantes." },
+        { "es": "Talleres con profesionales", "en": "Workshops", "detalle": "Decenas de talleres durante 6 años para probar y refinar los marcos." },
+        { "es": "Revisión por la comunidad", "en": "Community review", "detalle": "Revisión final por un grupo amplio de profesionales de varios países e industrias." }
+      ]
+    },
+    {
+      "nombre_es": "Aportes innovadores de la guía",
+      "nombre_en": "Innovative edge",
+      "pagina": 3,
+      "nota": "Cinco aportes más una visión de futuro.",
+      "items": [
+        { "es": "Cambio de paradigma", "en": "Paradigm shift", "detalle": "De entidad administrativa a socio estratégico guiado por valor." },
+        { "es": "Enfoque centrado en el cliente", "en": "Customer-centric approach", "detalle": "Pone el foco en las necesidades de los clientes internos y no solo en funciones, servicios, procesos y metodologías." },
+        { "es": "Modelo de madurez para servicios", "en": "Service maturity model", "detalle": "Multidimensional, para evaluar y desarrollar capacidades servicio por servicio, no como etapas simples." },
+        { "es": "Integración de principios ágiles", "en": "Agility integration", "detalle": "Una PMO impulsada por agilidad que apoya entornos predictivos y adaptativos." },
+        { "es": "Percepción de valor", "en": "Perception of value", "detalle": "Métricas y técnicas de valoración que van más allá del éxito de proyectos, para que la PMO sea inversión y no solo centro de costo." },
+        { "es": "Visión de futuro", "en": "Visionary perspective", "detalle": "Prepara para tendencias y escenarios futuros con estructuras flexibles que pueden girar rápido." }
+      ]
+    }
+  ],
+  "terminos": [
+    { "es": "PMO Value Ring™", "en": "PMO Value Ring™ framework", "definicion": "Modelo nuevo de PMI para crear y operar PMO centradas en el cliente y en el valor; es el eje de las Partes 2 y 3." },
+    { "es": "Flywheel generador de valor de la PMO", "en": "Value-generating PMO flywheel", "definicion": "Modelo de 10 pasos que pone en práctica el ciclo de experiencia del cliente y genera impulso para crear valor de forma continua." },
+    { "es": "Percepción de valor", "en": "Perception of value", "definicion": "Idea de que no basta entregar valor: los clientes deben percibirlo; la guía propone medir y gestionar esa percepción." },
+    { "es": "PMO Global Awards", "en": "PMO Global Awards", "definicion": "Programa de premios a la excelencia de PMO, creado originalmente por la PMO Global Alliance y hoy parte de PMI; sus PMO ganadoras se analizaron para la guía." }
+  ],
+  "trampas": [
+    "Leer solo las secciones sueltas: la guía recomienda lectura completa y en orden porque cada sección se apoya en la anterior.",
+    "Pensar que la guía es solo para líderes de PMO: también habla a ejecutivos, consultores, equipo, aspirantes y clientes.",
+    "Aplicar un tema aislado sin considerar el contexto global de la organización.",
+    "Confundir las secciones (numeradas del 3 al 24) con los capítulos de este sitio: los capítulos 1 y 2 de esta web corresponden a la introducción y a «cómo leer», y a partir del capítulo 3 coinciden con las secciones."
+  ],
+  "reflexion": [
+    "¿Con cuál de los seis públicos te identificas hoy en tu entidad y qué parte del libro te sirve primero?",
+    "¿Tu PMO u oficina equivalente se parece más a una unidad administrativa o a un socio estratégico? ¿Qué evidencia tienes?",
+    "¿Quiénes serían los clientes internos de una PMO en una entidad pública de salud?"
+  ],
+  "tarjetas": [
+    { "frente": "¿Cuántas partes tiene la guía y cómo se llaman?", "reverso": "Cuatro: 1) Nueva mentalidad PMO; 2) Marco PMO Value Ring™; 3) Flywheel generador de valor; 4) Apéndices." },
+    { "frente": "¿Qué secciones forman la Parte 1?", "reverso": "Secciones 3 a 8: Comprender la PMO, Paisajes organizacionales, PMO como proveedora de servicios orientada a valor, Centrado en el cliente, Servicios y madurez, Modelo de competencias." },
+    { "frente": "¿Qué secciones forman la Parte 2?", "reverso": "Secciones 9 a 12: visión general del marco, elementos base de la organización, componentes estructurales y ciclo de experiencia del cliente." },
+    { "frente": "¿Qué cubre la Parte 3?", "reverso": "Secciones 13 a 23 (flywheel y sus 10 pasos) más la conclusión, sección 24." },
+    { "frente": "¿Cuáles son los seis públicos de la guía?", "reverso": "Líderes de PMO, consultores, ejecutivos, equipo de PMO, aspirantes a PMO y clientes de la PMO u otros profesionales." },
+    { "frente": "¿Cuáles son las seis fuentes del conocimiento de la guía?", "reverso": "Literatura, encuestas y entrevistas, panel de expertos, análisis de PMO premiadas, talleres durante 6 años y revisión por la comunidad." },
+    { "frente": "¿Cuántos elementos tiene el PMO Value Ring™ y cuáles son?", "reverso": "Cinco: cliente de la PMO, elementos base organizacionales, componentes estructurales, ciclo de experiencia del cliente y flywheel generador de valor." },
+    { "frente": "Cifras clave del libro: ¿cuántos escenarios, resultados, servicios y competencias?", "reverso": "8 escenarios de contexto, 30 resultados potenciales, 26 servicios y 30 competencias; además 10 pasos del flywheel y 5 etapas del ciclo de experiencia." }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Una directora de una PMO nueva quiere usar la guía como consulta puntual y leer solo la sección sobre servicios. ¿Qué recomienda la propia guía?",
+      "opciones": [
+        "Leer solo esa sección, porque cada una es independiente.",
+        "Leer toda la guía en orden, porque las secciones se construyen unas sobre otras, y usar después las secciones como consulta rápida.",
+        "Leer primero los apéndices, porque resumen todo el contenido.",
+        "Leer solo la Parte 3, porque es la parte práctica."
+      ],
+      "correcta": 1,
+      "explicacion": "La guía recomienda con fuerza la lectura completa para captar la lógica y la mentalidad de fondo, aunque admite su uso como referencia rápida. Las secciones no son independientes y los apéndices no resumen todo.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "¿En qué parte del libro se encuentra el modelo de 10 pasos que operacionaliza el ciclo de experiencia del cliente?",
+      "opciones": [
+        "Parte 1",
+        "Parte 2",
+        "Parte 4",
+        "Parte 3"
+      ],
+      "correcta": 3,
+      "explicacion": "El flywheel generador de valor, con sus 10 pasos, se desarrolla en la Parte 3. La Parte 2 solo presenta el marco y el ciclo de cinco etapas; la Parte 1 construye la mentalidad y la Parte 4 son apéndices.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Un consultor de PMO dice que la guía es única porque trata a los enfoques ágiles y predictivos como excluyentes. ¿Qué dice la guía al respecto?",
+      "opciones": [
+        "Es correcto: promueve reemplazar lo predictivo por lo ágil.",
+        "Es correcto: solo atiende entornos adaptativos.",
+        "Es incorrecto: propone una PMO impulsada por agilidad que apoya tanto entornos predictivos como adaptativos.",
+        "Es incorrecto: ignora por completo el tema de la agilidad."
+      ],
+      "correcta": 2,
+      "explicacion": "Entre los aportes de la guía está integrar la agilidad para apoyar ambos tipos de entorno, en contraste con recursos que los tratan como excluyentes.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "¿Cuál de las siguientes opciones describe mejor el aporte de la «percepción de valor» en la guía?",
+      "opciones": [
+        "Reemplazar las métricas de proyecto por encuestas anuales.",
+        "Ayudar a la PMO a articular su contribución con métricas y técnicas más allá del éxito del proyecto, para ser vista como inversión.",
+        "Demostrar que la PMO no tiene costos.",
+        "Medir solo la satisfacción del equipo de la PMO."
+      ],
+      "correcta": 1,
+      "explicacion": "La percepción de valor complementa las medidas tradicionales del éxito de proyectos para que la PMO justifique su aporte estratégico y deje de verse como centro de costo. No elimina las métricas de proyecto ni se limita al equipo interno.",
+      "nivel": "comprender"
+    }
+  ]
+}

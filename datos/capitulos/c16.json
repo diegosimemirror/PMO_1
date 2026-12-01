@@ -1,0 +1,531 @@
+{
+  "id": "c16",
+  "numero": 16,
+  "parte": 3,
+  "titulo_es": "Paso 3: Propuesta de valor",
+  "titulo_en": "Step 3: Value Proposition",
+  "paginas": "161-167",
+  "idea_central": "La propuesta de valor traduce los hallazgos de la evaluación de necesidades en un relato claro y convincente sobre cómo la PMO resolverá los dolores de sus clientes y qué beneficios entregará.",
+  "por_que_importa": "Sin una propuesta de valor clara, la PMO se percibe como una función de apoyo y no como un socio estratégico. Este paso permite ganar credibilidad, obtener el respaldo de directivos y ordenar qué servicios vale la pena crear.",
+  "resumen": [
+    "La propuesta de valor (Value Proposition) es el tercer paso del volante. Convierte lo aprendido en la evaluación de necesidades en un relato que explica cómo la PMO atenderá las necesidades y dolores identificados, qué beneficios tangibles e intangibles entregará y por qué los clientes deberían usar sus servicios.",
+    "El primer bloque es sintetizar los resultados de la evaluación: analizar todos los insumos, categorizar y priorizar necesidades (por frecuencia de mención, impacto percibido y alineación estratégica, con técnicas como puntuación ponderada o MoSCoW) y crear perfiles de puntos de dolor, con una representación visual como un mapa mental o infografía.",
+    "El segundo bloque es relacionar dolores con soluciones potenciales: crear ideas de forma colaborativa con el equipo (método how might we, o cómo podríamos), diseñar la solución mapeando tareas, dolores y ganancias del cliente y analizar la factibilidad de cada solución con un sistema de puntuación.",
+    "El tercer bloque, el más largo, define la propuesta: mapa de soluciones, formulación de beneficios con una plantilla para cada servicio, esquema del servicio, plano del servicio, validación con clientes, acuerdo de valor del cliente, hoja de ruta de evolución con planificación por olas sucesivas y una estrategia de gestión de riesgos por no cumplir lo prometido. Aquí el libro remite a los capítulos de resultados de la PMO y de servicios de la PMO (26 servicios comunes).",
+    "Los dos últimos bloques establecen, evolucionan, miden y refinan la propuesta de valor: calendario y junta de revisión, gestión de retroalimentación, lecciones aprendidas, gestión del cambio y criterios para retirar o evolucionar servicios. El capítulo incluye una autoevaluación de 25 preguntas y anuncia el paso 4, el desarrollo de servicios."
+  ],
+  "puntos_clave": [
+    "Value Proposition es el paso 3: pasa de entender necesidades a prometer soluciones y resultados.",
+    "El objetivo no es implementar todos los servicios posibles, sino elegir y adaptar los que mejor generen los resultados que más valoran los clientes.",
+    "Se prioriza con frecuencia de mención, impacto percibido y alineación estratégica, usando puntuación ponderada o MoSCoW.",
+    "MoSCoW significa: debe tener, debería tener, podría tener y no tendrá.",
+    "La plantilla del libro para cada servicio es: Para [cliente objetivo], que [necesidad u oportunidad], nuestro [servicio] ofrece [capacidad clave que resuelve el problema].",
+    "El acuerdo de valor del cliente (customer value agreement) fija los resultados que la PMO se compromete a ayudar a lograr y se aprueba formalmente.",
+    "La hoja de ruta de evolución usa planificación por olas sucesivas (rolling wave) y forma parte del plan estratégico de la PMO.",
+    "Se necesita una estrategia de riesgos específica para el riesgo de no cumplir el valor prometido.",
+    "La propuesta se revisa con regularidad: ajustes trimestrales y revisiones integrales anuales (ejemplos del libro)."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Bloques de implementación del paso 3",
+      "nombre_en": "Implementing the Value Proposition Step",
+      "pagina": 161,
+      "nota": "Cinco bloques: sintetizar, relacionar dolores con soluciones, definir, establecer y evolucionar, medir y refinar.",
+      "items": [
+        {
+          "es": "Sintetizar los resultados de la evaluación de necesidades",
+          "en": "Synthesizing Needs Assessment Outcomes",
+          "detalle": "Convertir los hallazgos en categorías y prioridades."
+        },
+        {
+          "es": "Relacionar dolores con soluciones potenciales",
+          "en": "Mapping Pains to Potential Solutions",
+          "detalle": "Generar y evaluar soluciones para cada dolor."
+        },
+        {
+          "es": "Definir la propuesta de valor de la PMO",
+          "en": "Defining the PMO Value Proposition",
+          "detalle": "Formular los servicios y compromisos que la PMO ofrece."
+        },
+        {
+          "es": "Establecer y evolucionar la propuesta de valor",
+          "en": "Establishing and Evolving the Value Proposition",
+          "detalle": "Dar cadencia de revisión y gobierno a la propuesta."
+        },
+        {
+          "es": "Medir y refinar la propuesta de valor de la PMO",
+          "en": "Measuring and Refining the PMO Value Proposition",
+          "detalle": "Usar retroalimentación e impacto para mejorar."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades para sintetizar los resultados de la evaluación",
+      "nombre_en": "Synthesizing Needs Assessment Outcomes",
+      "pagina": 161,
+      "items": [
+        {
+          "es": "Análisis integral",
+          "en": "Comprehensive analysis",
+          "detalle": "Revisar todos los insumos: reportes, resultados de encuestas, transcripciones de entrevistas y otra información."
+        },
+        {
+          "es": "Categorización y priorización de necesidades",
+          "en": "Needs categorization and prioritization",
+          "detalle": "Identificar temas recurrentes, crear una lista maestra de necesidades, dolores y resultados deseados, agruparlos y priorizarlos (frecuencia, impacto, alineación estratégica) con puntuación ponderada o MoSCoW."
+        },
+        {
+          "es": "Perfiles de puntos de dolor",
+          "en": "Pain point profiles",
+          "detalle": "Perfil por necesidad con descripción, impacto en clientes y organización y datos; más una representación visual como mapa mental o infografía."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Categorías del método MoSCoW",
+      "nombre_en": "MoSCoW method",
+      "pagina": 162,
+      "nota": "Técnica de priorización que el libro menciona como opción junto con la puntuación ponderada.",
+      "items": [
+        {
+          "es": "Debe tener",
+          "en": "Must have",
+          "detalle": "Necesidad imprescindible."
+        },
+        {
+          "es": "Debería tener",
+          "en": "Should have",
+          "detalle": "Importante, pero no imprescindible."
+        },
+        {
+          "es": "Podría tener",
+          "en": "Could have",
+          "detalle": "Deseable si hay capacidad."
+        },
+        {
+          "es": "No tendrá",
+          "en": "Won't have",
+          "detalle": "Queda fuera por ahora."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades para relacionar dolores con soluciones",
+      "nombre_en": "Mapping Pains to Potential Solutions",
+      "pagina": 162,
+      "items": [
+        {
+          "es": "Creación colaborativa",
+          "en": "Collaborative creation",
+          "detalle": "Sesiones con el equipo para generar muchas soluciones sin limitarse por las capacidades actuales; usar el método how might we para ver cada dolor como oportunidad."
+        },
+        {
+          "es": "Diseño de la solución",
+          "en": "Solution design",
+          "detalle": "Técnicas para mapear tareas, dolores y ganancias del cliente y mostrar cómo la PMO alivia dolores y crea ganancias."
+        },
+        {
+          "es": "Análisis de factibilidad",
+          "en": "Feasibility analysis",
+          "detalle": "Evaluar cada solución según alineación con capacidades, recursos, impactos y facilidad de implementación, con un sistema de puntuación; agrupar ideas similares."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades para definir la propuesta de valor de la PMO",
+      "nombre_en": "Defining the PMO Value Proposition",
+      "pagina": 163,
+      "nota": "Ocho actividades en el orden del libro.",
+      "items": [
+        {
+          "es": "Mapa de soluciones",
+          "en": "Solution map",
+          "detalle": "Mapa visual que vincula dolores con soluciones y muestra servicios de alto valor que atienden varios dolores."
+        },
+        {
+          "es": "Formulación de los beneficios de la PMO",
+          "en": "Articulating PMO benefits",
+          "detalle": "Para cada solución prioritaria, un concepto de servicio con nombre, descripción y dolores que atiende; se usa la plantilla Para [cliente], que [necesidad], nuestro [servicio] ofrece [capacidad]; se identifican logros rápidos (quick wins)."
+        },
+        {
+          "es": "Esquema del servicio",
+          "en": "Service outline",
+          "detalle": "Descripciones de alto nivel de cómo se entregará cada servicio, con escalabilidad, flexibilidad, evolución y dependencias o sinergias; se apoya en el capítulo de servicios de la PMO (26 servicios comunes)."
+        },
+        {
+          "es": "Plano del servicio",
+          "en": "Service blueprint",
+          "detalle": "Representación visual de alto nivel de los servicios centrales y su relación entre sí y con las necesidades."
+        },
+        {
+          "es": "Validación con clientes",
+          "en": "Customer validation",
+          "detalle": "Talleres o sesiones con clientes clave para presentar conceptos y recoger opiniones."
+        },
+        {
+          "es": "Acuerdo de valor del cliente",
+          "en": "Customer value agreement",
+          "detalle": "Acuerdo por cliente o grupo con los resultados que la PMO se compromete a ayudar a lograr, con aprobación formal."
+        },
+        {
+          "es": "Hoja de ruta de evolución",
+          "en": "Evolution roadmap",
+          "detalle": "Hoja de ruta de evolución de la propuesta de valor, con planificación por olas sucesivas; parte del plan estratégico de la PMO."
+        },
+        {
+          "es": "Estrategia de gestión de riesgos",
+          "en": "Risk management strategy",
+          "detalle": "Plan de riesgos específico para el riesgo de no entregar el valor prometido: identificar, evaluar y mitigar."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades para establecer y evolucionar la propuesta de valor",
+      "nombre_en": "Establishing and Evolving the Value Proposition",
+      "pagina": 164,
+      "items": [
+        {
+          "es": "Calendario de revisión",
+          "en": "Review schedule",
+          "detalle": "Cadencia regular: trimestral para ajustes menores o anual para revisiones integrales, alineada a los periodos de planificación."
+        },
+        {
+          "es": "Junta de revisión",
+          "en": "Review board",
+          "detalle": "Junta diversa de revisión de la propuesta de valor con representantes de distintos grupos de clientes."
+        },
+        {
+          "es": "Gestión de la retroalimentación",
+          "en": "Feedback management",
+          "detalle": "Proceso sistemático con encuestas, grupos focales o entrevistas."
+        },
+        {
+          "es": "Lecciones aprendidas",
+          "en": "Lessons learned",
+          "detalle": "Documentar y compartir lo aprendido en cada ciclo de revisión dentro del equipo."
+        },
+        {
+          "es": "Gestión del cambio",
+          "en": "Change management",
+          "detalle": "Criterios claros para retirar o modificar servicios y mantener un portafolio ágil."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades para medir y refinar la propuesta de valor",
+      "nombre_en": "Measuring and Refining the PMO Value Proposition",
+      "pagina": 164,
+      "items": [
+        {
+          "es": "Recolección sistemática de retroalimentación",
+          "en": "Systematic feedback gathering",
+          "detalle": "Encuestas o entrevistas sobre la efectividad de la propuesta."
+        },
+        {
+          "es": "Documentación de lecciones aprendidas",
+          "en": "Documentation of lessons learned",
+          "detalle": "Registrar y compartir internamente lo aprendido en cada ciclo."
+        },
+        {
+          "es": "Priorizar mejoras",
+          "en": "Prioritize improvements",
+          "detalle": "Usar la retroalimentación para priorizar mejoras de servicios."
+        },
+        {
+          "es": "Criterios de evolución de servicios",
+          "en": "Criteria for service evolution",
+          "detalle": "Criterios para retirar, evolucionar o modificar servicios que ya no se alinean."
+        },
+        {
+          "es": "Medición del impacto y ajuste",
+          "en": "Impact measurement and adjustment",
+          "detalle": "Medir con regularidad el impacto frente a las expectativas y ajustar servicios."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Secciones de la autoevaluación del paso 3",
+      "nombre_en": "Self-Assessment: Gauge the Effectiveness of the PMO Value Proposition",
+      "pagina": 165,
+      "nota": "5 secciones x 5 preguntas = 25 preguntas; escala de 1 a 5.",
+      "items": [
+        {
+          "es": "Sección 1: Sintetizar los resultados de la evaluación de necesidades",
+          "en": "Section 1: Synthesizing Needs Assessment Outcomes",
+          "detalle": "Análisis, categorización, priorización objetiva, perfiles de dolor y representaciones visuales."
+        },
+        {
+          "es": "Sección 2: Relacionar dolores con soluciones potenciales",
+          "en": "Section 2: Mapping Pains to Potential Solutions",
+          "detalle": "Sesiones colaborativas, lienzo de propuesta de valor, factibilidad, agrupación de soluciones y diseño de servicios."
+        },
+        {
+          "es": "Sección 3: Definir la propuesta de valor de la PMO",
+          "en": "Section 3: Defining the PMO Value Proposition",
+          "detalle": "Conceptos de servicio, mapa de soluciones, logros rápidos, método de entrega y validación."
+        },
+        {
+          "es": "Sección 4: Establecer y evolucionar la propuesta de valor",
+          "en": "Section 4: Establishing and Evolving the Value Proposition",
+          "detalle": "Acuerdo de valor, hoja de ruta de evolución, estrategia de riesgos, revisiones y junta de revisión."
+        },
+        {
+          "es": "Sección 5: Medir y refinar la propuesta de valor de la PMO",
+          "en": "Section 5: Measuring and Refining the PMO Value Proposition",
+          "detalle": "Retroalimentación, lecciones aprendidas, mejoras, criterios de retiro y medición del impacto."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Escala de interpretación de la autoevaluación (25 preguntas)",
+      "nombre_en": "Scoring and Interpretation",
+      "pagina": 167,
+      "items": [
+        {
+          "es": "Excelente: 113-125 puntos",
+          "en": "Excellent",
+          "detalle": "Propuesta de valor muy efectiva; mantener y refinar."
+        },
+        {
+          "es": "Bueno: 98-112 puntos",
+          "en": "Good",
+          "detalle": "Va bien; hay espacio de mejora en áreas de menor puntaje."
+        },
+        {
+          "es": "Promedio: 77-97 puntos",
+          "en": "Average",
+          "detalle": "Existe propuesta, pero falta comunicar y refinar el valor y recoger más retroalimentación."
+        },
+        {
+          "es": "Deficiente: 51-76 puntos",
+          "en": "Poor",
+          "detalle": "Propuesta poco desarrollada o poco comunicada; revisar el enfoque centrado en el cliente."
+        },
+        {
+          "es": "Crítico: 25-50 puntos",
+          "en": "Critical",
+          "detalle": "Se necesita desarrollar con urgencia una propuesta de valor clara."
+        }
+      ]
+    }
+  ],
+  "terminos": [
+    {
+      "es": "Propuesta de valor de la PMO",
+      "en": "PMO value proposition",
+      "definicion": "Relato claro y convincente de cómo la PMO atenderá las necesidades y dolores de sus clientes y qué beneficios tangibles e intangibles ofrecerá."
+    },
+    {
+      "es": "Perfil de punto de dolor",
+      "en": "Pain point profile",
+      "definicion": "Descripción detallada de un dolor identificado: qué es, cómo afecta a clientes y organización y qué datos lo respaldan."
+    },
+    {
+      "es": "Método MoSCoW",
+      "en": "MoSCoW method",
+      "definicion": "Técnica de priorización con cuatro categorías: debe, debería, podría y no tendrá."
+    },
+    {
+      "es": "Mapa de soluciones",
+      "en": "Solution map",
+      "definicion": "Mapa visual que vincula dolores con soluciones para detectar servicios que atienden varios dolores a la vez."
+    },
+    {
+      "es": "Logro rápido",
+      "en": "Quick win",
+      "definicion": "Resultado temprano que ayuda a generar impulso y respaldo de los clientes."
+    },
+    {
+      "es": "Acuerdo de valor del cliente",
+      "en": "Customer value agreement",
+      "definicion": "Documento aprobado formalmente que fija los resultados que la PMO se compromete a ayudar a un cliente o grupo a lograr."
+    },
+    {
+      "es": "Hoja de ruta de evolución de la propuesta de valor",
+      "en": "Value proposition evolution roadmap",
+      "definicion": "Plan, con planificación por olas sucesivas, de cómo evolucionarán los servicios de la PMO en el tiempo; es parte de su plan estratégico."
+    },
+    {
+      "es": "Plano del servicio",
+      "en": "Service blueprint",
+      "definicion": "Representación visual de alto nivel de los servicios centrales de la PMO y su relación con otros servicios y con las necesidades de los clientes."
+    }
+  ],
+  "trampas": [
+    "Pensar que hay que ofrecer todos los servicios posibles: el libro dice que el objetivo es seleccionar y adaptar los que mejor generen los resultados valorados.",
+    "Confundir propuesta de valor con lista de servicios: es un relato que vincula necesidades, resultados y beneficios.",
+    "Diseñar soluciones sin validarlas: el libro propone talleres de validación y un acuerdo de valor formal con los clientes.",
+    "Olvidar el riesgo de no cumplir: debe existir una estrategia de riesgos específica para ese riesgo.",
+    "Considerar la propuesta como definitiva: se revisa con regularidad y puede evolucionar o retirar servicios."
+  ],
+  "reflexion": [
+    "Cuáles son los tres dolores más frecuentes de tus clientes y qué evidencia (datos, citas) tienes de ellos?",
+    "Podrías escribir, con la plantilla del libro, la propuesta de valor de uno de tus servicios en una sola oración?",
+    "Qué logro rápido podría demostrar valor en los próximos tres meses?",
+    "Quién debería formar parte de una junta de revisión de la propuesta de valor en tu organización?"
+  ],
+  "tarjetas": [
+    {
+      "frente": "Qué es el paso 3 del volante?",
+      "reverso": "Value Proposition: relato claro que explica cómo la PMO resolverá los dolores de sus clientes y qué beneficios entregará."
+    },
+    {
+      "frente": "Cuáles son los 5 bloques de implementación del paso 3?",
+      "reverso": "Sintetizar resultados de la evaluación; relacionar dolores con soluciones; definir la propuesta; establecer y evolucionar; medir y refinar."
+    },
+    {
+      "frente": "Cuáles son las 4 categorías de MoSCoW?",
+      "reverso": "Must have, should have, could have, won't have (debe, debería, podría, no tendrá)."
+    },
+    {
+      "frente": "Con qué criterios se priorizan las necesidades en este paso?",
+      "reverso": "Frecuencia de mención, impacto percibido y alineación con la estrategia, con puntuación ponderada o MoSCoW."
+    },
+    {
+      "frente": "Cuál es la plantilla para formular el valor de cada servicio?",
+      "reverso": "Para [cliente objetivo], que [necesidad u oportunidad], nuestro [servicio] ofrece [capacidad que resuelve el problema]."
+    },
+    {
+      "frente": "Qué es un customer value agreement?",
+      "reverso": "Acuerdo con cada cliente o grupo sobre los resultados que la PMO se compromete a ayudar a lograr, con aprobación formal."
+    },
+    {
+      "frente": "Qué es el método how might we?",
+      "reverso": "Forma de plantear cada dolor como una oportunidad al generar soluciones de manera colaborativa."
+    },
+    {
+      "frente": "Qué es la hoja de ruta de evolución de la propuesta de valor?",
+      "reverso": "Plan con planificación por olas sucesivas que muestra cómo evolucionarán los servicios; forma parte del plan estratégico de la PMO."
+    },
+    {
+      "frente": "Qué riesgo específico debe gestionarse en este paso?",
+      "reverso": "El riesgo de no cumplir con el valor prometido a los clientes."
+    },
+    {
+      "frente": "Cuántos servicios comunes presenta el capítulo de servicios de la PMO al que remite el libro?",
+      "reverso": "26 servicios."
+    },
+    {
+      "frente": "Cuáles son los 4 factores para evaluar la factibilidad de una solución?",
+      "reverso": "Alineación con capacidades de la PMO, requisitos de recursos, impactos potenciales y facilidad de implementación."
+    },
+    {
+      "frente": "Cada cuánto se revisa la propuesta de valor?",
+      "reverso": "Ejemplos del libro: trimestral para ajustes menores y anual para revisiones integrales."
+    },
+    {
+      "frente": "Cuántas preguntas tiene la autoevaluación del paso 3?",
+      "reverso": "25, con escala de 1 a 5 y máximo 125 puntos."
+    }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Una PMO ha reunido encuestas y entrevistas. Qué debería hacer primero en el paso de propuesta de valor?",
+      "opciones": [
+        "Sintetizar los resultados: analizarlos, categorizarlos y priorizar las necesidades.",
+        "Redactar el acuerdo de valor del cliente.",
+        "Comenzar el desarrollo del catálogo de servicios.",
+        "Capacitar a los clientes en los servicios."
+      ],
+      "correcta": 0,
+      "explicacion": "El primer bloque es sintetizar los resultados de la evaluación de necesidades. El acuerdo de valor viene al definir la propuesta; el catálogo y la capacitación corresponden a pasos posteriores.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Qué contiene la plantilla de propuesta de valor que sugiere el libro para cada servicio?",
+      "opciones": [
+        "Nombre del servicio, costo y responsable.",
+        "Metodología, herramientas y calendario.",
+        "Cliente objetivo, necesidad u oportunidad, nombre del servicio y capacidad clave que resuelve el problema.",
+        "Riesgos, supuestos y restricciones."
+      ],
+      "correcta": 2,
+      "explicacion": "La plantilla tiene la forma: Para [cliente objetivo], que [necesidad], nuestro [servicio] ofrece [capacidad clave]. Las demás opciones listan otros elementos de planificación.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una PMO tiene 20 necesidades y quiere clasificarlas en las que debe atender sí o sí, las importantes pero no críticas, las deseables y las que quedan fuera por ahora. Qué técnica sugiere el libro?",
+      "opciones": [
+        "RACI",
+        "PERT",
+        "Diagrama de Gantt",
+        "MoSCoW"
+      ],
+      "correcta": 3,
+      "explicacion": "MoSCoW (must, should, could, won't have) es la técnica mencionada para priorizar necesidades. RACI asigna roles, PERT estima duraciones y Gantt programa actividades.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Qué documento fija por cliente los resultados que la PMO se compromete a ayudar a lograr y se aprueba formalmente?",
+      "opciones": [
+        "Plano del servicio",
+        "Acuerdo de valor del cliente",
+        "Hoja de ruta de evolución",
+        "Perfil de punto de dolor"
+      ],
+      "correcta": 1,
+      "explicacion": "Es el customer value agreement. El plano muestra relaciones entre servicios, la hoja de ruta muestra la evolución en el tiempo y el perfil describe un dolor.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Por qué el libro dice que la meta no es implementar todos los servicios posibles?",
+      "opciones": [
+        "Porque la PMO no debe tener más de cinco servicios.",
+        "Porque los servicios nuevos no deben validarse.",
+        "Porque lo importante es seleccionar y adaptar los servicios que mejor entreguen los resultados que los clientes más valoran.",
+        "Porque los clientes prefieren servicios gratuitos."
+      ],
+      "correcta": 2,
+      "explicacion": "El texto señala que se eligen y adaptan los servicios con mejor capacidad de generar los resultados valorados. No fija un número máximo.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Una PMO quiere asegurar que su propuesta de valor se mantenga vigente. Qué combinación de prácticas del libro es adecuada?",
+      "opciones": [
+        "Calendario de revisión trimestral o anual, junta de revisión diversa y criterios para retirar o evolucionar servicios.",
+        "Revisarla una sola vez al crearla.",
+        "Cambiarla cada semana sin consultar a clientes.",
+        "Dejar que cada gerente de proyecto la modifique."
+      ],
+      "correcta": 0,
+      "explicacion": "El libro propone cadencia de revisión, una junta de revisión con representantes de clientes y criterios para retirar o evolucionar servicios. Las otras opciones no ofrecen gobierno ni retroalimentación.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Cuál es el propósito de la estrategia de gestión de riesgos de la propuesta de valor?",
+      "opciones": [
+        "Gestionar los riesgos de cada proyecto de los clientes.",
+        "Reducir los costos de la PMO.",
+        "Sustituir al acuerdo de valor del cliente.",
+        "Abordar el riesgo de que la PMO no cumpla el valor prometido, con identificación, evaluación y mitigación."
+      ],
+      "correcta": 3,
+      "explicacion": "El plan se enfoca en el riesgo de incumplir los compromisos de valor de la PMO, para mejorar su fiabilidad y fortalecer las relaciones con los clientes.",
+      "nivel": "comprender"
+    }
+  ],
+  "paso": {
+    "numero": 3,
+    "objetivo": "Convertir las necesidades priorizadas en una propuesta de valor clara y validada, con conceptos de servicio y compromisos de resultados.",
+    "entradas": [
+      "Reportes, resultados de encuestas, transcripciones de entrevistas y demás productos de la evaluación de necesidades",
+      "Necesidades priorizadas y mapas de dolores y ganancias del paso 2 (inferido)",
+      "Capítulos del libro sobre resultados de la PMO (30 beneficios) y servicios de la PMO (26 servicios comunes)",
+      "Capacidades y recursos actuales de la PMO (inferido)"
+    ],
+    "actividades": [
+      "Sintetizar los resultados: análisis, categorización, priorización (puntuación ponderada o MoSCoW) y perfiles de puntos de dolor",
+      "Relacionar dolores con soluciones: creación colaborativa (how might we), diseño de soluciones y análisis de factibilidad",
+      "Definir la propuesta: mapa de soluciones, conceptos de servicio con la plantilla, esquema y plano del servicio, validación con clientes, acuerdo de valor del cliente, hoja de ruta de evolución y estrategia de riesgos",
+      "Establecer y evolucionar la propuesta: calendario y junta de revisión, gestión de retroalimentación, lecciones aprendidas y gestión del cambio",
+      "Medir y refinar: retroalimentación, mejoras priorizadas, criterios de evolución de servicios y medición del impacto"
+    ],
+    "salidas": [
+      "Lista priorizada de necesidades y perfiles de puntos de dolor",
+      "Mapa de soluciones y conceptos de servicio con propuesta de valor por servicio",
+      "Esquema y plano de servicios, acuerdo de valor del cliente y hoja de ruta de evolución",
+      "Plan de riesgos del valor prometido y calendario de revisión"
+    ],
+    "conecta_con": "Entrega al paso 4 (Service Development) los conceptos de servicio validados, el plano de servicios y los compromisos de valor, que se convierten en servicios detallados y entregables."
+  }
+}

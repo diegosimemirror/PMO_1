@@ -1,0 +1,274 @@
+{
+  "id": "c04",
+  "numero": 4,
+  "parte": 1,
+  "titulo_es": "Navegar los paisajes organizacionales",
+  "titulo_en": "Navigating Organizational Landscapes",
+  "paginas": "29-44",
+  "idea_central": "Una PMO atraviesa ocho escenarios de contexto organizacional, no necesariamente en secuencia; reconocer en cuál está permite elegir estrategias adecuadas y anticipar transiciones.",
+  "por_que_importa": "La misma PMO necesita acciones distintas si la organización aún no está lista, si está creciendo o si ya perdió el apoyo ejecutivo. Este capítulo da un lenguaje común y un conjunto de señales y estrategias para diagnosticar el momento y actuar a tiempo, incluso para reiniciar una PMO tras un fracaso.",
+  "resumen": [
+    "El marco de escenarios de contexto organizacional (Organizational Contextual Scenarios) parte de la idea de que la PMO no es estática: evoluciona, se adapta y a veces enfrenta dificultades. Se apoya en el pensamiento sistémico (la PMO es parte de un ecosistema), en el comportamiento organizacional y en la resiliencia y capacidad de adaptación, sobre todo con el escenario de resurgimiento.",
+    "Identifica ocho escenarios: potential, kickoff, growing, thriving, crisis, decline, collapse y resurgence. No se asume una progresión lineal: una PMO puede saltarse escenarios, vivirlos en otro orden, o tener partes en escenarios distintos a la vez. Cada escenario se compara con el ciclo de vida de una planta o árbol (terreno fértil, siembra, crecimiento, plenitud, marchitamiento, declive severo, planta seca y brote tras un incendio).",
+    "Los cuatro primeros escenarios van de menos a más madurez: en potential la organización ve el beneficio pero no está lista y debe cambiar su cultura; en kickoff hay un mínimo de cultura y respaldo ejecutivo para empezar; en growing la PMO escala y empieza a mostrar beneficios; y en thriving alcanza su punto más alto de valor y reconocimiento.",
+    "Los tres siguientes describen el deterioro: en crisis las partes interesadas dejan de percibir valor y el apoyo ejecutivo se debilita (procesos sin uso, quejas constantes, menos autonomía, reclamos por burocracia, resistencia persistente, no invitan a la PMO a reuniones clave, baja eficiencia). Si no se maneja, llega el declive (pérdida de apoyo ejecutivo y de clientes, rotación, recortes, sabotaje, ocultamiento de información) y luego el colapso (la PMO deja de funcionar o queda obsoleta y se considera disolverla).",
+    "El octavo escenario, resurgimiento, es el renacimiento de la idea de PMO tras un fracaso, con riesgo por el trauma organizacional pero con potencial de ser más robusta si se aprende de lo ocurrido. Cada escenario tiene características, áreas de enfoque para el desarrollo y estrategias específicas (Tabla 4-1).",
+    "Las transiciones no son repentinas y se detectan con señales: percepción y apoyo de los interesados, respaldo ejecutivo, métricas de desempeño, capacidad de adaptarse e innovar, alineación, calidad y cantidad de productos, moral y rotación, influencia cultural, rol en las decisiones y cambios organizacionales. Se deben mirar en conjunto y con monitoreo regular.",
+    "El marco tiene fortalezas (estructura y lenguaje común) y límites: riesgo de simplificar, suposición de linealidad, variaciones de contexto (el éxito significa algo distinto en cada PMO) y el enfoque del resurgimiento como una sola vía tras el colapso. Para mitigarlos, se aplica con flexibilidad, evaluación continua, personalización y como parte de un conjunto de herramientas."
+  ],
+  "puntos_clave": [
+    "Hay ocho escenarios de contexto: potential, kickoff, growing, thriving, crisis, decline, collapse y resurgence.",
+    "No hay progresión lineal: se pueden saltar, repetir o combinar escenarios.",
+    "Reconocer el escenario actual es el primer paso para alinear la PMO con las necesidades de la organización.",
+    "Potential: la organización aún no está lista; hay que trabajar la cultura antes de montar la PMO.",
+    "Kickoff: cultura mínima y apoyo ejecutivo inicial; se define mandato, equipo y se lanzan operaciones.",
+    "Growing: la PMO escala y debe sostener el impulso y demostrar valor.",
+    "Thriving: máximo desempeño y reconocimiento; hay que sostener la excelencia y la innovación.",
+    "Crisis, declive y colapso se detectan por señales como quejas, recortes, rotación, sabotaje u ocultamiento de información.",
+    "Resurgence aprende de la falla; exige marco apropiado, visión nueva y sponsor fuerte.",
+    "Las transiciones son graduales y se detectan con indicadores combinados, no aislados.",
+    "Limitaciones del marco: simplificación, linealidad supuesta, variación contextual y opciones más allá del resurgimiento."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Los ocho escenarios de contexto organizacional",
+      "nombre_en": "Organizational Contextual Scenarios (Figure 4-1)",
+      "pagina": 31,
+      "nota": "Se recuerdan como un ciclo en dos filas de la figura: arriba Potential, Kickoff, Growing, Thriving; abajo Crisis, Decline, Collapse, Resurgence. Cada uno tiene una metáfora vegetal. No son pasos obligatorios.",
+      "items": [
+        { "es": "Potencial", "en": "Potential", "detalle": "Primer estado: se reconocen los beneficios de una PMO pero falta base cultural y madurez; hay que cambiar la cultura antes de montarla. Metáfora: terreno fértil que espera preparación." },
+        { "es": "Arranque", "en": "Kickoff", "detalle": "Hay cultura y madurez mínimas y conciencia ejecutiva para el respaldo inicial; es posible implementar la PMO. Metáfora: tierra preparada lista para sembrar." },
+        { "es": "Crecimiento", "en": "Growing", "detalle": "La PMO escala operaciones, refina procesos y entrega los primeros beneficios; hay que mantener el impulso. Metáfora: árbol joven con un estirón y primeros frutos." },
+        { "es": "Florecimiento", "en": "Thriving", "detalle": "Pico del desempeño y reconocimiento de la PMO; genera valor sustancial. Metáfora: árbol maduro en plena floración." },
+        { "es": "Crisis", "en": "Crisis", "detalle": "Punto de inflexión: los interesados dejan de percibir valor y el apoyo ejecutivo se debilita. Metáfora: planta que empieza a marchitarse." },
+        { "es": "Declive", "en": "Decline", "detalle": "Surge si la crisis no se maneja; se pierde apoyo rápidamente y se cuestiona su necesidad. Metáfora: árbol con severa negligencia." },
+        { "es": "Colapso", "en": "Collapse", "detalle": "La PMO deja de funcionar o queda obsoleta; podría ser necesario para un nuevo comienzo. Metáfora: planta marchita sin recuperación." },
+        { "es": "Resurgimiento", "en": "Resurgence", "detalle": "La idea de PMO renace, con riesgos por traumas previos; puede resultar en una PMO más sólida. Metáfora: semilla que brota tras un incendio forestal." }
+      ]
+    },
+    {
+      "nombre_es": "Características de cada escenario",
+      "nombre_en": "Scenario characteristics",
+      "pagina": 31,
+      "nota": "Cada escenario se reconoce por un conjunto de rasgos; los de crisis, declive y colapso son señales de alerta.",
+      "items": [
+        { "es": "Potencial", "en": "Potential", "detalle": "Entorno de alto potencial; ausencia de estructuras o procesos formales de gestión de proyectos; primeras conversaciones sobre la PMO sin acciones formales; necesidad significativa de cambio cultural y madurez." },
+        { "es": "Arranque", "en": "Kickoff", "detalle": "Marcos y metodologías básicos de gestión de proyectos; primeros proyectos y procesos; apoyo ejecutivo inicial al concepto; definición de requisitos y roles del equipo inicial." },
+        { "es": "Crecimiento", "en": "Growing", "detalle": "Portafolio creciente de proyectos gestionados por la PMO; mejora de procesos y metodologías; más equipo y recursos; mayor participación y apoyo de interesados." },
+        { "es": "Florecimiento", "en": "Thriving", "detalle": "Alta eficiencia y eficacia en la entrega; gobernanza sólida y apego a procesos; alta satisfacción y compromiso de interesados; entrega continua de proyectos exitosos." },
+        { "es": "Crisis", "en": "Crisis", "detalle": "Siete señales: procesos, sistemas y productos sin uso; quejas constantes sobre el desempeño; reducción de la autonomía; quejas por burocracia; resistencia que no cede con el tiempo; la PMO no es invitada a reuniones importantes; menor eficiencia y eficacia en la entrega de proyectos." },
+        { "es": "Declive", "en": "Decline", "detalle": "Siete señales: pérdida del apoyo ejecutivo; erosión del apoyo y compromiso de clientes; cambios constantes del liderazgo de la PMO; alta rotación del equipo; recortes de costos en la PMO; sabotaje frecuente del desempeño; clientes que ocultan información a la PMO." },
+        { "es": "Colapso", "en": "Collapse", "detalle": "Quiebre total de procesos y gobernanza; pérdida total de confianza y apoyo; incapacidad de gestionar proyectos con eficacia; se evalúa disolver la PMO." },
+        { "es": "Resurgimiento", "en": "Resurgence", "detalle": "Renovado foco en reconstruir y mejorar la PMO; restablecimiento de la gobernanza y los procesos; reenganche de interesados con una estrategia renovada; primeros signos de recuperación; aprendizaje de la falla anterior." }
+      ]
+    },
+    {
+      "nombre_es": "Áreas de enfoque para el desarrollo por escenario",
+      "nombre_en": "Key Focus Areas for Development",
+      "pagina": 32,
+      "nota": "Cada escenario tiene entre 3 y 6 áreas de enfoque.",
+      "items": [
+        { "es": "Potencial (3)", "en": "Potential", "detalle": "Cambio cultural; educación y promoción (advocacy); construcción de bases." },
+        { "es": "Arranque (4)", "en": "Kickoff", "detalle": "Refuerzo cultural; involucramiento de interesados; optimización de procesos; desarrollo de capacidades." },
+        { "es": "Crecimiento (4)", "en": "Growing", "detalle": "Sostener el impulso; medir el desempeño; desarrollar capacidad; comunicar con los interesados." },
+        { "es": "Florecimiento (4)", "en": "Thriving", "detalle": "Sostener la excelencia; innovación; gestión de relaciones con interesados; reconocimiento y recompensa al equipo." },
+        { "es": "Crisis (5)", "en": "Crisis", "detalle": "Evaluación diagnóstica; reenganche de interesados; reasignación de recursos; mejora de procesos; intervención del liderazgo." },
+        { "es": "Declive (5)", "en": "Decline", "detalle": "Intervención inmediata; reconstruir la confianza; asignación de recursos; reevaluación de procesos; liderazgo y guía." },
+        { "es": "Colapso (5)", "en": "Collapse", "detalle": "Análisis de causa raíz; comunicación con interesados; decisión estratégica (revivir o disolver y empezar de nuevo); reasignación de recursos si se revive; liderazgo y visión." },
+        { "es": "Resurgimiento (6)", "en": "Resurgence", "detalle": "Prácticas centradas en el cliente y orientadas al valor; gestión del cambio; comunicación con interesados; mejora continua; optimización de recursos; liderazgo y visión." }
+      ]
+    },
+    {
+      "nombre_es": "Estrategias por escenario",
+      "nombre_en": "Strategies for Organizational Contextual Scenarios (Table 4-1)",
+      "pagina": 42,
+      "nota": "Cantidad de estrategias: Potential 4, Kickoff 10, Growing 7, Thriving 9, Crisis 7, Decline 8, Collapse 7, Resurgence 5. Kickoff es el más extenso porque es un arranque completo de la PMO.",
+      "items": [
+        { "es": "Potencial", "en": "Potential", "detalle": "Evaluar la preparación organizacional; evaluar el nivel de madurez en gestión de proyectos; fomentar una cultura centrada en proyectos; construir apoyo ejecutivo." },
+        { "es": "Arranque", "en": "Kickoff", "detalle": "Crear una propuesta convincente de PMO; obtener el respaldo de directivos y clave interesados; definir mandato, gobernanza y estrategia; identificar clientes y necesidades; desarrollar la propuesta de valor y los servicios; desarrollar servicios, procesos e indicadores; formar y preparar al equipo; establecer roles y responsabilidades; incorporar clientes y lanzar operaciones; medir resultados iniciales y ajustar." },
+        { "es": "Crecimiento", "en": "Growing", "detalle": "Completar la incorporación y pasar a la operación regular; mejorar la participación del cliente; priorizar reportes y analítica; concentrarse en crear capacidades; buscar victorias rápidas; medir la entrega de valor; identificar y cubrir brechas." },
+        { "es": "Florecimiento", "en": "Thriving", "detalle": "Refinar la propuesta de valor; ampliar la base de clientes; refinar y ampliar los servicios; alinearse estrechamente con la estrategia; desarrollar enfoques a la medida; optimizar el uso de recursos; elevar la madurez de la PMO; enfocarse en la mejora continua; medir el reconocimiento del valor." },
+        { "es": "Crisis", "en": "Crisis", "detalle": "Evaluar la salud de la PMO; elaborar un plan de gestión de crisis; reenganchar a los clientes; realinear con las necesidades de la organización; alinear la estrategia de la PMO con las prioridades actuales; desarrollar una propuesta de valor revisada; reevaluar y ajustar los servicios." },
+        { "es": "Declive", "en": "Decline", "detalle": "Realizar una auditoría integral de la PMO; desarrollar una estrategia de recuperación; crear una hoja de ruta para reconstruir capacidades; reevaluar y quizá rediseñar la estructura; evaluar y cerrar brechas de habilidades; restablecer el apoyo ejecutivo; aplicar una gestión del desempeño estricta; considerar nuevo liderazgo para la recuperación." },
+        { "es": "Colapso", "en": "Collapse", "detalle": "Planificar un cierre ordenado; apoyar la transición del personal; capturar lecciones aprendidas; manejar la comunicación con interesados; investigar si las funciones pueden descentralizarse; considerar tercerizar la PMO; explorar posibilidades de un resurgimiento futuro." },
+        { "es": "Resurgimiento", "en": "Resurgence", "detalle": "Asegurar el uso de un marco adecuado para la PMO; desarrollar una nueva visión convincente; asegurar un fuerte patrocinio ejecutivo; reconstruir confianza mediante la transparencia; enfocarse en el cambio cultural." }
+      ]
+    },
+    {
+      "nombre_es": "Señales de transición entre escenarios",
+      "nombre_en": "Signs of Transition Between Scenarios",
+      "pagina": 39,
+      "nota": "Diez familias de señales. Cada una tiene un sentido positivo (hacia thriving) y uno negativo (hacia crisis o declive). Se evalúan en conjunto, no una sola.",
+      "items": [
+        { "es": "Percepción y apoyo de los interesados", "en": "Stakeholder perception and support", "detalle": "Más retroalimentación positiva, participación y solicitudes de servicios indican mejora; escepticismo, menos participación y resistencia indican crisis." },
+        { "es": "Apoyo ejecutivo", "en": "Executive support", "detalle": "Más recursos, inclusión en discusiones estratégicas o más autoridad indican mejora; recortes o menos acceso al liderazgo indican deterioro." },
+        { "es": "Métricas de desempeño", "en": "Performance metrics", "detalle": "Mejora consistente de indicadores (entregas a tiempo, presupuesto, satisfacción) apunta a thriving; menos éxito o más proyectos en problemas apunta a crisis o declive." },
+        { "es": "Capacidad de adaptarse e innovar", "en": "PMO's ability to adapt and innovate", "detalle": "Agilidad y nuevas metodologías o herramientas son señal positiva; estancamiento o resistencia al cambio, negativa." },
+        { "es": "Alineación organizacional", "en": "Organizational alignment", "detalle": "Mayor alineación con objetivos estratégicos es positiva; desconexión con las prioridades es señal de crisis o declive." },
+        { "es": "Calidad y cantidad de productos de la PMO", "en": "Quality and quantity of PMO outputs", "detalle": "Más y mejores entregables (informes, capacitaciones, mejoras de procesos) es positivo; disminución o menor valor percibido es negativo." },
+        { "es": "Moral y rotación del equipo", "en": "Team morale and turnover", "detalle": "Mejor moral, menos rotación y capacidad de atraer talento es positivo; más rotación, dificultad de reclutar o baja moral es negativo." },
+        { "es": "Influencia en la cultura organizacional", "en": "PMO's influence on organizational culture", "detalle": "Cultura de proyectos creciente y adopción de prácticas recomendadas es positivo; pérdida de esa influencia es negativo." },
+        { "es": "Rol en la toma de decisiones", "en": "PMO's role in decision-making processes", "detalle": "Ser consultada en decisiones importantes de portafolio y proyectos es positivo; perder influencia es negativo." },
+        { "es": "Cambios organizacionales", "en": "Organizational changes", "detalle": "Cambios estructurales, de liderazgo o de dirección estratégica pueden desencadenar transiciones." }
+      ]
+    },
+    {
+      "nombre_es": "Limitaciones del marco de escenarios",
+      "nombre_en": "Limitations of the framework",
+      "pagina": 41,
+      "nota": "Cuatro limitaciones; la mitigación se apoya en cuatro prácticas (lista siguiente).",
+      "items": [
+        { "es": "Riesgo de simplificación excesiva", "en": "Oversimplification", "detalle": "Ocho escenarios pueden no capturar la complejidad real; muchas PMO muestran rasgos de varios a la vez." },
+        { "es": "Supuesto de progresión lineal", "en": "Assumption of linear progression", "detalle": "Las PMO pueden saltarse estados o vivirlos en otro orden." },
+        { "es": "Variaciones contextuales", "en": "Contextual variations", "detalle": "Lo que significa éxito para una PMO puede diferir mucho de otra; hay que adaptar el marco a cultura, metas y desafíos." },
+        { "es": "Tratamiento del resurgimiento", "en": "Treatment of the resurgence scenario", "detalle": "Es solo una vía tras el colapso; algunas organizaciones prefieren reinventar su enfoque de gestión de proyectos en vez de revivir el modelo anterior." }
+      ]
+    },
+    {
+      "nombre_es": "Cómo aprovechar el marco pese a sus límites",
+      "nombre_en": "Maximizing the framework's benefits",
+      "pagina": 43,
+      "nota": "Esta lista es una síntesis de las recomendaciones del texto.",
+      "items": [
+        { "es": "Aplicación flexible", "en": "Flexible approach", "detalle": "Aceptar que una PMO puede mostrar rasgos de varios escenarios a la vez y ajustar estrategias." },
+        { "es": "Evaluación continua", "en": "Continuous assessment", "detalle": "Revisar el estado de la PMO con regularidad en lugar de seguir caminos fijos." },
+        { "es": "Personalización", "en": "Customization", "detalle": "Adaptar el marco al contexto, reconociendo que las métricas de éxito varían." },
+        { "es": "Parte de un conjunto de herramientas", "en": "Part of a broader toolkit", "detalle": "Integrarlo con otros modelos y prácticas para una visión más completa." }
+      ]
+    }
+  ],
+  "terminos": [
+    { "es": "Escenarios de contexto organizacional", "en": "Organizational Contextual Scenarios", "definicion": "Marco de ocho estados típicos en que puede encontrarse una PMO frente a su organización; da lenguaje común y orienta estrategias." },
+    { "es": "Áreas de enfoque para el desarrollo", "en": "Key Focus Areas for Development", "definicion": "Conjunto de prioridades de acción que el libro propone para cada escenario." },
+    { "es": "Progresión no lineal", "en": "Nonlinear progression", "definicion": "Idea de que una PMO puede saltar escenarios, vivirlos en otro orden o estar en varios a la vez." },
+    { "es": "Victorias rápidas", "en": "Quick wins", "definicion": "Logros visibles y tempranos que ayudan a mostrar valor; son parte de la estrategia en el escenario de crecimiento." }
+  ],
+  "trampas": [
+    "Creer que los ocho escenarios son etapas obligatorias en secuencia: el libro dice que no se asume progresión lineal.",
+    "Pensar que una PMO solo está en un escenario: partes distintas pueden estar en escenarios distintos a la vez.",
+    "Evaluar la transición con un solo indicador: las señales se leen en conjunto, no aisladas.",
+    "Suponer que el colapso siempre debe llevar al resurgimiento: la organización puede reimaginar su enfoque por completo.",
+    "Tratar de montar una PMO en el escenario «potential» sin preparar antes la cultura."
+  ],
+  "reflexion": [
+    "¿En cuál de los ocho escenarios ubicarías hoy a tu PMO o a la función equivalente en tu entidad y qué evidencia lo respalda?",
+    "¿Qué señales de crisis (quejas, burocracia, exclusión de reuniones) ya aparecen en tu entorno?",
+    "Si tu entidad pública tuviera que pasar de «kickoff» a «growing», ¿qué victorias rápidas podrías mostrar a la alta dirección?",
+    "¿Quién sería el patrocinador ejecutivo si hubiera un resurgimiento tras un intento fallido?"
+  ],
+  "tarjetas": [
+    { "frente": "¿Cuáles son los ocho escenarios de contexto organizacional?", "reverso": "Potential, kickoff, growing, thriving, crisis, decline, collapse y resurgence." },
+    { "frente": "¿Se asume que la PMO recorre los escenarios en orden?", "reverso": "No. No hay progresión lineal: se pueden saltar, vivir en otro orden o tener partes en escenarios distintos." },
+    { "frente": "Escenario potential: ¿qué falta y qué hacer primero?", "reverso": "Falta base cultural y madurez; hay que cambiar la cultura antes de crear la PMO." },
+    { "frente": "Escenario kickoff: ¿qué condiciones lo definen?", "reverso": "Cultura y madurez mínimas, y conciencia ejecutiva para un respaldo inicial; se define mandato, equipo y se lanza la PMO." },
+    { "frente": "Escenario growing: ¿cuál es la clave?", "reverso": "Mantener el impulso y mostrar valor de forma constante mientras la PMO escala." },
+    { "frente": "Escenario thriving: ¿qué lo caracteriza?", "reverso": "Pico de rendimiento y reconocimiento, alta satisfacción de interesados y gobernanza sólida." },
+    { "frente": "¿Qué metáfora usa el libro para los escenarios?", "reverso": "El ciclo de una planta o árbol: terreno fértil, siembra, estirón, plenitud, marchitez, declive, secado y brote tras un incendio." },
+    { "frente": "¿Cuáles son señales de crisis?", "reverso": "Procesos sin uso, quejas constantes, menos autonomía, quejas de burocracia, resistencia persistente, exclusión de reuniones clave y menor eficiencia en la entrega." },
+    { "frente": "¿Cuáles son señales de declive?", "reverso": "Pérdida de apoyo ejecutivo, clientes que se alejan, cambios constantes de liderazgo, alta rotación, recortes, sabotaje y ocultamiento de información." },
+    { "frente": "¿Qué caracteriza al colapso?", "reverso": "Quiebre de procesos y gobernanza, pérdida total de confianza y apoyo, incapacidad de gestionar proyectos y consideración de disolver la PMO." },
+    { "frente": "¿Qué caracteriza al resurgimiento?", "reverso": "Reconstrucción con una estrategia renovada, gobernanza restablecida, primeros signos de recuperación y aprendizaje de la falla previa." },
+    { "frente": "Estrategias de la Tabla 4-1 para Potential", "reverso": "Evaluar preparación, evaluar madurez, fomentar una cultura de proyectos y construir apoyo ejecutivo." },
+    { "frente": "Estrategias de la Tabla 4-1 para Collapse", "reverso": "Cierre ordenado, apoyar al personal, lecciones aprendidas, comunicación con interesados, descentralizar funciones, tercerizar y explorar un resurgimiento." },
+    { "frente": "Estrategias de la Tabla 4-1 para Resurgence", "reverso": "Marco adecuado, nueva visión, fuerte patrocinio ejecutivo, confianza mediante transparencia y cambio cultural." },
+    { "frente": "¿Cuáles son las cuatro limitaciones del marco?", "reverso": "Simplificación excesiva, linealidad supuesta, variaciones contextuales y tratamiento del resurgimiento como única vía." }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Una entidad quiere crear una PMO, pero no hay procesos formales, los directivos solo conversan del tema y se necesita un cambio cultural profundo. ¿En qué escenario está y qué conviene hacer?",
+      "opciones": [
+        "Kickoff: definir mandato y equipo cuanto antes.",
+        "Potential: priorizar cambio cultural, educación y construcción de bases antes de implementarla.",
+        "Growing: aumentar la cartera de proyectos.",
+        "Resurgence: reconstruir tras un fracaso."
+      ],
+      "correcta": 1,
+      "explicacion": "Sin cultura ni estructuras formales y solo con conversaciones iniciales se está en potential; ahí se prepara el terreno. Kickoff exige un mínimo de cultura y respaldo ejecutivo ya logrado.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Los clientes de la PMO se quejan constantemente de burocracia, los entregables no se usan y la PMO ya no es invitada a reuniones importantes. ¿Qué escenario describe esta situación y cuál sería una de las estrategias?",
+      "opciones": [
+        "Thriving; refinar la propuesta de valor.",
+        "Collapse; planificar un cierre ordenado.",
+        "Crisis; realizar una evaluación de salud de la PMO y reenganchar a los clientes.",
+        "Growing; buscar victorias rápidas."
+      ],
+      "correcta": 2,
+      "explicacion": "Son señales de crisis; las estrategias incluyen evaluar la salud, plan de crisis y reenganche. En colapso ya hay un quiebre total y se considera disolver.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Cuál de las siguientes señales es característica del escenario de DECLIVE y no de la crisis?",
+      "opciones": [
+        "Clientes que ocultan información a la PMO.",
+        "Quejas por burocracia.",
+        "La PMO no es invitada a reuniones clave.",
+        "Resistencia que persiste en el tiempo."
+      ],
+      "correcta": 0,
+      "explicacion": "Ocultar información a la PMO figura entre las señales de declive, junto con sabotaje y rotación. Las otras tres son señales de crisis.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Un nuevo líder afirma que la PMO de su unidad necesariamente pasará por los ocho escenarios en orden. ¿Qué responde el capítulo?",
+      "opciones": [
+        "Es cierto, el orden del libro es una secuencia obligatoria.",
+        "Es cierto, pero solo en organizaciones públicas.",
+        "Es falso: las PMO pueden saltarse escenarios, seguir otro orden o tener partes en escenarios distintos.",
+        "Es falso: solo existen los primeros cuatro escenarios."
+      ],
+      "correcta": 2,
+      "explicacion": "El texto señala explícitamente que no se asume linealidad y que distintas partes de la PMO pueden estar en estados diferentes.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Una PMO tuvo colapso y, un año después, la organización evalúa reiniciarla. ¿Qué estrategia concuerda con el escenario de resurgimiento?",
+      "opciones": [
+        "Mantener el mismo diseño anterior para no perder lo ya hecho.",
+        "Asegurar un marco apropiado, una nueva visión, fuerte patrocinio ejecutivo y transparencia para reconstruir confianza.",
+        "Realizar un cierre ordenado y descartar cualquier intento futuro.",
+        "Enfocarse en ampliar la base de clientes y refinar servicios."
+      ],
+      "correcta": 1,
+      "explicacion": "Las estrategias de resurgimiento son marco apropiado, visión nueva, sponsor fuerte, transparencia y cambio cultural. Ampliar clientes corresponde a thriving; el cierre ordenado, a colapso.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Cuál es una limitación del tratamiento del escenario de resurgimiento que menciona el capítulo?",
+      "opciones": [
+        "Que solo aplica a PMO del sector público.",
+        "Que supone que toda PMO colapsada debe resurgir igual, cuando algunas organizaciones prefieren reinventar por completo su enfoque.",
+        "Que ignora el papel del liderazgo.",
+        "Que no menciona estrategias."
+      ],
+      "correcta": 1,
+      "explicacion": "El texto indica que el resurgimiento es una vía posible tras el colapso, pero hay otras, como reimaginar el enfoque de gestión de proyectos.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Una PMO muestra más solicitudes de servicios, mayor inclusión en discusiones estratégicas y mejores indicadores. ¿Qué transición sugiere?",
+      "opciones": [
+        "Hacia crisis.",
+        "Hacia declive.",
+        "Hacia colapso.",
+        "Hacia un estado más positivo, como thriving."
+      ],
+      "correcta": 3,
+      "explicacion": "Esas señales (percepción de interesados, apoyo ejecutivo y métricas) apuntan a una transición hacia estados favorables. Siempre conviene confirmarlas en conjunto.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Por qué no conviene decidir el estado de la PMO con un solo indicador?",
+      "opciones": [
+        "Porque el libro prohíbe usar métricas.",
+        "Porque los indicadores deben considerarse en conjunto como parte de una evaluación holística de la salud de la PMO y su relevancia varía según el contexto.",
+        "Porque solo existe un indicador válido por escenario.",
+        "Porque los indicadores solo sirven en el escenario thriving."
+      ],
+      "correcta": 1,
+      "explicacion": "El capítulo advierte que los indicadores no deben verse aislados, sino como un conjunto, con peso distinto según el contexto organizacional.",
+      "nivel": "comprender"
+    }
+  ]
+}

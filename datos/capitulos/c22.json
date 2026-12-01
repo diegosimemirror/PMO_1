@@ -1,0 +1,264 @@
+{
+  "id": "c22",
+  "numero": 22,
+  "parte": 3,
+  "titulo_es": "Paso 9: Entrega de valor",
+  "titulo_en": "Step 9: Value Delivery",
+  "paginas": "221-230",
+  "idea_central": "La entrega de valor mide con indicadores tangibles y cuantitativos si la PMO logró los resultados prometidos a la organización, y es la base objetiva sobre la que luego se construye el reconocimiento del valor.",
+  "por_que_importa": "Convierte los productos de los servicios en beneficios concretos que justifican la existencia y las inversiones de la PMO. Dar evidencia en términos que entienda la alta dirección es lo que mantiene la relevancia y el apoyo de la PMO.",
+  "resumen": [
+    "El paso 9 (Value Delivery) consiste en realizar y demostrar los beneficios tangibles que los servicios de la PMO entregan. Busca indicadores específicos y medibles del impacto de la PMO en los resultados esperados, equilibrando logros de corto plazo con mejoras estratégicas de largo plazo, con líneas base de comparación.",
+    "Se evalúa si la PMO logra los resultados específicos prometidos (outcomes), alineados con las necesidades de los clientes y las metas estratégicas. Los indicadores son tangibles y orientados a resultados, como mayor éxito de proyectos, menores costos operativos, mejor asignación de recursos o plazos más cortos.",
+    "El libro distingue este paso del siguiente: aquí las mediciones son sobre todo cuantitativas y objetivas, y responden a si la PMO alcanzó sus metas. Aunque se pueden considerar elementos cualitativos para contextualizar, y la satisfacción del cliente se mide, en este paso es satisfacción con los resultados específicos entregados, no la percepción general de valor (que es el paso 10).",
+    "Se presentan siete categorías de indicadores de entrega de valor (impacto en desempeño, eficiencia operativa, gestión de costos, mitigación de riesgos, optimización de recursos, satisfacción del cliente y alineación estratégica) y la tabla 22-1 relaciona cinco resultados con su indicador.",
+    "La implementación tiene cinco grupos: (1) un marco integral de medición de valor, (2) análisis cuantitativo de impacto, (3) evaluación de la realización de beneficios esperados por los clientes, (4) síntesis y comunicación de resultados y (5) refinamiento iterativo y realineación de procesos, que incluye análisis de brechas de valor y de causas raíz.",
+    "La realineación puede obligar a ajustar la propuesta de valor, rediseñar servicios, modificar procesos de entrega o mejorar métricas, con gestión del cambio y lecciones aprendidas. La autoevaluación tiene 25 preguntas (5 secciones de 5; 25 a 125 puntos).",
+    "El capítulo cierra señalando que entregar valor es solo parte de la ecuación: hace falta que el valor sea reconocido, lo cual se trabaja en el paso 10."
+  ],
+  "puntos_clave": [
+    "Entrega de valor = demostrar resultados tangibles y medibles (outcomes) que la PMO prometió.",
+    "Los indicadores son cuantitativos y objetivos: cuánto mejoró el éxito de proyectos, el costo, el tiempo, la asignación de recursos.",
+    "La pregunta guía del paso 9 es si la PMO logró sus metas (evidencia); la del paso 10 es si los clientes la ven como socio valioso (percepción).",
+    "Hay siete categorías de indicadores de entrega de valor.",
+    "La satisfacción del paso 9 se refiere a los resultados concretos entregados, no a la percepción general del valor.",
+    "Se usan líneas base y análisis de antes y después para atribuir cambios a la intervención de la PMO.",
+    "Se deben explicitar la metodología y los supuestos de los análisis.",
+    "El análisis de brechas de valor compara los resultados reales con las expectativas de la propuesta de valor.",
+    "Las brechas pueden llevar a corregir pasos anteriores: propuesta de valor, desarrollo del servicio, operación y métricas.",
+    "El paso 9 da una línea base medible para el paso 10."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Tipos de indicadores de entrega de valor",
+      "nombre_en": "Common types of value delivery indicators",
+      "pagina": 223,
+      "nota": "Todos son tangibles y de resultados. Regla: desempeño, eficiencia, costo, riesgo, recursos, satisfacción con resultados y estrategia.",
+      "items": [
+        { "es": "Impacto en el desempeño", "en": "Performance impact indicators", "detalle": "Influencia directa en el éxito de programas y proyectos: apego a alcance, plazo y presupuesto; tasas de éxito, finalización a tiempo, cumplimiento presupuestal." },
+        { "es": "Eficiencia operativa", "en": "Operational efficiency indicators", "detalle": "Agilizar procesos y reducir desperdicio: menores tiempos de ciclo, mejor utilización de recursos, menos retrabajo." },
+        { "es": "Gestión de costos", "en": "Cost management indicators", "detalle": "Control y ahorro: ahorros por optimizar recursos, menos sobrecostos, costos evitados por gestión de riesgos." },
+        { "es": "Mitigación de riesgos", "en": "Risk mitigation indicators", "detalle": "Menos riesgos de alto impacto, porcentaje de riesgos mitigados antes de afectar y menos interrupciones no planificadas." },
+        { "es": "Optimización de recursos", "en": "Resource optimization indicators", "detalle": "Asignación eficiente: eficiencia de asignación, proyectos dotados óptimamente, mejor uso de habilidades." },
+        { "es": "Satisfacción del cliente de la PMO", "en": "PMO customer satisfaction indicators", "detalle": "Satisfacción directa con los resultados específicos: calidad de entrega, oportunidad del apoyo, contribución a decisiones ejecutivas, gestión de costos." },
+        { "es": "Alineación estratégica", "en": "Strategic alignment indicators", "detalle": "Qué tanto los resultados apoyan metas y prioridades: porcentaje de proyectos que contribuyen a objetivos, puntajes de alineación, logro de metas estratégicas." }
+      ]
+    },
+    {
+      "nombre_es": "Tabla 22-1: ejemplos de indicadores de entrega de valor por resultado",
+      "nombre_en": "Table 22-1. Examples of Value Delivery Performance Indicators",
+      "pagina": 224,
+      "nota": "Patrón: resultado esperado - indicador cuantitativo.",
+      "items": [
+        { "es": "Mayor disponibilidad de recursos calificados: porcentaje de proyectos dotados de gerentes de proyecto calificados", "en": "Better availability of skilled resources: Percentage of projects staffed with skilled project managers", "detalle": "Mide la disponibilidad de personal calificado para proyectos críticos." },
+        { "es": "Mejor calidad de los resultados de los proyectos: tasa de retrabajo o revisiones tras la entrega", "en": "Better quality of project results: Rate of rework or revisions needed after delivery", "detalle": "Mide la efectividad del control de calidad contando revisiones después de terminar el proyecto." },
+        { "es": "Transferencia de conocimiento efectiva: opinión de interesados sobre accesibilidad y utilidad del conocimiento", "en": "Effective knowledge transfer: Stakeholder feedback on knowledge accessibility and utility", "detalle": "Recoge opiniones sobre disponibilidad y utilidad de los recursos de conocimiento en dirección de proyectos." },
+        { "es": "Mejor gestión de recursos: tasa de conflictos o sobreasignaciones resueltos", "en": "Enhanced resource management: Rate of resource conflicts or overallocation issues resolved", "detalle": "Mide qué tan eficientemente se manejan los conflictos de recursos para minimizar interrupciones." },
+        { "es": "Mayor alineación con objetivos estratégicos: porcentaje de proyectos alineados con metas estratégicas", "en": "Greater alignment with strategic objectives: Percentage of projects aligned with strategic organizational goals", "detalle": "Mide cuánto los proyectos apoyan la misión más amplia de la organización." }
+      ]
+    },
+    {
+      "nombre_es": "Grupos de actividades de implementación de la entrega de valor",
+      "nombre_en": "Implementing the Value Delivery Step (5 groups)",
+      "pagina": 225,
+      "items": [
+        { "es": "Establecer un marco integral de medición de valor", "en": "Establishing a Comprehensive Value Measurement Framework", "detalle": "Revisar resultados, método de datos y reporte del valor entregado." },
+        { "es": "Realizar análisis cuantitativo de impacto", "en": "Conducting Quantitative Impact Analysis", "detalle": "Recolección de datos, análisis de tendencias y reporte de hallazgos." },
+        { "es": "Evaluar la realización de beneficios esperados por los clientes", "en": "Evaluating PMO Customers' Expected Benefits Realization", "detalle": "Revisar expectativas, seguimiento, líneas base, casos de estudio y reporte de beneficios." },
+        { "es": "Sintetizar y comunicar los resultados de la entrega de valor", "en": "Synthesizing and Communicating PMO Value Delivery Results", "detalle": "Datos, narrativa, materiales, visualización, calendario, estrategia de comunicación y prioridades futuras." },
+        { "es": "Refinamiento iterativo y realineación de procesos", "en": "Iterative Refinement and Process Realignment", "detalle": "Brechas de valor, causas raíz, planes de acción, gestión del cambio y mejora continua." }
+      ]
+    },
+    {
+      "nombre_es": "Marco de medición de valor",
+      "nombre_en": "Establishing a Comprehensive Value Measurement Framework",
+      "pagina": 225,
+      "items": [
+        { "es": "Revisión de resultados", "en": "Outcomes review", "detalle": "Revisar los resultados esperados por servicio (SLA y expectativas) y crear indicadores medibles ligados a metas organizacionales." },
+        { "es": "Método de recolección de datos", "en": "Data collection method", "detalle": "Metodología consistente y confiable, centrada en métricas cuantitativas (ahorros, reducción de tiempo, productividad)." },
+        { "es": "Reporte del valor entregado", "en": "Value-delivered reporting", "detalle": "Formato estándar (tableros, tarjetas de puntuación, informes) con cadencia alineada a los ciclos de la organización." }
+      ]
+    },
+    {
+      "nombre_es": "Análisis cuantitativo de impacto",
+      "nombre_en": "Conducting Quantitative Impact Analysis",
+      "pagina": 225,
+      "items": [
+        { "es": "Recolección de datos", "en": "Data collection", "detalle": "Datos cuantitativos y evaluaciones de impacto financiero, traduciendo aportes a términos monetarios cuando sea posible." },
+        { "es": "Análisis de tendencias", "en": "Trend analysis", "detalle": "Patrones por servicios, tipos de proyecto o unidades; áreas de alto desempeño y de mejora." },
+        { "es": "Reporte de hallazgos", "en": "Report findings", "detalle": "Informes con visualizaciones, metodología y supuestos explícitos." }
+      ]
+    },
+    {
+      "nombre_es": "Evaluación de la realización de beneficios esperados por el cliente",
+      "nombre_en": "Evaluating PMO Customers' Expected Benefits Realization",
+      "pagina": 225,
+      "items": [
+        { "es": "Revisar expectativas", "en": "Revisit expectations", "detalle": "Lista de resultados esperados por grupo de clientes y clientes clave." },
+        { "es": "Proceso de seguimiento", "en": "Tracking process", "detalle": "Seguir el avance, por ejemplo con perfiles de beneficio por resultado (métricas, plazo, dependencias, supuestos)." },
+        { "es": "Establecer líneas base", "en": "Establish baselines", "detalle": "Análisis de antes y después de intervenciones importantes." },
+        { "es": "Casos de estudio", "en": "Case studies", "detalle": "Examinar casos representativos de alto valor y documentar factores de éxito." },
+        { "es": "Reporte de beneficios", "en": "Benefits reporting", "detalle": "Tarjetas de valor para el cliente, informes de realización de beneficios o casos." }
+      ]
+    },
+    {
+      "nombre_es": "Síntesis y comunicación de resultados de entrega de valor",
+      "nombre_en": "Synthesizing and Communicating PMO Value Delivery Results",
+      "pagina": 226,
+      "items": [
+        { "es": "Recolectar datos", "en": "Collect data", "detalle": "Reunir los datos de las actividades de valor: análisis cuantitativos, evaluaciones estratégicas, beneficios y auditorías." },
+        { "es": "Narrativa de valor", "en": "Value narrative", "detalle": "Contar cómo los servicios contribuyeron al éxito de proyectos y metas, más allá de los datos." },
+        { "es": "Materiales de comunicación", "en": "Communication materials", "detalle": "Resúmenes ejecutivos, informes técnicos y presentaciones adaptadas a cada grupo." },
+        { "es": "Visualización de datos", "en": "Data visualization", "detalle": "Infografías, tableros interactivos o videos." },
+        { "es": "Calendario de reportes", "en": "Reporting schedule", "detalle": "Actualizaciones mensuales, revisiones trimestrales e informes anuales." },
+        { "es": "Estrategia de comunicación", "en": "Communication strategy", "detalle": "Varios canales: boletines, intranet, asambleas, sesiones individuales." },
+        { "es": "Prioridades futuras", "en": "Future priorities", "detalle": "Pedir a los interesados dónde la PMO puede dar aún más valor." }
+      ]
+    },
+    {
+      "nombre_es": "Refinamiento iterativo y realineación de procesos",
+      "nombre_en": "Iterative Refinement and Process Realignment",
+      "pagina": 227,
+      "items": [
+        { "es": "Análisis de brechas de valor", "en": "Value gap analysis", "detalle": "Comparar resultados reales con los resultados esperados definidos en la propuesta de valor y, si hace falta, volver a pasos anteriores del PMO Value Ring." },
+        { "es": "Identificación de causas raíz", "en": "Root cause identification", "detalle": "Para cada discrepancia significativa, revisar supuestos de la propuesta de valor, el diseño del servicio o la operación." },
+        { "es": "Desarrollo de planes de acción", "en": "Action plan development", "detalle": "Ajustar la propuesta de valor, rediseñar servicios, modificar procesos de entrega y refinar métricas, priorizando por impacto y recursos." },
+        { "es": "Gestión del cambio", "en": "Change management", "detalle": "Proceso formal con plan de comunicaciones, capacitación y retroalimentación." },
+        { "es": "Mejora continua", "en": "Continuous improvement", "detalle": "Sesiones de lecciones aprendidas por iteración para refinar la estrategia." }
+      ]
+    },
+    {
+      "nombre_es": "Elementos que se pueden ajustar tras el análisis de brechas",
+      "nombre_en": "Action plan elements",
+      "pagina": 227,
+      "items": [
+        { "es": "Paso de propuesta de valor", "en": "Value proposition step", "detalle": "Alinear la propuesta con resultados realistas y necesidades cambiantes." },
+        { "es": "Paso de desarrollo del servicio", "en": "Service development step", "detalle": "Rediseñar servicios para entregar mejor el valor esperado." },
+        { "es": "Paso de entrega del servicio", "en": "Service delivery step", "detalle": "Modificar procesos para resolver cuellos de botella o ineficiencias. (El texto lo rotula como delivery; se refiere a la operación del servicio.)" },
+        { "es": "Mejora de métricas", "en": "Improving metrics", "detalle": "Refinar los indicadores y enfoques de medición del paso 9." }
+      ]
+    },
+    {
+      "nombre_es": "Niveles de interpretación de la autoevaluación (25-125 puntos)",
+      "nombre_en": "Scoring and Interpretation",
+      "pagina": 230,
+      "nota": "Cinco secciones de cinco preguntas.",
+      "items": [
+        { "es": "Excelente", "en": "Excellent", "detalle": "113 a 125 puntos." },
+        { "es": "Bueno", "en": "Good", "detalle": "98 a 112 puntos." },
+        { "es": "Promedio", "en": "Average", "detalle": "77 a 97 puntos." },
+        { "es": "Deficiente", "en": "Poor", "detalle": "51 a 76 puntos." },
+        { "es": "Crítico", "en": "Critical", "detalle": "25 a 50 puntos: empezar definiendo marcos de medición y metas con los interesados." }
+      ]
+    }
+  ],
+  "terminos": [
+    { "es": "Entrega de valor", "en": "Value delivery", "definicion": "Paso 9: realizar y demostrar con evidencia medible los beneficios que producen los servicios de la PMO en los resultados esperados." },
+    { "es": "Resultado esperado", "en": "Outcome", "definicion": "Beneficio concreto que el cliente espera de la PMO, alineado con sus necesidades y las metas estratégicas." },
+    { "es": "Realización de beneficios", "en": "Benefits realization", "definicion": "Seguimiento de si los beneficios esperados por el cliente se van logrando, con métricas, plazos y supuestos." },
+    { "es": "Línea base", "en": "Baseline", "definicion": "Medición previa a la intervención de la PMO que sirve para comparar antes y después." },
+    { "es": "Análisis de brechas de valor", "en": "Value gap analysis", "definicion": "Comparación entre los resultados esperados en la propuesta de valor y los resultados reales medidos." },
+    { "es": "Análisis de causa raíz", "en": "Root cause analysis", "definicion": "Búsqueda del motivo de fondo de una discrepancia, revisando supuestos, diseño u operación." }
+  ],
+  "trampas": [
+    "Confundir entregar valor con que el valor sea reconocido: el paso 9 prueba con datos que se logró; el paso 10 verifica que los clientes lo perciben y lo aprecian.",
+    "Creer que la satisfacción del cliente solo pertenece al paso 10: en el paso 9 se mide satisfacción con resultados específicos, no con la percepción general de valor.",
+    "Confundir indicadores de entrega del servicio (paso 7) con indicadores de valor (paso 9): el primero evalúa cómo se presta el servicio; el segundo, qué resultado produce.",
+    "Medir sin línea base: sin comparar con el antes no se puede atribuir el cambio a la PMO.",
+    "Quedarse en los datos: el capítulo exige una narrativa que explique cómo los servicios contribuyeron."
+  ],
+  "reflexion": [
+    "¿Qué resultados concretos podría demostrar hoy la oficina de proyectos de tu entidad con datos, no con opiniones?",
+    "¿Existen líneas base (por ejemplo plazos o retrabajo) que permitan comparar antes y después de una intervención de la PMO?",
+    "Si los resultados medidos no coinciden con lo prometido, ¿qué paso revisarías primero: la propuesta, el diseño del servicio o la operación?"
+  ],
+  "paso": {
+    "numero": 9,
+    "objetivo": "Medir y demostrar con indicadores tangibles que los servicios de la PMO lograron los resultados esperados por los clientes y la organización.",
+    "entradas": [
+      "Servicios mejorados y en operación (pasos 6 a 8)",
+      "Resultados esperados definidos en la propuesta de valor y expectativas de los clientes",
+      "Líneas base y datos de desempeño"
+    ],
+    "actividades": [
+      "Establecer el marco de medición de valor (resultados, método de datos, reporte)",
+      "Realizar análisis cuantitativo de impacto",
+      "Evaluar la realización de beneficios esperados por los clientes",
+      "Sintetizar y comunicar los resultados",
+      "Refinar y realinear procesos según brechas de valor y causas raíz"
+    ],
+    "salidas": [
+      "Reportes de valor entregado y tarjetas de valor",
+      "Análisis de tendencias, antes y después y casos de estudio",
+      "Narrativa de valor y materiales de comunicación",
+      "Planes de acción para ajustar pasos anteriores"
+    ],
+    "conecta_con": "Entrega al paso 10 (reconocimiento del valor) una base de resultados medibles sobre la cual verificar cómo perciben y valoran los clientes ese valor."
+  },
+  "tarjetas": [
+    { "frente": "¿Qué es el paso 9 del volante?", "reverso": "Entrega de valor: demostrar con evidencia medible los resultados tangibles que logran los servicios de la PMO." },
+    { "frente": "¿Qué pregunta responde el paso 9?", "reverso": "¿Alcanzó la PMO sus metas y resultados prometidos? (evidencia objetiva)." },
+    { "frente": "¿Cuáles son los 7 tipos de indicadores de entrega de valor?", "reverso": "Impacto en desempeño, eficiencia operativa, gestión de costos, mitigación de riesgos, optimización de recursos, satisfacción del cliente y alineación estratégica." },
+    { "frente": "¿Cómo se entiende la satisfacción en el paso 9?", "reverso": "Satisfacción con los resultados específicos entregados, no con la percepción general de valor (paso 10)." },
+    { "frente": "Ejemplo de indicador de la tabla 22-1 para mejor calidad de resultados.", "reverso": "Tasa de retrabajo o revisiones necesarias después de la entrega." },
+    { "frente": "Ejemplo de indicador de la tabla 22-1 para mayor alineación estratégica.", "reverso": "Porcentaje de proyectos alineados con metas estratégicas." },
+    { "frente": "¿Cuáles son los 5 grupos de actividades del paso 9?", "reverso": "Marco de medición; análisis cuantitativo de impacto; realización de beneficios esperados; síntesis y comunicación; refinamiento y realineación." },
+    { "frente": "¿Para qué sirven las líneas base?", "reverso": "Para comparar antes y después de intervenciones de la PMO y atribuir el cambio." },
+    { "frente": "¿Qué es el análisis de brechas de valor?", "reverso": "Comparar los resultados esperados en la propuesta de valor con los resultados reales y, si hace falta, revisar pasos anteriores." },
+    { "frente": "¿Qué pasos anteriores pueden ajustarse tras una brecha de valor?", "reverso": "Propuesta de valor, desarrollo del servicio, operación del servicio y la propia medición." },
+    { "frente": "¿Qué debe acompañar a los datos al comunicar valor?", "reverso": "Una narrativa que explique cómo los servicios contribuyeron al éxito y a las metas." },
+    { "frente": "¿Qué calendario de reporte sugiere el libro?", "reverso": "Actualizaciones mensuales, revisiones trimestrales e informes anuales completos." },
+    { "frente": "¿Cuántas preguntas y qué rango tiene la autoevaluación del paso 9?", "reverso": "25 preguntas (5 secciones de 5); de 25 a 125 puntos." }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "La PMO de un hospital demuestra con datos que la tasa de retrabajo en proyectos bajó 30 % desde que presta su servicio de control de calidad. ¿Qué paso del volante ilustra?",
+      "opciones": ["Monitoreo del servicio", "Entrega de valor", "Reconocimiento del valor", "Construcción de conciencia"],
+      "correcta": 1,
+      "explicacion": "Medir un resultado tangible y cuantificable atribuible a la PMO es la entrega de valor (paso 9). El reconocimiento mide la percepción.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "La directiva pregunta: ¿los clientes sienten que la PMO es un socio valioso? ¿Qué paso responde mejor?",
+      "opciones": ["Paso 9, con indicadores cuantitativos", "Paso 10, con indicadores de percepción", "Paso 7, con SLA", "Paso 8, con madurez"],
+      "correcta": 1,
+      "explicacion": "La percepción de valor y la confianza se trabajan en el reconocimiento (paso 10). El paso 9 responde si se lograron metas.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "¿Cuál de estos indicadores corresponde a mitigación de riesgos en el paso 9?",
+      "opciones": ["Porcentaje de riesgos mitigados antes de afectar los resultados", "Frecuencia de reportes", "Tasa de asistencia a capacitaciones", "Tiempo de respuesta de soporte"],
+      "correcta": 0,
+      "explicacion": "Los indicadores de mitigación de riesgos incluyen el porcentaje de riesgos mitigados antes de afectar. Los otros ejemplos son de entrega del servicio.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Los datos muestran que los proyectos de la cartera no mejoraron como se prometió en la propuesta de valor. ¿Qué debe hacer la PMO según el capítulo?",
+      "opciones": ["Cambiar el informe para disimular", "Hacer análisis de brechas de valor y de causas raíz, y ajustar los pasos afectados", "Eliminar los indicadores", "Esperar al siguiente ciclo sin hacer nada"],
+      "correcta": 1,
+      "explicacion": "El quinto grupo de actividades pide analizar brechas, buscar causas raíz y elaborar planes de acción sobre propuesta, diseño, operación y métricas.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "En el paso 9, un indicador de satisfacción del cliente mide:",
+      "opciones": ["La percepción general de valor de la PMO", "La satisfacción con resultados específicos entregados, como calidad o costos", "La confianza en la reputación", "La participación en eventos"],
+      "correcta": 1,
+      "explicacion": "El libro precisa que la satisfacción del paso 9 está ligada a resultados concretos; la percepción general pertenece al paso 10.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Una PMO obtiene 90 puntos en la autoevaluación del paso 9. ¿En qué nivel está?",
+      "opciones": ["Excelente", "Bueno", "Promedio", "Deficiente"],
+      "correcta": 2,
+      "explicacion": "El nivel Promedio abarca 77 a 97 puntos. Bueno empieza en 98.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "¿Por qué es importante establecer líneas base antes de intervenir?",
+      "opciones": ["Para reducir el costo de los informes", "Para poder comparar antes y después y mostrar el cambio atribuible a la PMO", "Para evitar la comunicación con clientes", "Para sustituir los SLA"],
+      "correcta": 1,
+      "explicacion": "Los análisis de antes y después requieren una línea base. Sin ella, el cambio no se puede demostrar.",
+      "nivel": "comprender"
+    }
+  ]
+}

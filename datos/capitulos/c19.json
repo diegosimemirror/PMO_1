@@ -1,0 +1,277 @@
+{
+  "id": "c19",
+  "numero": 19,
+  "parte": 3,
+  "titulo_es": "Paso 6: Operación del servicio",
+  "titulo_en": "Step 6: Service Operation",
+  "paginas": "191-200",
+  "idea_central": "La operación del servicio es el momento en que la PMO cumple sus promesas: gestiona a diario la entrega de servicios, los acuerdos de nivel de servicio, las solicitudes, los recursos, la relación con clientes, los riesgos y el conocimiento.",
+  "por_que_importa": "Es el paso donde la PMO pasa de preparar a actuar y donde se gana (o se pierde) su reputación. Si los servicios no están disponibles, no son confiables o no cumplen la calidad prometida, ninguna estrategia ni propuesta de valor se sostiene. Para quien trabaja en una PMO, aquí se juega la confianza de los clientes.",
+  "resumen": [
+    "El paso 6 del volante (Service Operation) es el punto culminante de la estrategia, el diseño y la implementación previos. Consiste en ejecutar y gestionar día a día los servicios de la PMO, entregando valor tangible a la organización y a sus clientes. Funciona además como un campo de pruebas real: el contacto directo con los clientes genera aprendizajes para mejorar.",
+    "El libro organiza la implementación en siete grupos de actividades. El primero es la gestión diaria de la entrega: cumplir los procesos y estándares definidos, revisar la agenda y priorizar, mantener canales de comunicación, vigilar la entrega para detectar cuellos de botella y revisar el desempeño con registros y aprendizajes.",
+    "El segundo grupo es la ejecución de los acuerdos de nivel de servicio (SLA). Incluye revisiones periódicas con un tablero, un sistema para priorizar solicitudes según los compromisos, un proceso de escalamiento ante posibles incumplimientos, registros detallados, una cultura orientada al SLA y la gestión de excepciones cuando cumplir un SLA perjudica a otro servicio.",
+    "El tercer y cuarto grupo tratan las solicitudes y los recursos. Para las solicitudes: un sistema de seguimiento de punta a punta, un marco de priorización, tiempos de respuesta y resolución definidos, y escalamiento de lo extraordinario. Para los recursos: conocer el equipo (habilidades, disponibilidad, carga), asignar según prioridad y complejidad (también pensando en el desarrollo de las personas), balancear la carga y monitorear la utilización.",
+    "El quinto y sexto grupo se centran en el cliente y el riesgo. La PMO diseña un plan de comunicación por grupo de clientes, usa varios canales, pide y atiende retroalimentación, se posiciona como asesor de confianza, gestiona expectativas y cultiva la colaboración. En riesgos y problemas, necesita un marco de riesgos, un proceso de incidencias, un registro, planes de contingencia, comunicación transparente y análisis de patrones.",
+    "El séptimo grupo es la gestión del conocimiento y el desarrollo de capacidades: repositorio central, captura de lo aprendido en la operación, documentación de cada servicio, incorporación y capacitación cruzada del equipo, desarrollo y mentoría, cultura de aprendizaje y apoyo tecnológico (incluida la IA).",
+    "El capítulo cierra con una autoevaluación de 35 preguntas (7 secciones de 5, escala 1-5, total de 35 a 175 puntos) con cinco niveles de interpretación, y anuncia que el siguiente paso, el monitoreo, aporta el método para medir cómo se está desempeñando la entrega."
+  ],
+  "puntos_clave": [
+    "La operación del servicio es donde se materializan las promesas de la propuesta de valor; es el paso 6 de 10 del volante.",
+    "Es la transición de preparar a actuar: construye (o destruye) la reputación de la PMO por su entrega consistente, confiable y de calidad.",
+    "Son siete grupos de actividades: entrega diaria, SLA, solicitudes, recursos, cliente, riesgos y conocimiento.",
+    "Los SLA guían la priorización: los servicios con exigencias más estrictas o cerca de incumplir reciben atención primero.",
+    "Debe existir un proceso de escalamiento claro y conocido por todo el equipo para posibles incumplimientos de SLA.",
+    "La asignación de recursos considera habilidades y también el desarrollo profesional de las personas, lo que ayuda a la retención.",
+    "La comunicación con clientes se adapta a cada grupo y es de doble vía; la PMO aspira a ser asesor de confianza.",
+    "Los riesgos y problemas se comunican con transparencia, sin generar alarmas innecesarias.",
+    "El conocimiento capturado en la operación alimenta la documentación, la capacitación cruzada y la mejora futura.",
+    "Este paso solo ejecuta y gestiona; medir sistemáticamente el desempeño corresponde al paso 7 (monitoreo)."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Los siete grupos de actividades de la operación del servicio",
+      "nombre_en": "Implementing the Service Operation Step (7 activity groups)",
+      "pagina": 192,
+      "nota": "Regla para recordar: entrega diaria, SLA, solicitudes, recursos, cliente, riesgos, conocimiento. Va de lo operativo inmediato a lo que sostiene el servicio en el tiempo.",
+      "items": [
+        { "es": "Gestión diaria de la entrega de servicios", "en": "Daily PMO Service Delivery Management", "detalle": "Cumplir procesos y estándares, priorizar la agenda, mantener canales, vigilar la entrega y revisar el desempeño." },
+        { "es": "Ejecución de los acuerdos de nivel de servicio", "en": "Executing PMO Service-Level Agreements (SLAs)", "detalle": "Revisar SLA, priorizar según compromisos, escalar riesgos de incumplimiento, registrar y gestionar excepciones." },
+        { "es": "Manejo de solicitudes y consultas", "en": "Handling Service Requests and Inquiries", "detalle": "Seguimiento, priorización, tiempos de respuesta y escalamiento de lo extraordinario." },
+        { "es": "Asignación de recursos y gestión de la carga de trabajo", "en": "PMO Resource Allocation and Workload Management", "detalle": "Conocer al equipo, asignar con criterio, balancear la carga y monitorear la utilización." },
+        { "es": "Relación y comunicación con el cliente", "en": "PMO Customer Engagement and Communication", "detalle": "Plan y canales de comunicación, retroalimentación, asesor de confianza, expectativas y colaboración." },
+        { "es": "Gestión de riesgos y problemas", "en": "PMO Risk and Issue Management", "detalle": "Marco de riesgos, proceso de incidencias, registro, contingencias, transparencia y análisis de patrones." },
+        { "es": "Gestión del conocimiento y desarrollo de capacidades", "en": "Knowledge Management and Capacity Building", "detalle": "Repositorio, captura, documentación, incorporación, desarrollo, cultura de aprendizaje y tecnología." }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de la gestión diaria de la entrega",
+      "nombre_en": "Daily PMO Service Delivery Management",
+      "pagina": 191,
+      "items": [
+        { "es": "Entrega de los servicios", "en": "PMO services delivery", "detalle": "Cada servicio se entrega según su proceso definido, con la calidad y los SLA acordados en el desarrollo y la incorporación." },
+        { "es": "Gestión diaria del servicio", "en": "PMO service daily management", "detalle": "Empezar el día revisando el calendario de servicios y priorizando; equilibrar lo programado con lo imprevisto." },
+        { "es": "Canales de comunicación", "en": "Communication channels", "detalle": "Canales claros para solicitudes y contacto abierto con clientes (mesa de servicio, correo, reuniones periódicas)." },
+        { "es": "Monitoreo de la entrega", "en": "Delivery monitoring", "detalle": "Detectar problemas y cuellos de botella, resolver rápido y mantener informados a los clientes." },
+        { "es": "Revisión del desempeño de la entrega", "en": "Delivery performance review", "detalle": "Actualizar registros, preparar reportes diarios, informar al equipo y recoger lecciones aprendidas." }
+      ]
+    },
+    {
+      "nombre_es": "Actividades para ejecutar los SLA",
+      "nombre_en": "Executing PMO Service-Level Agreements (SLAs)",
+      "pagina": 193,
+      "items": [
+        { "es": "Revisiones periódicas de los SLA", "en": "SLA regular reviews", "detalle": "Revisar SLA y metas, apoyándose en un tablero con vista rápida del desempeño." },
+        { "es": "Priorización de solicitudes", "en": "Service request prioritization", "detalle": "Sistema que prioriza según compromisos; los de SLA más estricto o cerca del límite van primero." },
+        { "es": "Proceso de escalamiento", "en": "Escalation process", "detalle": "Pasos, responsables a notificar y acciones por nivel ante riesgo de incumplir un SLA." },
+        { "es": "Registros de SLA", "en": "SLA records", "detalle": "Registrar riesgos, acciones tomadas y resultados." },
+        { "es": "Cultura orientada al SLA", "en": "SLA-oriented culture", "detalle": "Reforzar la importancia de cumplir, reconocer logros y usar gestión visual como tableros de desempeño." },
+        { "es": "Gestión de excepciones", "en": "Exceptions management", "detalle": "Guías para decidir cuando cumplir un SLA compromete a otro o cambian las prioridades, pensando en el valor total." }
+      ]
+    },
+    {
+      "nombre_es": "Actividades para manejar solicitudes y consultas",
+      "nombre_en": "Handling Service Requests and Inquiries",
+      "pagina": 193,
+      "items": [
+        { "es": "Sistema de seguimiento de solicitudes", "en": "Request-tracking system", "detalle": "Desde el ingreso hasta la resolución: categorizar, asignar y ver el estado en tiempo real." },
+        { "es": "Priorización de solicitudes", "en": "Request prioritization", "detalle": "Marco que considera alineación con prioridades, impacto en el éxito de proyectos y rol del solicitante, sin descuidar al resto." },
+        { "es": "Tiempo de respuesta", "en": "Response time", "detalle": "SLA para respuesta inicial y resolución por tipo de solicitud, comunicados y monitoreados." },
+        { "es": "Solicitudes extraordinarias", "en": "Extraordinary requests", "detalle": "Escalamiento con criterios y ruta definidos, involucrando personal senior o expertos." }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de recursos y carga de trabajo",
+      "nombre_en": "PMO Resource Allocation and Workload Management",
+      "pagina": 194,
+      "items": [
+        { "es": "Conjunto de recursos de la PMO", "en": "PMO resource pool", "detalle": "Visión actualizada de habilidades, disponibilidad y carga, considerando licencias y capacitación." },
+        { "es": "Asignación de recursos", "en": "Resource allocation", "detalle": "Emparejar tareas con personas según prioridad, complejidad, pericia y necesidades de desarrollo." },
+        { "es": "Gestión de la carga de trabajo", "en": "Workload management", "detalle": "Repartir equitativamente, evitar sobre y subutilización y reasignar dinámicamente." },
+        { "es": "Comunicación del equipo", "en": "PMO team communication", "detalle": "Reuniones diarias o semanales para revisar cargas y resolver problemas de capacidad." },
+        { "es": "Monitoreo de la utilización de recursos", "en": "Resource utilization monitoring", "detalle": "Buscar patrones que justifiquen más recursos, capacitación o mejoras de proceso." }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de relación y comunicación con el cliente",
+      "nombre_en": "PMO Customer Engagement and Communication",
+      "pagina": 195,
+      "items": [
+        { "es": "Estrategia de comunicación", "en": "Communication strategy", "detalle": "Plan con puntos de contacto por grupo de clientes (por ejemplo semanal, mensual, trimestral)." },
+        { "es": "Canales de comunicación", "en": "Communication channels", "detalle": "Variedad de canales (boletines, intranet, reuniones, plataformas) que faciliten la doble vía." },
+        { "es": "Retroalimentación del cliente", "en": "Customer feedback", "detalle": "Pedirla de forma regular (encuestas, conversaciones, sesiones) y actuar rápido." },
+        { "es": "Rol de asesor de confianza", "en": "Trusted advisor role", "detalle": "Aportar ideas, recomendaciones y guía estratégica más allá de los servicios definidos." },
+        { "es": "Gestión de expectativas", "en": "Expectation management", "detalle": "Ser claro sobre lo que la PMO puede y no puede hacer; comunicar problemas con un plan." },
+        { "es": "Cultura de colaboración", "en": "Collaboration culture", "detalle": "Que los clientes vean a la PMO como socio para lograr metas." }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de riesgos y problemas",
+      "nombre_en": "PMO Risk and Issue Management",
+      "pagina": 195,
+      "items": [
+        { "es": "Marco de gestión de riesgos", "en": "Risk management framework", "detalle": "Identificación, evaluación, mitigación y monitoreo para cada servicio." },
+        { "es": "Gestión de problemas", "en": "Issue management", "detalle": "Definir qué es un problema, cómo se reporta, quién lo atiende y cómo se comunica la solución." },
+        { "es": "Registro de riesgos y problemas", "en": "Risk and issue log", "detalle": "Registro vivo para seguir amenazas y desafíos y aprender de lo resuelto." },
+        { "es": "Plan de contingencia", "en": "Contingency plan", "detalle": "Pasos concretos si un riesgo de alto impacto se materializa; se prueban y actualizan." },
+        { "es": "Comunicación transparente", "en": "Transparent communication", "detalle": "Informar a los clientes sin crear alarmas innecesarias." },
+        { "es": "Análisis de patrones", "en": "Analyze patterns", "detalle": "Buscar causas de fondo y problemas sistémicos para mejoras de largo plazo." },
+        { "es": "Desarrollo del equipo PMO", "en": "PMO team development", "detalle": "Cultura proactiva: reportar temprano, capacitar en riesgos y tratarlos en las reuniones." }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de conocimiento y desarrollo de capacidades",
+      "nombre_en": "Knowledge Management and Capacity Building",
+      "pagina": 196,
+      "items": [
+        { "es": "Sistema de gestión del conocimiento", "en": "Knowledge management system", "detalle": "Repositorio central de procesos, buenas prácticas, lecciones y conocimiento por servicio." },
+        { "es": "Captura de conocimiento", "en": "Knowledge capture", "detalle": "Sesiones de cierre, retrospectivas y registro fácil de aprendizajes." },
+        { "es": "Documentación del servicio", "en": "Service documentation", "detalle": "Mapas de proceso, ayudas de trabajo, guías de solución de problemas y preguntas frecuentes." },
+        { "es": "Incorporación de miembros", "en": "PMO team member onboarding", "detalle": "Enfoque estructurado y capacitación cruzada para cubrir todos los servicios." },
+        { "es": "Desarrollo de miembros", "en": "PMO team member development", "detalle": "Evaluar brechas, planes de formación y mentoría entre menos y más experimentados." },
+        { "es": "Cultura de aprendizaje", "en": "Learning culture", "detalle": "Tiempo y recursos para tendencias, certificaciones y conferencias." },
+        { "es": "Apoyo tecnológico", "en": "Technology support", "detalle": "Herramientas de colaboración, plataformas de aprendizaje o bases de conocimiento con IA." }
+      ]
+    },
+    {
+      "nombre_es": "Secciones de la autoevaluación (35 preguntas)",
+      "nombre_en": "Self-assessment sections",
+      "pagina": 197,
+      "nota": "Siete secciones de cinco preguntas, calificadas de 1 a 5. Reproducen los siete grupos de actividades.",
+      "items": [
+        { "es": "Sección 1: gestión diaria de la entrega", "en": "Section 1: Daily PMO Service Delivery Management", "detalle": "5 preguntas." },
+        { "es": "Sección 2: ejecución de los SLA", "en": "Section 2: Executing PMO SLAs", "detalle": "5 preguntas." },
+        { "es": "Sección 3: solicitudes y consultas", "en": "Section 3: Handling Service Requests and Inquiries", "detalle": "5 preguntas." },
+        { "es": "Sección 4: recursos y carga de trabajo", "en": "Section 4: PMO Resource Allocation and Workload Management", "detalle": "5 preguntas." },
+        { "es": "Sección 5: relación y comunicación con el cliente", "en": "Section 5: PMO Customer Engagement and Communication", "detalle": "5 preguntas." },
+        { "es": "Sección 6: riesgos y problemas", "en": "Section 6: PMO Risk and Issue Management", "detalle": "5 preguntas." },
+        { "es": "Sección 7: conocimiento y capacidades", "en": "Section 7: Knowledge Management and Capacity Building", "detalle": "5 preguntas." }
+      ]
+    },
+    {
+      "nombre_es": "Niveles de interpretación de la autoevaluación (35-175 puntos)",
+      "nombre_en": "Scoring and Interpretation",
+      "pagina": 199,
+      "items": [
+        { "es": "Excelente", "en": "Excellent", "detalle": "154 a 175 puntos: la PMO sobresale; seguir innovando y refinando." },
+        { "es": "Bueno", "en": "Good", "detalle": "131 a 153 puntos: efectiva, con áreas por mejorar." },
+        { "es": "Promedio", "en": "Average", "detalle": "102 a 130 puntos: procesos básicos existen, hacen falta mejoras importantes." },
+        { "es": "Deficiente", "en": "Poor", "detalle": "68 a 101 puntos: brechas críticas que requieren atención inmediata para evitar interrupciones." },
+        { "es": "Crítico", "en": "Critical", "detalle": "35 a 67 puntos: acción urgente para establecer capacidades básicas y estabilizar la entrega." }
+      ]
+    }
+  ],
+  "terminos": [
+    { "es": "Operación del servicio", "en": "Service operation", "definicion": "Paso 6 del volante: ejecución y gestión diaria de los servicios de la PMO, donde se materializa el valor prometido." },
+    { "es": "Acuerdo de nivel de servicio (SLA)", "en": "Service-level agreement (SLA)", "definicion": "Compromiso con metas de desempeño que la PMO se obliga a cumplir en cada servicio; guía la priorización y la medición." },
+    { "es": "Escalamiento", "en": "Escalation", "definicion": "Ruta definida para elevar un caso (riesgo de incumplir un SLA o solicitud compleja) a niveles con más autoridad o pericia." },
+    { "es": "Gestión de excepciones", "en": "Exceptions management", "definicion": "Criterios para decidir en situaciones especiales, por ejemplo cuando cumplir un SLA perjudica a otro servicio." },
+    { "es": "Asesor de confianza", "en": "Trusted advisor", "definicion": "Rol en que el equipo de la PMO aporta ideas y guía estratégica al cliente, además de entregar servicios." },
+    { "es": "Capacitación cruzada", "en": "Cross-training", "definicion": "Formar a miembros del equipo en varios servicios para que la PMO pueda cubrir ausencias." },
+    { "es": "Gestión visual", "en": "Visual management", "definicion": "Uso de tableros de desempeño de SLA a la vista para mantener los compromisos presentes en el trabajo diario." }
+  ],
+  "trampas": [
+    "Confundir operar con monitorear: este paso gestiona y entrega a diario; el sistema formal de indicadores, reportes y revisión de SLA pertenece al paso 7.",
+    "Pensar que priorizar solo por el cargo del solicitante es suficiente; el marco debe ponderar también alineación estratégica e impacto, sin desatender al resto.",
+    "Creer que asignar recursos es solo emparejar habilidades: el texto añade el desarrollo del equipo y la retención como criterios.",
+    "Ocultar los problemas para no alarmar; lo recomendado es comunicar con transparencia y sin dramatismo para construir confianza.",
+    "Tratar la operación como rutina sin aprendizaje: el libro la presenta como campo de pruebas que alimenta la mejora continua."
+  ],
+  "reflexion": [
+    "En tu entidad, ¿qué servicios de la PMO tienen SLA explícitos y cuáles se atienden por costumbre? ¿Qué pasaría si se escalaran los casos en riesgo?",
+    "¿Cómo se priorizan hoy las solicitudes que llegan a la oficina de proyectos? ¿Pesa más el rango del solicitante o el impacto en la entidad?",
+    "¿Qué conocimiento se pierde cuando una persona clave del equipo se ausenta o se va, y qué capacitación cruzada ayudaría?",
+    "¿Qué riesgos de servicio (por ejemplo falta de personal o de presupuesto) tendrían contingencia ensayada?"
+  ],
+  "paso": {
+    "numero": 6,
+    "objetivo": "Ejecutar y gestionar día a día los servicios de la PMO con la calidad y los SLA acordados, de modo que la propuesta de valor se haga realidad.",
+    "entradas": [
+      "Servicios desarrollados e incorporados (pasos 4 y 5): procesos, estándares y SLA definidos",
+      "Propuesta de valor y expectativas de los clientes (pasos 2 y 3)",
+      "Equipo, recursos y herramientas disponibles de la PMO"
+    ],
+    "actividades": [
+      "Gestionar la entrega diaria de los servicios",
+      "Ejecutar los SLA (revisión, priorización, escalamiento, registros, excepciones)",
+      "Atender solicitudes y consultas",
+      "Asignar recursos y balancear la carga de trabajo",
+      "Mantener la relación y la comunicación con los clientes",
+      "Gestionar riesgos y problemas",
+      "Gestionar el conocimiento y desarrollar capacidades del equipo"
+    ],
+    "salidas": [
+      "Servicios entregados con calidad y a tiempo (inferido)",
+      "Registros de servicio, de SLA y de riesgos y problemas",
+      "Retroalimentación e insumos de aprendizaje de la operación",
+      "Conocimiento documentado y equipo desarrollado"
+    ],
+    "conecta_con": "Entrega al paso 7 (monitoreo del servicio) la operación en marcha y sus datos, para medir sistemáticamente el desempeño frente a los SLA."
+  },
+  "tarjetas": [
+    { "frente": "¿Qué representa el paso 6 del volante?", "reverso": "La operación del servicio: ejecutar y gestionar día a día los servicios de la PMO, donde se cumplen las promesas de valor." },
+    { "frente": "¿Cuáles son los 7 grupos de actividades de la operación del servicio?", "reverso": "Entrega diaria; SLA; solicitudes y consultas; recursos y carga; relación con el cliente; riesgos y problemas; conocimiento y capacidades." },
+    { "frente": "¿Por qué la operación es un campo de pruebas?", "reverso": "Porque el contacto directo con clientes revela qué funciona y qué no, y alimenta la mejora continua." },
+    { "frente": "¿Qué tipo de solicitudes se priorizan primero respecto a los SLA?", "reverso": "Las de SLA más estrictos o cercanas a su umbral de incumplimiento." },
+    { "frente": "¿Qué debe incluir un proceso de escalamiento de SLA?", "reverso": "Pasos a seguir, quién debe ser notificado y qué acciones tomar en cada nivel." },
+    { "frente": "¿Qué es la gestión de excepciones?", "reverso": "Guías para decidir cuando cumplir un SLA compromete otro servicio o cambian las prioridades de la organización." },
+    { "frente": "¿Qué factores considera el marco de priorización de solicitudes?", "reverso": "Alineación con prioridades de la organización, impacto en el éxito de proyectos y rol del solicitante, sin descuidar a los demás." },
+    { "frente": "Además de las habilidades, ¿qué considera la asignación de recursos?", "reverso": "Prioridad y complejidad del servicio y las necesidades de desarrollo profesional del equipo (ayuda a la satisfacción y retención)." },
+    { "frente": "¿Qué rol aspira a tener la PMO con sus clientes clave?", "reverso": "Asesor de confianza (trusted advisor): aporta ideas y guía, no solo servicios." },
+    { "frente": "¿Cómo se comunican los riesgos y problemas a los clientes?", "reverso": "Con transparencia y sin alarmas innecesarias, mostrando cómo se atienden." },
+    { "frente": "¿Qué debe contener la documentación de un servicio?", "reverso": "Mapas de proceso, ayudas de trabajo, guías de solución de problemas y preguntas frecuentes." },
+    { "frente": "¿Cuántas preguntas tiene la autoevaluación y cuál es el puntaje máximo?", "reverso": "35 preguntas (7 secciones de 5), escala 1-5, máximo 175 puntos." },
+    { "frente": "¿Cuáles son los 5 niveles de la autoevaluación del paso 6?", "reverso": "Excelente (154-175), Bueno (131-153), Promedio (102-130), Deficiente (68-101) y Crítico (35-67)." }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Al comenzar la jornada, la líder de una PMO ve que dos solicitudes tienen SLA con plazos distintos: una se vence hoy y otra en tres días. Dispone de un solo analista. Según el enfoque del capítulo, ¿qué debería guiar su decisión?",
+      "opciones": ["Atender primero la solicitud del cliente de mayor jerarquía, sin importar plazos", "Un sistema de priorización basado en los compromisos de SLA, que da atención a lo que se acerca al umbral", "Atender por orden de llegada para ser equitativa", "Dejar la decisión al analista según su preferencia"],
+      "correcta": 1,
+      "explicacion": "El libro pide mantener y aplicar de forma consistente un sistema de priorización según SLA. Las otras opciones ignoran los compromisos o improvisan.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Qué marca la diferencia principal entre el paso 6 (operación) y el paso 7 (monitoreo)?",
+      "opciones": ["El paso 6 mide los resultados; el paso 7 entrega los servicios", "El paso 6 gestiona y entrega a diario los servicios; el paso 7 mide sistemáticamente el desempeño", "Ambos son idénticos pero en distinta etapa del año", "El paso 6 mejora la madurez; el paso 7 cierra el ciclo"],
+      "correcta": 1,
+      "explicacion": "La operación ejecuta la entrega; el monitoreo establece indicadores, reportes y revisión de SLA. La mejora de madurez es el paso 8.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Una analista clave de la PMO anuncia una licencia prolongada y varios servicios dependen solo de ella. ¿Qué práctica del paso 6 habría reducido más este riesgo?",
+      "opciones": ["Un tablero de gamificación", "Capacitación cruzada y documentación de cada servicio", "Reducir el número de SLA", "Cambiar los canales de comunicación"],
+      "correcta": 1,
+      "explicacion": "El grupo de conocimiento y capacidades incluye incorporación y capacitación cruzada y documentación, para que la PMO cubra servicios aun si faltan personas clave.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Un servicio está por incumplir su SLA porque otro servicio, más urgente para la organización, absorbe al equipo. ¿Qué actividad del capítulo aplica?",
+      "opciones": ["Gestión de excepciones, con guías para decidir pensando en el valor total", "Cultura orientada al SLA, ignorando el conflicto", "Captura de conocimiento", "Monitoreo de utilización de recursos únicamente"],
+      "correcta": 0,
+      "explicacion": "La gestión de excepciones trata justo los casos en que cumplir un SLA puede perjudicar otro o cambian las prioridades. Las demás no resuelven el conflicto.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Cuál de las siguientes NO es una actividad listada para la relación y comunicación con el cliente?",
+      "opciones": ["Gestión de expectativas", "Rol de asesor de confianza", "Plan de contingencia", "Cultura de colaboración"],
+      "correcta": 2,
+      "explicacion": "El plan de contingencia pertenece al grupo de riesgos y problemas. Las otras tres son actividades del grupo de relación con el cliente.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una PMO obtiene 120 puntos en la autoevaluación de operación del servicio. ¿Cómo se interpreta?",
+      "opciones": ["Excelente", "Bueno", "Promedio: procesos básicos con mejoras importantes necesarias", "Crítico"],
+      "correcta": 2,
+      "explicacion": "Entre 102 y 130 puntos es nivel Promedio. Bueno empieza en 131 y Excelente en 154.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Un director pide que la PMO no informe a los clientes sobre un riesgo de retraso del servicio para evitar preocupaciones. ¿Qué recomienda el capítulo?",
+      "opciones": ["Ocultarlo hasta que ocurra", "Comunicarlo con transparencia, sin generar alarmas innecesarias, junto con cómo se atiende", "Esperar a la revisión anual", "Delegarlo al cliente"],
+      "correcta": 1,
+      "explicacion": "El libro sostiene que informar con transparencia construye confianza y refleja un enfoque proactivo, cuidando el tono.",
+      "nivel": "aplicar"
+    }
+  ]
+}

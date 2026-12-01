@@ -1,0 +1,827 @@
+{
+ "id": "x2",
+ "numero": null,
+ "parte": 4,
+ "titulo_es": "Apéndice X2: Evaluación de expectativas del cliente de la PMO",
+ "titulo_en": "Appendix X2: PMO Customer Expectation Assessment",
+ "paginas": "253-274",
+ "idea_central": "Una lista de 30 resultados posibles que se usa para entrevistar a los clientes, detectar sus necesidades más urgentes y elegir, para cada una, los servicios de PMO con más probabilidad de resolverla.",
+ "por_que_importa": "Evita armar el portafolio de servicios por modelos genéricos o por costumbre. Al partir de lo que el cliente necesita, la PMO decide dónde poner sus recursos y puede justificar cada servicio con un resultado esperado. En una entidad pública sirve para ordenar un diagnóstico inicial.",
+ "resumen": [
+  "La evaluación continúa el enfoque centrado en el cliente del libro. Propone 30 resultados que una PMO podría generar, construidos a partir de la experiencia de PMO de distintas regiones e industrias: multinacionales, gobierno, organizaciones sin fines de lucro y pymes.",
+  "Cada resultado se presenta con tres partes. La evidencia de necesidad (evidence of need) describe los síntomas que sugieren que el cliente tiene ese problema. Las preguntas al cliente (how to question the customer) son tres preguntas, marcadas a, b y c, para abrir la conversación. Los servicios recomendados (recommended services) indican qué servicios de PMO aportan más a ese resultado.",
+  "Cómo se aplica: se usa en entrevistas o encuestas con los clientes de la PMO para identificar sus prioridades. El libro la describe como un enfoque estructurado de evaluación de necesidades que evita pasar por alto áreas críticas. No define una fórmula de puntaje. Si se quiere puntuar, esa regla tendría que fijarla cada PMO (interpretación mía).",
+  "Cómo se interpreta: los resultados que el cliente marca como más urgentes pasan a primer plano. Luego se buscan los servicios que más veces aparecen asociados a esos resultados. Esto permite priorizar y alinear servicios con resultados concretos.",
+  "La correspondencia resultado a servicios convierte la lista en una hoja de ruta: pasa de diagnóstico a guía de implementación. Los servicios se citan por su número del catálogo de 26 servicios (por ejemplo, Servicio 9 es Methodologies and Frameworks Management).",
+  "Los servicios que más se repiten como respuesta son el 9 (Methodologies and Frameworks, 9 resultados), el 19 (Performance Management, 8) y el 16, el 17 y el 26 (Data Analytics and Reporting, Issue Management y Stakeholder Engagement, 7 cada uno). Este conteo lo hice yo sobre la tabla; el libro no lo calcula."
+ ],
+ "puntos_clave": [
+  "La lista tiene 30 resultados; cada uno trae evidencia de necesidad, tres preguntas al cliente y servicios recomendados.",
+  "Sirve para entrevistar o encuestar a clientes y descubrir cuáles son sus necesidades más urgentes.",
+  "Se parte del resultado que el cliente quiere y se llega al servicio, no al revés.",
+  "Los servicios recomendados salen del análisis de los servicios de PMO más comunes en el mundo.",
+  "Un mismo servicio responde a muchos resultados; por eso conviene contar cuáles se repiten al priorizar.",
+  "Un mismo resultado suele requerir varios servicios a la vez, de niveles estratégico, táctico y operativo.",
+  "La herramienta permite construir un portafolio de servicios atado a necesidades de la organización.",
+  "Es un diagnóstico y, por la correspondencia con servicios, también una guía de desarrollo de la PMO."
+ ],
+ "listas": [
+  {
+   "nombre_es": "Las tres partes de cada resultado evaluado",
+   "nombre_en": "Structure of each outcome",
+   "pagina": 253,
+   "items": [
+    {
+     "es": "Evidencia de necesidad",
+     "en": "Evidence of need",
+     "detalle": "Señales o síntomas que sugieren que el cliente enfrenta ese problema; ayudan a detectar puntos de dolor antes de que se declaren."
+    },
+    {
+     "es": "Cómo preguntar al cliente",
+     "en": "How to question the customer",
+     "detalle": "Tres preguntas guía (a, b, c) que abren la conversación sobre necesidades, retos y expectativas."
+    },
+    {
+     "es": "Servicios recomendados",
+     "en": "Recommended services",
+     "detalle": "Servicios de PMO con más potencial de generar ese resultado, con una frase de por qué."
+    }
+   ]
+  },
+  {
+   "nombre_es": "Los 30 resultados posibles de una PMO",
+   "nombre_en": "The 30 potential PMO outcomes",
+   "pagina": 254,
+   "nota": "Los nombres comienzan con Better, Enhanced, Greater, Higher, Improved, Increased, More, Reduction o Stronger. La evidencia de necesidad está resumida con mis palabras.",
+   "items": [
+    {
+     "es": "1. Mayor disponibilidad de recursos calificados",
+     "en": "Better Availability of Skilled Resources",
+     "detalle": "Evidencia de necesidad: Cuesta encontrar y retener gerentes de programas y proyectos capacitados."
+    },
+    {
+     "es": "2. Mejor gestión del cambio organizacional",
+     "en": "Better Organizational Change Management",
+     "detalle": "Evidencia de necesidad: Resistencia al cambio, procesos alterados y baja eficiencia en las transiciones."
+    },
+    {
+     "es": "3. Mejor control sobre los equipos de proyecto",
+     "en": "Better Control Over Project Teams",
+     "detalle": "Evidencia de necesidad: Falta de rendición de cuentas, líneas de reporte poco claras y dificultad para dirigir equipos."
+    },
+    {
+     "es": "4. Mejor definición de roles y responsabilidades",
+     "en": "Better Definition of Roles and Responsibilities",
+     "detalle": "Evidencia de necesidad: Confusión, funciones superpuestas e ineficiencias en los equipos."
+    },
+    {
+     "es": "5. Mejor priorización de proyectos",
+     "en": "Better Project Prioritization",
+     "detalle": "Evidencia de necesidad: Recursos mal asignados, prioridades en conflicto y falta de foco en proyectos de alto impacto."
+    },
+    {
+     "es": "6. Mejor calidad de los resultados de proyectos",
+     "en": "Better Quality of Project Results",
+     "detalle": "Evidencia de necesidad: Entregables deficientes, interesados insatisfechos y daño a la reputación."
+    },
+    {
+     "es": "7. Mejor gestión del talento",
+     "en": "Better Talent Management",
+     "detalle": "Evidencia de necesidad: Alta rotación y dificultad para atraer y retener gerentes de proyecto."
+    },
+    {
+     "es": "8. Transferencia de conocimiento eficaz",
+     "en": "Effective Knowledge Transfer",
+     "detalle": "Evidencia de necesidad: Prácticas inconsistentes, pérdida de conocimiento cuando se van las personas y poca experiencia compartida."
+    },
+    {
+     "es": "9. Toma de decisiones mejorada",
+     "en": "Enhanced Decision-Making",
+     "detalle": "Evidencia de necesidad: Decisiones poco informadas por falta de datos de proyecto exactos y actualizados."
+    },
+    {
+     "es": "10. Mejor experiencia del cliente del proyecto",
+     "en": "Enhanced Project Customer Experience",
+     "detalle": "Evidencia de necesidad: Baja satisfacción del cliente por mala entrega y expectativas no cumplidas."
+    },
+    {
+     "es": "11. Mejor gestión de recursos",
+     "en": "Enhanced Resource Management",
+     "detalle": "Evidencia de necesidad: Asignación ineficiente, recursos subutilizados o sobrecargados y cuellos de botella."
+    },
+    {
+     "es": "12. Mayor alineación con los objetivos estratégicos",
+     "en": "Greater Alignment With Strategic Objectives",
+     "detalle": "Evidencia de necesidad: Proyectos que no aportan a las metas, prioridades desalineadas e inversiones desperdiciadas."
+    },
+    {
+     "es": "13. Mayor integración entre áreas de la organización",
+     "en": "Greater Integration Among Organizational Areas",
+     "detalle": "Evidencia de necesidad: Poca colaboración entre áreas, ejecución desarticulada y capacidades sin aprovechar."
+    },
+    {
+     "es": "14. Mayor retorno de la inversión (ROI)",
+     "en": "Higher Return on Investment (ROI)",
+     "detalle": "Evidencia de necesidad: ROI bajo, imposibilidad de demostrar el valor de los proyectos y falta de crecimiento."
+    },
+    {
+     "es": "15. Mejor disponibilidad de información",
+     "en": "Improved Availability of Information",
+     "detalle": "Evidencia de necesidad: Acceso limitado a la información de proyectos, con decisiones tardías o mal informadas."
+    },
+    {
+     "es": "16. Mejor colaboración y comunicación",
+     "en": "Improved Collaboration and Communication",
+     "detalle": "Evidencia de necesidad: Malentendidos, falta de transparencia y colaboración débil entre equipos e interesados."
+    },
+    {
+     "es": "17. Mayor compromiso organizacional con los resultados",
+     "en": "Improved Organizational Commitment to Results",
+     "detalle": "Evidencia de necesidad: Poco foco en los resultados, rendición de cuentas insuficiente y cultura de desempeño débil."
+    },
+    {
+     "es": "18. Mejor gestión del presupuesto de proyectos",
+     "en": "Improved Project Budget Management",
+     "detalle": "Evidencia de necesidad: Sobrecostos frecuentes e ineficiencias financieras en la ejecución."
+    },
+    {
+     "es": "19. Mejores relaciones con los clientes de proyectos",
+     "en": "Improved Project Customer Relationships",
+     "detalle": "Evidencia de necesidad: Relaciones tensas por expectativas incumplidas y mala comunicación."
+    },
+    {
+     "es": "20. Mejor gestión del desempeño",
+     "en": "Improved Performance Management",
+     "detalle": "Evidencia de necesidad: Sin seguimiento del desempeño, los problemas pasan inadvertidos y los resultados son pobres."
+    },
+    {
+     "es": "21. Mayores tasas de éxito",
+     "en": "Improved Success Rates",
+     "detalle": "Evidencia de necesidad: Fracasos, retrasos, plazos incumplidos y sobrecostos frecuentes."
+    },
+    {
+     "es": "22. Mayor confiabilidad de la información entregada",
+     "en": "Improved Reliability of Information Provided",
+     "detalle": "Evidencia de necesidad: Datos imprecisos, desactualizados o inconsistentes que llevan a malas decisiones."
+    },
+    {
+     "es": "23. Mejor participación de los interesados",
+     "en": "Improved Stakeholder Engagement",
+     "detalle": "Evidencia de necesidad: Interesados desconectados, sin respaldo y con expectativas desalineadas."
+    },
+    {
+     "es": "24. Mayor aprendizaje organizacional",
+     "en": "Increased Organizational Learning",
+     "detalle": "Evidencia de necesidad: Se repiten errores y no se aprovechan éxitos pasados por mala gestión del conocimiento."
+    },
+    {
+     "es": "25. Mayor productividad en los proyectos",
+     "en": "Increased Productivity on Projects",
+     "detalle": "Evidencia de necesidad: Bajo rendimiento de equipos, procesos ineficientes y resultados por debajo de lo posible."
+    },
+    {
+     "es": "26. Mayor visibilidad del avance de los proyectos",
+     "en": "Increased Visibility of Project Progress",
+     "detalle": "Evidencia de necesidad: Poca claridad sobre el estado, lo que genera decisiones sin información y posibles retrasos."
+    },
+    {
+     "es": "27. Pronósticos de proyecto más precisos",
+     "en": "More Accurate Project Forecasting",
+     "detalle": "Evidencia de necesidad: Pronósticos erróneos que producen sobrecostos y plazos incumplidos."
+    },
+    {
+     "es": "28. Reducción de la exposición al riesgo",
+     "en": "Reduction of Risk Exposure",
+     "detalle": "Evidencia de necesidad: Mucha incertidumbre y contratiempos inesperados que dañan los resultados."
+    },
+    {
+     "es": "29. Mayor gobernanza y cumplimiento",
+     "en": "Stronger Governance and Compliance",
+     "detalle": "Evidencia de necesidad: Incumplimiento de normas o políticas internas, con multas o daño reputacional."
+    },
+    {
+     "es": "30. Reducción del ciclo de vida del proyecto",
+     "en": "Reduction of Project Life Cycle",
+     "detalle": "Evidencia de necesidad: Proyectos largos, resultados tardíos y lentitud para llegar al mercado."
+    }
+   ]
+  },
+  {
+   "nombre_es": "Catálogo de los 26 servicios (numeración usada en las recomendaciones)",
+   "nombre_en": "The 26 PMO services",
+   "pagina": 254,
+   "nota": "Estratégicos 1-7, tácticos 8-12, operativos 13-26.",
+   "items": [
+    {
+     "es": "1. Asesoría al nivel ejecutivo",
+     "en": "Advice to Executive Level",
+     "detalle": "Nivel de servicio: estratégico."
+    },
+    {
+     "es": "2. Gestión de la realización de beneficios",
+     "en": "Benefits Realization Management",
+     "detalle": "Nivel de servicio: estratégico."
+    },
+    {
+     "es": "3. Fomento de la cultura de proyectos",
+     "en": "Foster Project Culture",
+     "detalle": "Nivel de servicio: estratégico."
+    },
+    {
+     "es": "4. Supervisión de la gobernanza",
+     "en": "Governance Oversight",
+     "detalle": "Nivel de servicio: estratégico."
+    },
+    {
+     "es": "5. Gestión del cambio organizacional",
+     "en": "Organizational Change Management",
+     "detalle": "Nivel de servicio: estratégico."
+    },
+    {
+     "es": "6. Gestión de portafolios",
+     "en": "Portfolio Management",
+     "detalle": "Nivel de servicio: estratégico."
+    },
+    {
+     "es": "7. Apoyo a la planificación estratégica",
+     "en": "Strategic Planning Support",
+     "detalle": "Nivel de servicio: estratégico."
+    },
+    {
+     "es": "8. Gestión del conocimiento",
+     "en": "Knowledge Management",
+     "detalle": "Nivel de servicio: táctico."
+    },
+    {
+     "es": "9. Gestión de metodologías y marcos",
+     "en": "Methodologies and Frameworks Management",
+     "detalle": "Nivel de servicio: táctico."
+    },
+    {
+     "es": "10. Gestión de recursos",
+     "en": "Resource Management",
+     "detalle": "Nivel de servicio: táctico."
+    },
+    {
+     "es": "11. Gestión de sistemas y herramientas",
+     "en": "Systems and Tools Management",
+     "detalle": "Nivel de servicio: táctico."
+    },
+    {
+     "es": "12. Capacitación y desarrollo",
+     "en": "Training and Development",
+     "detalle": "Nivel de servicio: táctico."
+    },
+    {
+     "es": "13. Evaluaciones de auditoría",
+     "en": "Audit Assessments",
+     "detalle": "Nivel de servicio: operativo."
+    },
+    {
+     "es": "14. Gestión del control de cambios",
+     "en": "Change Control Management",
+     "detalle": "Nivel de servicio: operativo."
+    },
+    {
+     "es": "15. Gestión de la relación con el cliente",
+     "en": "Customer Relationship Management",
+     "detalle": "Nivel de servicio: operativo."
+    },
+    {
+     "es": "16. Análisis de datos y reportes",
+     "en": "Data Analytics and Reporting",
+     "detalle": "Nivel de servicio: operativo."
+    },
+    {
+     "es": "17. Gestión de problemas (issues)",
+     "en": "Issue Management",
+     "detalle": "Nivel de servicio: operativo."
+    },
+    {
+     "es": "18. Mentoría y coaching",
+     "en": "Mentoring and Coaching",
+     "detalle": "Nivel de servicio: operativo."
+    },
+    {
+     "es": "19. Gestión del desempeño",
+     "en": "Performance Management",
+     "detalle": "Nivel de servicio: operativo."
+    },
+    {
+     "es": "20. Gestión de programas",
+     "en": "Program Management",
+     "detalle": "Nivel de servicio: operativo."
+    },
+    {
+     "es": "21. Gestión de proyectos",
+     "en": "Project Management",
+     "detalle": "Nivel de servicio: operativo."
+    },
+    {
+     "es": "22. Servicios de apoyo a proyectos",
+     "en": "Project Support Services",
+     "detalle": "Nivel de servicio: operativo."
+    },
+    {
+     "es": "23. Aseguramiento de la calidad",
+     "en": "Quality Assurance",
+     "detalle": "Nivel de servicio: operativo."
+    },
+    {
+     "es": "24. Gestión de riesgos",
+     "en": "Risk Management",
+     "detalle": "Nivel de servicio: operativo."
+    },
+    {
+     "es": "25. Servicios especializados",
+     "en": "Specialized Services",
+     "detalle": "Nivel de servicio: operativo."
+    },
+    {
+     "es": "26. Participación de interesados",
+     "en": "Stakeholder Engagement",
+     "detalle": "Nivel de servicio: operativo."
+    }
+   ]
+  }
+ ],
+ "mapa_expectativas": [
+  {
+   "expectativa_es": "Mayor disponibilidad de recursos calificados",
+   "expectativa_en": "Better Availability of Skilled Resources",
+   "servicios": [
+    "Servicio 10 - Gestión de recursos (Resource Management)",
+    "Servicio 12 - Capacitación y desarrollo (Training and Development)",
+    "Servicio 18 - Mentoría y coaching (Mentoring and Coaching)"
+   ]
+  },
+  {
+   "expectativa_es": "Mejor gestión del cambio organizacional",
+   "expectativa_en": "Better Organizational Change Management",
+   "servicios": [
+    "Servicio 3 - Fomento de la cultura de proyectos (Foster Project Culture)",
+    "Servicio 5 - Gestión del cambio organizacional (Organizational Change Management)",
+    "Servicio 26 - Participación de interesados (Stakeholder Engagement)"
+   ]
+  },
+  {
+   "expectativa_es": "Mejor control sobre los equipos de proyecto",
+   "expectativa_en": "Better Control Over Project Teams",
+   "servicios": [
+    "Servicio 9 - Gestión de metodologías y marcos (Methodologies and Frameworks Management)",
+    "Servicio 10 - Gestión de recursos (Resource Management)",
+    "Servicio 19 - Gestión del desempeño (Performance Management)",
+    "Servicio 21 - Gestión de proyectos (Project Management)"
+   ]
+  },
+  {
+   "expectativa_es": "Mejor definición de roles y responsabilidades",
+   "expectativa_en": "Better Definition of Roles and Responsibilities",
+   "servicios": [
+    "Servicio 4 - Supervisión de la gobernanza (Governance Oversight)",
+    "Servicio 9 - Gestión de metodologías y marcos (Methodologies and Frameworks Management)"
+   ]
+  },
+  {
+   "expectativa_es": "Mejor priorización de proyectos",
+   "expectativa_en": "Better Project Prioritization",
+   "servicios": [
+    "Servicio 1 - Asesoría al nivel ejecutivo (Advice to Executive Level)",
+    "Servicio 2 - Gestión de la realización de beneficios (Benefits Realization Management)",
+    "Servicio 6 - Gestión de portafolios (Portfolio Management)",
+    "Servicio 7 - Apoyo a la planificación estratégica (Strategic Planning Support)"
+   ]
+  },
+  {
+   "expectativa_es": "Mejor calidad de los resultados de proyectos",
+   "expectativa_en": "Better Quality of Project Results",
+   "servicios": [
+    "Servicio 9 - Gestión de metodologías y marcos (Methodologies and Frameworks Management)",
+    "Servicio 13 - Evaluaciones de auditoría (Audit Assessments)",
+    "Servicio 19 - Gestión del desempeño (Performance Management)",
+    "Servicio 23 - Aseguramiento de la calidad (Quality Assurance)",
+    "Servicio 25 - Servicios especializados (Specialized Services)"
+   ]
+  },
+  {
+   "expectativa_es": "Mejor gestión del talento",
+   "expectativa_en": "Better Talent Management",
+   "servicios": [
+    "Servicio 10 - Gestión de recursos (Resource Management)",
+    "Servicio 12 - Capacitación y desarrollo (Training and Development)",
+    "Servicio 18 - Mentoría y coaching (Mentoring and Coaching)"
+   ]
+  },
+  {
+   "expectativa_es": "Transferencia de conocimiento eficaz",
+   "expectativa_en": "Effective Knowledge Transfer",
+   "servicios": [
+    "Servicio 8 - Gestión del conocimiento (Knowledge Management)",
+    "Servicio 9 - Gestión de metodologías y marcos (Methodologies and Frameworks Management)",
+    "Servicio 12 - Capacitación y desarrollo (Training and Development)",
+    "Servicio 18 - Mentoría y coaching (Mentoring and Coaching)"
+   ]
+  },
+  {
+   "expectativa_es": "Toma de decisiones mejorada",
+   "expectativa_en": "Enhanced Decision-Making",
+   "servicios": [
+    "Servicio 1 - Asesoría al nivel ejecutivo (Advice to Executive Level)",
+    "Servicio 4 - Supervisión de la gobernanza (Governance Oversight)",
+    "Servicio 7 - Apoyo a la planificación estratégica (Strategic Planning Support)",
+    "Servicio 16 - Análisis de datos y reportes (Data Analytics and Reporting)"
+   ]
+  },
+  {
+   "expectativa_es": "Mejor experiencia del cliente del proyecto",
+   "expectativa_en": "Enhanced Project Customer Experience",
+   "servicios": [
+    "Servicio 15 - Gestión de la relación con el cliente (Customer Relationship Management)",
+    "Servicio 17 - Gestión de problemas (issues) (Issue Management)",
+    "Servicio 23 - Aseguramiento de la calidad (Quality Assurance)",
+    "Servicio 26 - Participación de interesados (Stakeholder Engagement)"
+   ]
+  },
+  {
+   "expectativa_es": "Mejor gestión de recursos",
+   "expectativa_en": "Enhanced Resource Management",
+   "servicios": [
+    "Servicio 6 - Gestión de portafolios (Portfolio Management)",
+    "Servicio 10 - Gestión de recursos (Resource Management)",
+    "Servicio 14 - Gestión del control de cambios (Change Control Management)",
+    "Servicio 19 - Gestión del desempeño (Performance Management)"
+   ]
+  },
+  {
+   "expectativa_es": "Mayor alineación con los objetivos estratégicos",
+   "expectativa_en": "Greater Alignment With Strategic Objectives",
+   "servicios": [
+    "Servicio 1 - Asesoría al nivel ejecutivo (Advice to Executive Level)",
+    "Servicio 2 - Gestión de la realización de beneficios (Benefits Realization Management)",
+    "Servicio 4 - Supervisión de la gobernanza (Governance Oversight)",
+    "Servicio 6 - Gestión de portafolios (Portfolio Management)",
+    "Servicio 7 - Apoyo a la planificación estratégica (Strategic Planning Support)"
+   ]
+  },
+  {
+   "expectativa_es": "Mayor integración entre áreas de la organización",
+   "expectativa_en": "Greater Integration Among Organizational Areas",
+   "servicios": [
+    "Servicio 3 - Fomento de la cultura de proyectos (Foster Project Culture)",
+    "Servicio 11 - Gestión de sistemas y herramientas (Systems and Tools Management)",
+    "Servicio 26 - Participación de interesados (Stakeholder Engagement)"
+   ]
+  },
+  {
+   "expectativa_es": "Mayor retorno de la inversión (ROI)",
+   "expectativa_en": "Higher Return on Investment (ROI)",
+   "servicios": [
+    "Servicio 2 - Gestión de la realización de beneficios (Benefits Realization Management)",
+    "Servicio 6 - Gestión de portafolios (Portfolio Management)",
+    "Servicio 19 - Gestión del desempeño (Performance Management)",
+    "Servicio 20 - Gestión de programas (Program Management)"
+   ]
+  },
+  {
+   "expectativa_es": "Mejor disponibilidad de información",
+   "expectativa_en": "Improved Availability of Information",
+   "servicios": [
+    "Servicio 11 - Gestión de sistemas y herramientas (Systems and Tools Management)",
+    "Servicio 16 - Análisis de datos y reportes (Data Analytics and Reporting)",
+    "Servicio 22 - Servicios de apoyo a proyectos (Project Support Services)"
+   ]
+  },
+  {
+   "expectativa_es": "Mejor colaboración y comunicación",
+   "expectativa_en": "Improved Collaboration and Communication",
+   "servicios": [
+    "Servicio 3 - Fomento de la cultura de proyectos (Foster Project Culture)",
+    "Servicio 11 - Gestión de sistemas y herramientas (Systems and Tools Management)",
+    "Servicio 26 - Participación de interesados (Stakeholder Engagement)"
+   ]
+  },
+  {
+   "expectativa_es": "Mayor compromiso organizacional con los resultados",
+   "expectativa_en": "Improved Organizational Commitment to Results",
+   "servicios": [
+    "Servicio 1 - Asesoría al nivel ejecutivo (Advice to Executive Level)",
+    "Servicio 2 - Gestión de la realización de beneficios (Benefits Realization Management)",
+    "Servicio 3 - Fomento de la cultura de proyectos (Foster Project Culture)",
+    "Servicio 6 - Gestión de portafolios (Portfolio Management)",
+    "Servicio 19 - Gestión del desempeño (Performance Management)"
+   ]
+  },
+  {
+   "expectativa_es": "Mejor gestión del presupuesto de proyectos",
+   "expectativa_en": "Improved Project Budget Management",
+   "servicios": [
+    "Servicio 14 - Gestión del control de cambios (Change Control Management)",
+    "Servicio 16 - Análisis de datos y reportes (Data Analytics and Reporting)",
+    "Servicio 17 - Gestión de problemas (issues) (Issue Management)",
+    "Servicio 19 - Gestión del desempeño (Performance Management)",
+    "Servicio 21 - Gestión de proyectos (Project Management)",
+    "Servicio 22 - Servicios de apoyo a proyectos (Project Support Services)",
+    "Servicio 25 - Servicios especializados (Specialized Services)"
+   ]
+  },
+  {
+   "expectativa_es": "Mejores relaciones con los clientes de proyectos",
+   "expectativa_en": "Improved Project Customer Relationships",
+   "servicios": [
+    "Servicio 15 - Gestión de la relación con el cliente (Customer Relationship Management)",
+    "Servicio 17 - Gestión de problemas (issues) (Issue Management)",
+    "Servicio 19 - Gestión del desempeño (Performance Management)",
+    "Servicio 26 - Participación de interesados (Stakeholder Engagement)"
+   ]
+  },
+  {
+   "expectativa_es": "Mejor gestión del desempeño",
+   "expectativa_en": "Improved Performance Management",
+   "servicios": [
+    "Servicio 13 - Evaluaciones de auditoría (Audit Assessments)",
+    "Servicio 16 - Análisis de datos y reportes (Data Analytics and Reporting)",
+    "Servicio 17 - Gestión de problemas (issues) (Issue Management)",
+    "Servicio 19 - Gestión del desempeño (Performance Management)",
+    "Servicio 20 - Gestión de programas (Program Management)",
+    "Servicio 21 - Gestión de proyectos (Project Management)",
+    "Servicio 22 - Servicios de apoyo a proyectos (Project Support Services)"
+   ]
+  },
+  {
+   "expectativa_es": "Mayores tasas de éxito",
+   "expectativa_en": "Improved Success Rates",
+   "servicios": [
+    "Servicio 5 - Gestión del cambio organizacional (Organizational Change Management)",
+    "Servicio 8 - Gestión del conocimiento (Knowledge Management)",
+    "Servicio 9 - Gestión de metodologías y marcos (Methodologies and Frameworks Management)",
+    "Servicio 14 - Gestión del control de cambios (Change Control Management)",
+    "Servicio 17 - Gestión de problemas (issues) (Issue Management)",
+    "Servicio 20 - Gestión de programas (Program Management)",
+    "Servicio 21 - Gestión de proyectos (Project Management)",
+    "Servicio 24 - Gestión de riesgos (Risk Management)",
+    "Servicio 25 - Servicios especializados (Specialized Services)"
+   ]
+  },
+  {
+   "expectativa_es": "Mayor confiabilidad de la información entregada",
+   "expectativa_en": "Improved Reliability of Information Provided",
+   "servicios": [
+    "Servicio 11 - Gestión de sistemas y herramientas (Systems and Tools Management)",
+    "Servicio 16 - Análisis de datos y reportes (Data Analytics and Reporting)",
+    "Servicio 23 - Aseguramiento de la calidad (Quality Assurance)"
+   ]
+  },
+  {
+   "expectativa_es": "Mejor participación de los interesados",
+   "expectativa_en": "Improved Stakeholder Engagement",
+   "servicios": [
+    "Servicio 5 - Gestión del cambio organizacional (Organizational Change Management)",
+    "Servicio 15 - Gestión de la relación con el cliente (Customer Relationship Management)",
+    "Servicio 26 - Participación de interesados (Stakeholder Engagement)"
+   ]
+  },
+  {
+   "expectativa_es": "Mayor aprendizaje organizacional",
+   "expectativa_en": "Increased Organizational Learning",
+   "servicios": [
+    "Servicio 8 - Gestión del conocimiento (Knowledge Management)",
+    "Servicio 12 - Capacitación y desarrollo (Training and Development)",
+    "Servicio 13 - Evaluaciones de auditoría (Audit Assessments)",
+    "Servicio 18 - Mentoría y coaching (Mentoring and Coaching)"
+   ]
+  },
+  {
+   "expectativa_es": "Mayor productividad en los proyectos",
+   "expectativa_en": "Increased Productivity on Projects",
+   "servicios": [
+    "Servicio 9 - Gestión de metodologías y marcos (Methodologies and Frameworks Management)",
+    "Servicio 10 - Gestión de recursos (Resource Management)",
+    "Servicio 11 - Gestión de sistemas y herramientas (Systems and Tools Management)",
+    "Servicio 22 - Servicios de apoyo a proyectos (Project Support Services)",
+    "Servicio 25 - Servicios especializados (Specialized Services)"
+   ]
+  },
+  {
+   "expectativa_es": "Mayor visibilidad del avance de los proyectos",
+   "expectativa_en": "Increased Visibility of Project Progress",
+   "servicios": [
+    "Servicio 11 - Gestión de sistemas y herramientas (Systems and Tools Management)",
+    "Servicio 16 - Análisis de datos y reportes (Data Analytics and Reporting)",
+    "Servicio 26 - Participación de interesados (Stakeholder Engagement)"
+   ]
+  },
+  {
+   "expectativa_es": "Pronósticos de proyecto más precisos",
+   "expectativa_en": "More Accurate Project Forecasting",
+   "servicios": [
+    "Servicio 9 - Gestión de metodologías y marcos (Methodologies and Frameworks Management)",
+    "Servicio 16 - Análisis de datos y reportes (Data Analytics and Reporting)",
+    "Servicio 22 - Servicios de apoyo a proyectos (Project Support Services)",
+    "Servicio 24 - Gestión de riesgos (Risk Management)",
+    "Servicio 25 - Servicios especializados (Specialized Services)"
+   ]
+  },
+  {
+   "expectativa_es": "Reducción de la exposición al riesgo",
+   "expectativa_en": "Reduction of Risk Exposure",
+   "servicios": [
+    "Servicio 4 - Supervisión de la gobernanza (Governance Oversight)",
+    "Servicio 13 - Evaluaciones de auditoría (Audit Assessments)",
+    "Servicio 17 - Gestión de problemas (issues) (Issue Management)",
+    "Servicio 24 - Gestión de riesgos (Risk Management)"
+   ]
+  },
+  {
+   "expectativa_es": "Mayor gobernanza y cumplimiento",
+   "expectativa_en": "Stronger Governance and Compliance",
+   "servicios": [
+    "Servicio 4 - Supervisión de la gobernanza (Governance Oversight)",
+    "Servicio 9 - Gestión de metodologías y marcos (Methodologies and Frameworks Management)",
+    "Servicio 13 - Evaluaciones de auditoría (Audit Assessments)",
+    "Servicio 14 - Gestión del control de cambios (Change Control Management)"
+   ]
+  },
+  {
+   "expectativa_es": "Reducción del ciclo de vida del proyecto",
+   "expectativa_en": "Reduction of Project Life Cycle",
+   "servicios": [
+    "Servicio 9 - Gestión de metodologías y marcos (Methodologies and Frameworks Management)",
+    "Servicio 10 - Gestión de recursos (Resource Management)",
+    "Servicio 14 - Gestión del control de cambios (Change Control Management)",
+    "Servicio 17 - Gestión de problemas (issues) (Issue Management)",
+    "Servicio 21 - Gestión de proyectos (Project Management)",
+    "Servicio 22 - Servicios de apoyo a proyectos (Project Support Services)",
+    "Servicio 25 - Servicios especializados (Specialized Services)"
+   ]
+  }
+ ],
+ "terminos": [
+  {
+   "es": "Evidencia de necesidad",
+   "en": "Evidence of need",
+   "definicion": "Síntoma observable que sugiere que el cliente tiene un problema en un área; permite detectar el punto de dolor sin esperar a que lo exprese."
+  },
+  {
+   "es": "Resultado de la PMO",
+   "en": "PMO outcome",
+   "definicion": "Cambio que el cliente quiere ver gracias a la PMO, por ejemplo mejores decisiones o menos sobrecostos. Es el punto de partida de la evaluación."
+  },
+  {
+   "es": "Servicios recomendados",
+   "en": "Recommended services",
+   "definicion": "Servicios del catálogo de 26 que más contribuyen a un resultado dado, según la experiencia global de las PMO."
+  },
+  {
+   "es": "Cliente de la PMO",
+   "en": "PMO customer",
+   "definicion": "Persona o área a quien la PMO presta servicios; en la evaluación se la entrevista o encuesta para hallar sus prioridades."
+  }
+ ],
+ "trampas": [
+  "Pensar que cada resultado tiene un único servicio: casi todos tienen entre 2 y 9 servicios recomendados.",
+  "Empezar por la lista de servicios que la PMO ya ofrece. La herramienta pide empezar por lo que el cliente necesita.",
+  "Creer que el libro define una escala de puntaje para esta evaluación. En este apéndice no hay una; solo entrevistas y priorización.",
+  "Confundir este apéndice con el X3: X2 mide expectativas de clientes y recomienda servicios; X3 mide qué tan maduros son los servicios que ya existen."
+ ],
+ "reflexion": [
+  "¿Cuáles de los 30 resultados son los más urgentes para las áreas usuarias de su entidad? ¿Cómo lo sabría sin suponer?",
+  "Si dos o tres resultados prioritarios apuntan al mismo servicio, ¿está su PMO ofreciendo ese servicio hoy? ¿Con qué calidad?",
+  "¿Qué síntomas de la evidencia de necesidad ya ve en su organización, por ejemplo falta de información confiable o sobrecostos?"
+ ],
+ "tarjetas": [
+  {
+   "frente": "¿Cuántos resultados posibles lista el Apéndice X2?",
+   "reverso": "30 resultados de PMO."
+  },
+  {
+   "frente": "¿Cuáles son las tres partes de cada resultado del X2?",
+   "reverso": "Evidencia de necesidad, cómo preguntar al cliente (3 preguntas) y servicios recomendados."
+  },
+  {
+   "frente": "¿Para qué se usa la evaluación de expectativas del cliente?",
+   "reverso": "Para entrevistar o encuestar a los clientes, hallar sus prioridades y elegir los servicios de PMO que las atiendan."
+  },
+  {
+   "frente": "¿Qué es la evidencia de necesidad?",
+   "reverso": "Síntomas que sugieren que el cliente tiene un problema en un área concreta."
+  },
+  {
+   "frente": "¿De dónde salen los servicios recomendados?",
+   "reverso": "Del análisis de los servicios de PMO más comunes en el mundo, según la comunidad global."
+  },
+  {
+   "frente": "¿Qué servicios recomienda el X2 para Better Project Prioritization?",
+   "reverso": "1 Advice to Executive Level, 2 Benefits Realization, 6 Portfolio Management y 7 Strategic Planning Support."
+  },
+  {
+   "frente": "¿Qué servicios recomienda para Enhanced Decision-Making?",
+   "reverso": "1 Advice to Executive Level, 4 Governance Oversight, 7 Strategic Planning Support y 16 Data Analytics and Reporting."
+  },
+  {
+   "frente": "¿Qué servicios recomienda para Higher ROI?",
+   "reverso": "2 Benefits Realization, 6 Portfolio Management, 19 Performance Management y 20 Program Management."
+  },
+  {
+   "frente": "¿Qué servicios recomienda para Stronger Governance and Compliance?",
+   "reverso": "4 Governance Oversight, 9 Methodologies and Frameworks, 13 Audit Assessments y 14 Change Control."
+  },
+  {
+   "frente": "¿Qué servicios recomienda para Reduction of Risk Exposure?",
+   "reverso": "4 Governance Oversight, 13 Audit Assessments, 17 Issue Management y 24 Risk Management."
+  },
+  {
+   "frente": "¿Qué resultado tiene más servicios recomendados (9)?",
+   "reverso": "Improved Success Rates: servicios 5, 8, 9, 14, 17, 20, 21, 24 y 25."
+  },
+  {
+   "frente": "¿Qué ventaja da partir del resultado y no del servicio?",
+   "reverso": "El portafolio de servicios queda atado a necesidades reales y no a modelos genéricos de PMO."
+  }
+ ],
+ "preguntas": [
+  {
+   "enunciado": "La PMO de un hospital público va a diseñar su portafolio de servicios. El director propone copiar el catálogo de otra institución. Según el X2, ¿qué debería hacer primero la PMO?",
+   "opciones": [
+    "Implementar los 26 servicios para no dejar vacíos",
+    "Entrevistar a sus clientes con la lista de resultados para hallar sus necesidades más urgentes",
+    "Elegir los servicios con mayor nivel de madurez posible",
+    "Contratar a especialistas externos para cada servicio"
+   ],
+   "correcta": 1,
+   "explicacion": "El X2 sirve para entrevistar o encuestar a los clientes y descubrir sus prioridades; los servicios se eligen después según esos resultados. Copiar un catálogo o implementar todo contradice el enfoque centrado en el cliente.",
+   "nivel": "aplicar"
+  },
+  {
+   "enunciado": "¿Cuántos resultados contiene la evaluación de expectativas del cliente del X2?",
+   "opciones": [
+    "20",
+    "26",
+    "30",
+    "12"
+   ],
+   "correcta": 2,
+   "explicacion": "La lista trae 30 resultados. El número 26 corresponde a los servicios, no a los resultados.",
+   "nivel": "recordar"
+  },
+  {
+   "enunciado": "Un gerente dice que sus proyectos tienen sobrecostos frecuentes y poca visibilidad del gasto. ¿Qué parte de cada resultado del X2 describe ese tipo de síntomas?",
+   "opciones": [
+    "Los servicios recomendados",
+    "Las preguntas al cliente",
+    "La evidencia de necesidad",
+    "El nivel de madurez"
+   ],
+   "correcta": 2,
+   "explicacion": "La evidencia de necesidad recoge los síntomas que sugieren un problema. Las preguntas profundizan, los servicios resuelven y la madurez pertenece al X3.",
+   "nivel": "comprender"
+  },
+  {
+   "enunciado": "Un cliente prioriza dos resultados: Enhanced Decision-Making e Improved Availability of Information. ¿Qué servicio aparece recomendado en ambos?",
+   "opciones": [
+    "Servicio 16, Data Analytics and Reporting",
+    "Servicio 18, Mentoring and Coaching",
+    "Servicio 24, Risk Management",
+    "Servicio 12, Training and Development"
+   ],
+   "correcta": 0,
+   "explicacion": "El servicio 16 está en las dos listas porque da datos oportunos y exactos. Los demás no figuran en esos resultados.",
+   "nivel": "aplicar"
+  },
+  {
+   "enunciado": "¿Cuál es la diferencia principal entre el X2 y el X3?",
+   "opciones": [
+    "X2 mide madurez de servicios y X3 mide expectativas de clientes",
+    "X2 recoge expectativas de clientes y recomienda servicios; X3 mide la madurez de los servicios",
+    "Ambos miden lo mismo con distinta escala",
+    "X2 es para PMO estratégicas y X3 para operativas"
+   ],
+   "correcta": 1,
+   "explicacion": "El X2 parte de lo que el cliente espera y propone servicios. El X3 evalúa en qué nivel de madurez está cada servicio ya existente.",
+   "nivel": "comprender"
+  },
+  {
+   "enunciado": "Una PMO descubre que cinco de los resultados prioritarios de sus clientes apuntan al servicio 19. ¿Qué conclusión es razonable?",
+   "opciones": [
+    "Que debe eliminar el servicio 19",
+    "Que el servicio 19 es candidato a priorizarse o fortalecerse",
+    "Que ya alcanzó el nivel 5 de madurez",
+    "Que no necesita otros servicios"
+   ],
+   "correcta": 1,
+   "explicacion": "Un servicio que responde a muchos resultados prioritarios merece atención. No implica madurez ni que otros sobren.",
+   "nivel": "aplicar"
+  },
+  {
+   "enunciado": "¿Qué servicios recomienda el X2 para Better Definition of Roles and Responsibilities?",
+   "opciones": [
+    "4 Governance Oversight y 9 Methodologies and Frameworks",
+    "10 Resource Management y 12 Training",
+    "6 Portfolio y 7 Strategic Planning",
+    "23 Quality Assurance y 24 Risk"
+   ],
+   "correcta": 0,
+   "explicacion": "La gobernanza define roles en distintos niveles y las metodologías estandarizadas incluyen roles claros. Es uno de los resultados con menos servicios (dos).",
+   "nivel": "recordar"
+  }
+ ]
+}

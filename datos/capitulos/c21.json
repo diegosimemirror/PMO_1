@@ -1,0 +1,240 @@
+{
+  "id": "c21",
+  "numero": 21,
+  "parte": 3,
+  "titulo_es": "Paso 8: Mejora del servicio",
+  "titulo_en": "Step 8: Service Improvement",
+  "paginas": "211-219",
+  "idea_central": "La mejora del servicio eleva la madurez de cada servicio de la PMO mediante un ciclo de evaluar, analizar brechas, planificar una hoja de ruta, implementar mejoras y transicionar a la operación.",
+  "por_que_importa": "Sirve para pasar de servicios básicos a servicios sofisticados que anticipen necesidades futuras. La madurez de los servicios aumenta la probabilidad de lograr los resultados esperados y muestra evidencia de progreso para asegurar apoyo y recursos.",
+  "resumen": [
+    "El paso 8 (Service Improvement) es un enfoque estructurado para aumentar la madurez, eficacia y valor de los servicios de la PMO. Funciona como ciclo continuo de evaluación, planificación, implementación y revisión, usando datos, retroalimentación de clientes, comparaciones con estándares de la industria y prácticas emergentes.",
+    "Mejorar puede significar refinar servicios existentes, desarrollar nuevos o retirar los obsoletos. Suele requerir colaboración entre áreas y cambios en procesos, herramientas o habilidades. El resultado esperado son servicios más sofisticados, mejor alineados con la estrategia, más eficientes y más eficaces.",
+    "El primer grupo de actividades es la evaluación de madurez: se evalúa cada servicio con un modelo de madurez de la PMO con criterios por nivel, y se documenta como línea base. El libro aclara que los modelos de madurez organizacional (de portafolios, programas y proyectos) y los de la PMO son instrumentos distintos: el segundo mide la sofisticación con que se presta cada servicio. El apéndice X3 ofrece una evaluación para 26 servicios comunes.",
+    "Después viene el análisis de brechas y oportunidades: comparar el estado actual con el deseado, priorizar según impacto, alineación con necesidades y estrategia, complejidad y recursos, analizar interdependencias, buscar victorias rápidas, hacer un análisis de factibilidad (costo-beneficio) y reportar la propuesta.",
+    "Con eso se elabora la hoja de ruta (objetivos medibles, enfoque por fases, cronograma, responsables, recursos y la integración con la madurez global de la PMO en el marco PMO Value Ring) y se implementan las iniciativas con un equipo, planes detallados con planificación gradual, pilotos, gestión del cambio, flexibilidad, métricas y gestión de riesgos.",
+    "Se gestionan la retroalimentación y las lecciones aprendidas durante la implementación, y finalmente se transiciona a la operación o la incorporación (onboarding) con criterios claros, plan de transición, apoyo continuo, revisiones de servicio, comunicación al cliente y plan de mejora continua.",
+    "La autoevaluación tiene 30 preguntas (6 secciones de 5; 30 a 150 puntos). Se anuncia que el siguiente paso trata sobre el valor real que los servicios generan."
+  ],
+  "puntos_clave": [
+    "La mejora del servicio busca aumentar la madurez de los servicios, no solo corregir fallas puntuales.",
+    "Es un ciclo continuo: evaluar, planificar, implementar y revisar.",
+    "Mejorar puede ser refinar, crear nuevos servicios o retirar servicios obsoletos.",
+    "Un modelo de madurez de la PMO evalúa servicios; un modelo organizacional evalúa la madurez en portafolios, programas y proyectos.",
+    "El apéndice X3 evalúa la madurez de los 26 servicios más comunes.",
+    "Se priorizan oportunidades por impacto, necesidades del cliente, alineación estratégica, complejidad y recursos, y se buscan victorias rápidas.",
+    "La hoja de ruta se hace por fases: victorias rápidas, mejoras de mediano plazo y cambios transformacionales de largo plazo.",
+    "Se planifica con detalle el corto plazo (por ejemplo 3-6 meses) y de forma más flexible el largo plazo (planificación gradual).",
+    "Se recomienda probar con pilotos representativos antes del despliegue completo.",
+    "La transición a operación u onboarding requiere criterios, plan, apoyo continuo y revisiones."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Los seis grupos de actividades de la mejora del servicio",
+      "nombre_en": "Implementing the Service Improvement Step (6 groups)",
+      "pagina": 212,
+      "nota": "Secuencia lógica: diagnosticar, analizar brechas, planificar, ejecutar, aprender, transicionar.",
+      "items": [
+        { "es": "Evaluación integral de la madurez de los servicios", "en": "Conducting a Comprehensive PMO Service Maturity Assessment", "detalle": "Evaluar cada servicio con un modelo y reportar como línea base." },
+        { "es": "Análisis de brechas de madurez y oportunidades de mejora", "en": "Analyzing Maturity Gaps and PMO Service Improvement Opportunities", "detalle": "Comparar estado actual y deseado, priorizar y justificar." },
+        { "es": "Desarrollo de la hoja de ruta de mejora", "en": "Developing a PMO Service Improvement Roadmap", "detalle": "Objetivos, fases, cronograma, responsables y recursos." },
+        { "es": "Implementación de las iniciativas de mejora", "en": "Implementing PMO Service Enhancement Initiatives", "detalle": "Equipo, planes, pilotos, cambio, flexibilidad, métricas y riesgos." },
+        { "es": "Gestión de retroalimentación y lecciones aprendidas", "en": "Managing Feedback and Lessons Learned", "detalle": "Escuchar al cliente durante la implementación y documentar aprendizajes." },
+        { "es": "Transición a operación del servicio o a incorporación", "en": "Transitioning to PMO Service Operations or Onboarding", "detalle": "Pasar lo mejorado a la operación diaria o a una nueva incorporación." }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de evaluación de la madurez",
+      "nombre_en": "Conducting a Comprehensive PMO Service Maturity Assessment",
+      "pagina": 212,
+      "items": [
+        { "es": "Evaluación de madurez del servicio", "en": "PMO service maturity assessment", "detalle": "Criterios por nivel de madurez; se evalúa cada servicio contra ellos. El apéndice X3 sirve de modelo para 26 servicios." },
+        { "es": "Reporte de madurez del servicio", "en": "PMO service maturity reporting", "detalle": "Informe con análisis por servicio y madurez global; línea base para medir progreso y para la hoja de ruta." }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de análisis de brechas y oportunidades",
+      "nombre_en": "Analyzing Maturity Gaps and PMO Service Improvement Opportunities",
+      "pagina": 213,
+      "items": [
+        { "es": "Análisis de brechas de madurez", "en": "PMO service maturity gap analysis", "detalle": "Comparar estado actual con el deseado; buscar causas raíz considerando necesidades inmediatas y objetivos estratégicos." },
+        { "es": "Identificar y detallar oportunidades de mejora", "en": "Identify and detail improvement opportunities", "detalle": "Priorizar por impacto, necesidades del cliente, estrategia, complejidad y recursos; analizar interdependencias y sinergias." },
+        { "es": "Victorias rápidas", "en": "Quick wins", "detalle": "Mejoras rápidas y de bajo costo con beneficios visibles que generan impulso." },
+        { "es": "Análisis de factibilidad", "en": "Feasibility analysis", "detalle": "Costo-beneficio por oportunidad importante para construir el caso de negocio." },
+        { "es": "Reporte de la propuesta de mejora de madurez", "en": "Reporting the maturity improvement proposal", "detalle": "Informe con oportunidades priorizadas, impactos y recomendaciones; insumo de la hoja de ruta." }
+      ]
+    },
+    {
+      "nombre_es": "Componentes de la hoja de ruta de mejora",
+      "nombre_en": "Developing a PMO Service Improvement Roadmap",
+      "pagina": 213,
+      "items": [
+        { "es": "Fijar objetivos y metas", "en": "Setting objectives and goals", "detalle": "Objetivos medibles por iniciativa, ligados a aumentar la entrega de valor y alineados a las metas de la PMO." },
+        { "es": "Enfoque de implementación por fases", "en": "Phased implementation approach", "detalle": "Primero victorias rápidas, luego mejoras de mediano plazo y al final cambios transformacionales de largo plazo." },
+        { "es": "Cronograma de implementación", "en": "Implementation timeline", "detalle": "Hitos, entregables y puntos de decisión; por ejemplo con diagramas de Gantt." },
+        { "es": "Propiedad y responsabilidades", "en": "Ownership and responsibilities", "detalle": "Quién lidera, quién participa y a quién se mantiene informado en cada iniciativa." },
+        { "es": "Planificación de recursos", "en": "Resource planning", "detalle": "Presupuesto, personal, tecnología y otros recursos, de forma realista." },
+        { "es": "Madurez global de la PMO", "en": "Overall PMO maturity", "detalle": "Integrar planes para mejorar la aplicación del marco PMO Value Ring en la hoja de ruta." }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de implementación de las iniciativas",
+      "nombre_en": "Implementing PMO Service Enhancement Initiatives",
+      "pagina": 214,
+      "items": [
+        { "es": "Equipo de implementación", "en": "Implementation team", "detalle": "Mezcla de dirección de proyectos, gestión del cambio y pericia del servicio, con autoridad y recursos." },
+        { "es": "Planes de implementación", "en": "Implementation plans", "detalle": "Tareas, responsables, plazos y dependencias; planificación gradual con detalle de 3-6 meses." },
+        { "es": "Enfoque piloto", "en": "Pilot approach", "detalle": "Probar en un grupo representativo antes del despliegue completo." },
+        { "es": "Gestión del cambio", "en": "Change management", "detalle": "Plan de comunicaciones y capacitación para adopción de servicios mejorados." },
+        { "es": "Ser flexible", "en": "Be flexible", "detalle": "Puntos de revisión para ajustar la hoja de ruta cuando cambien prioridades." },
+        { "es": "Métricas de avance de la implementación", "en": "Implementation progress metrics", "detalle": "De proceso (hitos, tareas) y de resultado (desempeño del servicio, satisfacción)." },
+        { "es": "Gestión de riesgos", "en": "Risk management", "detalle": "Reevaluar riesgos y resolver rápido incidencias para no afectar la operación." }
+      ]
+    },
+    {
+      "nombre_es": "Retroalimentación y lecciones aprendidas",
+      "nombre_en": "Managing Feedback and Lessons Learned",
+      "pagina": 215,
+      "items": [
+        { "es": "Retroalimentación del cliente", "en": "Customer feedback", "detalle": "Mecanismos durante la implementación (reuniones, encuestas, sesiones) para ajustar en tiempo real." },
+        { "es": "Lecciones aprendidas", "en": "Lessons learned", "detalle": "Documentar y revisar qué funciona; alimentar futuras iniciativas y la base de conocimiento." }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de transición a operación o incorporación",
+      "nombre_en": "Transitioning to PMO Service Operations or Onboarding",
+      "pagina": 215,
+      "items": [
+        { "es": "Definir criterios de transición claros", "en": "Define clear transition criteria", "detalle": "Cuándo y cómo se pasa de la mejora a la operación, o si hace falta más incorporación." },
+        { "es": "Desarrollar un plan de transición", "en": "Develop a transition plan", "detalle": "Procesos y responsabilidades del traspaso del equipo implementador al operativo." },
+        { "es": "Mantener apoyo y monitoreo continuos", "en": "Maintain continuous support and monitoring", "detalle": "Asegurar que lo mejorado se integre a la operación diaria." },
+        { "es": "Establecer revisiones continuas del servicio", "en": "Establish ongoing service reviews", "detalle": "Evaluar el éxito a largo plazo y oportunidades adicionales." },
+        { "es": "Asegurar comunicación y apoyo al cliente", "en": "Ensure customer communication and support", "detalle": "Gestionar expectativas y fomentar el uso de los nuevos servicios." },
+        { "es": "Planificar la mejora continua", "en": "Plan for continuous improvement", "detalle": "Estrategias para mantener y seguir mejorando los servicios." }
+      ]
+    },
+    {
+      "nombre_es": "Niveles de interpretación de la autoevaluación (30-150 puntos)",
+      "nombre_en": "Scoring and Interpretation",
+      "pagina": 218,
+      "nota": "Seis secciones de cinco preguntas, alineadas con los seis grupos de actividades.",
+      "items": [
+        { "es": "Excelente", "en": "Excellent", "detalle": "134 a 150 puntos." },
+        { "es": "Bueno", "en": "Good", "detalle": "114 a 133 puntos." },
+        { "es": "Promedio", "en": "Average", "detalle": "89 a 113 puntos." },
+        { "es": "Deficiente", "en": "Poor", "detalle": "59 a 88 puntos: construir hoja de ruta y atender brechas críticas." },
+        { "es": "Crítico", "en": "Critical", "detalle": "30 a 58 puntos: empezar con una evaluación de madurez y priorizar oportunidades." }
+      ]
+    }
+  ],
+  "terminos": [
+    { "es": "Mejora del servicio", "en": "Service improvement", "definicion": "Paso 8 del volante: ciclo estructurado para elevar la madurez y el valor de los servicios de la PMO." },
+    { "es": "Modelo de madurez de la PMO", "en": "PMO maturity model", "definicion": "Instrumento que mide la sofisticación con que se presta cada servicio de la PMO; distinto del modelo de madurez organizacional." },
+    { "es": "Victoria rápida", "en": "Quick win", "definicion": "Mejora que se implementa pronto con pocos recursos y da beneficios visibles." },
+    { "es": "Análisis de brechas de madurez", "en": "Maturity gap analysis", "definicion": "Comparación entre el nivel actual y el deseado de cada servicio para decidir dónde mejorar primero." },
+    { "es": "Planificación gradual", "en": "Rolling planning", "definicion": "Detallar el corto plazo y dejar el largo plazo más flexible, revisándolo al avanzar." },
+    { "es": "Enfoque piloto", "en": "Pilot approach", "definicion": "Probar la mejora en un grupo representativo antes de extenderla a toda la organización." }
+  ],
+  "trampas": [
+    "Confundir el modelo de madurez de la PMO con el de la organización: uno mide servicios de la PMO y el otro la madurez en portafolios, programas y proyectos.",
+    "Pensar que mejorar es solo corregir errores: incluye refinar, crear y retirar servicios y elevar su sofisticación.",
+    "Confundir monitorear con mejorar: el paso 7 mide la entrega; el paso 8 usa esos datos para evolucionar los servicios.",
+    "Creer que todo se planifica al detalle desde el inicio; el libro propone detalle de corto plazo y flexibilidad a largo plazo.",
+    "Terminar al implementar: falta la transición a operación o incorporación, con criterios, apoyo y revisiones."
+  ],
+  "reflexion": [
+    "¿Qué servicio de la oficina de proyectos de tu entidad tiene mayor brecha entre su nivel actual y el que necesitan los usuarios?",
+    "¿Cuál sería una victoria rápida que genere confianza en los primeros meses?",
+    "¿Hay servicios que ya no aportan valor y deberían retirarse? ¿Quién decide?"
+  ],
+  "paso": {
+    "numero": 8,
+    "objetivo": "Elevar la madurez y el valor de los servicios de la PMO a partir de datos de desempeño, retroalimentación y cambios en la organización.",
+    "entradas": [
+      "Datos de desempeño y reportes de SLA del monitoreo (paso 7)",
+      "Retroalimentación de los clientes",
+      "Modelo de madurez de servicios (por ejemplo apéndice X3) y referencias de la industria"
+    ],
+    "actividades": [
+      "Evaluar la madurez de cada servicio y reportar la línea base",
+      "Analizar brechas y oportunidades de mejora; priorizar y analizar factibilidad",
+      "Desarrollar la hoja de ruta de mejora",
+      "Implementar las iniciativas (equipo, pilotos, gestión del cambio, métricas, riesgos)",
+      "Gestionar retroalimentación y lecciones aprendidas",
+      "Transicionar a la operación o a la incorporación"
+    ],
+    "salidas": [
+      "Informe de madurez como línea base",
+      "Propuesta de mejora y hoja de ruta",
+      "Servicios mejorados, nuevos o retirados",
+      "Lecciones aprendidas y plan de mejora continua"
+    ],
+    "conecta_con": "Entrega al paso 9 (entrega de valor) servicios más maduros, cuyo efecto real en resultados se medirá; la transición también puede devolver los servicios a operación (paso 6) u onboarding (paso 5)."
+  },
+  "tarjetas": [
+    { "frente": "¿Qué busca el paso 8 del volante?", "reverso": "Elevar la madurez, eficacia y valor de los servicios de la PMO mediante un ciclo continuo de evaluar, planificar, implementar y revisar." },
+    { "frente": "¿Cuáles son los 6 grupos de actividades de la mejora del servicio?", "reverso": "Evaluación de madurez; análisis de brechas y oportunidades; hoja de ruta; implementación; retroalimentación y lecciones aprendidas; transición a operación u onboarding." },
+    { "frente": "¿Qué formas puede tomar una mejora?", "reverso": "Refinar servicios existentes, desarrollar nuevos o retirar obsoletos." },
+    { "frente": "¿Qué diferencia hay entre modelo de madurez organizacional y de la PMO?", "reverso": "El organizacional mide portafolios, programas y proyectos; el de la PMO mide la sofisticación de cada servicio de la PMO." },
+    { "frente": "¿Qué ofrece el apéndice X3?", "reverso": "Una evaluación de madurez de los 26 servicios de PMO más comunes." },
+    { "frente": "¿Qué factores priorizan las oportunidades de mejora?", "reverso": "Impacto en la eficacia, alineación con necesidades del cliente y con la estrategia, complejidad y recursos." },
+    { "frente": "¿Qué es una victoria rápida?", "reverso": "Mejora rápida, de bajo recurso y con beneficio visible que genera impulso." },
+    { "frente": "¿Qué se hace en el análisis de factibilidad?", "reverso": "Un costo-beneficio por oportunidad importante, base del caso de negocio." },
+    { "frente": "¿Cómo se organiza el enfoque por fases de la hoja de ruta?", "reverso": "Victorias rápidas, mejoras de mediano plazo y cambios transformacionales de largo plazo." },
+    { "frente": "¿Qué es la planificación gradual (rolling planning)?", "reverso": "Planificar con detalle el corto plazo (3-6 meses) y de forma más flexible el largo plazo." },
+    { "frente": "¿Por qué usar pilotos?", "reverso": "Para probar y refinar mejoras en un entorno controlado antes del despliegue completo." },
+    { "frente": "¿Qué incluyen las métricas de avance de la implementación?", "reverso": "Métricas de proceso (hitos, tareas) y de resultado (desempeño y satisfacción)." },
+    { "frente": "¿Cuántas preguntas y qué rango tiene la autoevaluación del paso 8?", "reverso": "30 preguntas (6 secciones de 5); de 30 a 150 puntos." }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "La PMO de un ministerio sabe que su servicio de gestión de riesgos es básico. ¿Qué actividad usa primero para saber cuánto debe mejorar?",
+      "opciones": ["Implementar un piloto", "Comparar el estado actual de madurez con el deseado mediante un análisis de brechas", "Transicionar a operación", "Hacer una encuesta de reconocimiento"],
+      "correcta": 1,
+      "explicacion": "Después de evaluar la madurez, se hace el análisis de brechas para identificar las áreas críticas de mejora. Las otras actividades vienen después o pertenecen a otros pasos.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Qué distingue al modelo de madurez de la PMO usado en el paso 8?",
+      "opciones": ["Mide la madurez de la organización en proyectos", "Mide la sofisticación con la que se presta cada servicio de la PMO", "Mide la satisfacción del cliente", "Mide el retorno de la inversión"],
+      "correcta": 1,
+      "explicacion": "El libro aclara que los modelos organizacionales y los de la PMO son distintos; este último evalúa cada servicio.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Una PMO propone una mejora grande y compleja. ¿Cuál es la secuencia recomendada de la hoja de ruta?",
+      "opciones": ["Transformación primero, luego victorias rápidas", "Victorias rápidas, mejoras de mediano plazo y cambios transformacionales", "Todo a la vez para ahorrar tiempo", "Solo mejoras de largo plazo"],
+      "correcta": 1,
+      "explicacion": "El enfoque por fases empieza por victorias rápidas que demuestran valor, luego mediano y largo plazo.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Antes de extender un servicio rediseñado a toda la entidad, la PMO lo prueba con un grupo representativo de usuarios. ¿Cuál es la práctica?",
+      "opciones": ["Gestión de excepciones", "Enfoque piloto", "Planificación gradual", "Análisis de factibilidad"],
+      "correcta": 1,
+      "explicacion": "El piloto permite probar y refinar en entorno controlado antes del despliegue completo.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una PMO tiene 100 puntos en la autoevaluación del paso 8. ¿Cómo se interpreta?",
+      "opciones": ["Bueno", "Promedio", "Deficiente", "Excelente"],
+      "correcta": 1,
+      "explicacion": "89 a 113 puntos es Promedio: esfuerzos en marcha pero con mejoras importantes necesarias.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "El equipo implementador termina de mejorar el servicio y quiere cerrar el trabajo. ¿Qué actividad adicional pide el capítulo?",
+      "opciones": ["Definir criterios y plan de transición hacia la operación o la incorporación, con apoyo continuo", "Retirar el equipo sin más", "Realizar otra evaluación de madurez de inmediato", "Eliminar los registros"],
+      "correcta": 0,
+      "explicacion": "El último grupo de actividades exige criterios, plan de transición, apoyo y revisiones para integrar lo mejorado en la operación.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Un colega afirma que el paso 8 consiste en medir el cumplimiento de SLA. ¿Qué corrección es adecuada?",
+      "opciones": ["Es correcto", "Medir el cumplimiento de SLA es el paso 7; el paso 8 usa esos datos para elevar la madurez de los servicios", "Es el paso 9", "Es el paso 10"],
+      "correcta": 1,
+      "explicacion": "Monitorear (paso 7) y mejorar (paso 8) son distintos: el primero mide y reporta; el segundo evalúa madurez y ejecuta mejoras.",
+      "nivel": "comprender"
+    }
+  ]
+}

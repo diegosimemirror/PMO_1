@@ -1,0 +1,516 @@
+{
+  "id": "c14",
+  "numero": 14,
+  "parte": 3,
+  "titulo_es": "Paso 1: Construcción de conciencia",
+  "titulo_en": "Step 1: Awareness Building",
+  "paginas": "145-152",
+  "idea_central": "La construcción de conciencia es el primer paso, continuo y no un evento único, que da a conocer la PMO, posiciona su valor y prepara el apoyo para todos los pasos siguientes.",
+  "por_que_importa": "Una PMO que nadie entiende no recibe apoyo ni clientes, por buenos que sean sus servicios. Este paso enseña a identificar a los clientes, comunicarse de forma regular, educar sobre el valor y medir si el mensaje llega.",
+  "resumen": [
+    "El capítulo presenta la construcción de conciencia (Awareness Building) como un proceso crítico y continuo que establece la presencia, las capacidades y el valor de la PMO. No basta con anunciar que la PMO existe: hay que comunicar de forma estratégica cómo puede apoyar a distintas funciones de la organización.",
+    "Este paso es la base de todo el volante. Con buena conciencia, es más fácil identificar necesidades de clientes e implementar servicios. También moldea percepciones, posiciona a la PMO como socio estratégico y gestiona expectativas.",
+    "El libro subraya que no es un evento único. Requiere esfuerzo constante y ajustes según la retroalimentación, para mantener la visibilidad y la relevancia a medida que la organización cambia durante la vida de la PMO.",
+    "La implementación tiene cinco bloques. Primero, identificar a los clientes potenciales (mapear la estructura, segmentar, entender el poder, crear personas, priorizar). Segundo, establecer puntos de contacto regulares (mensajes a medida, canales, contenido, calendario, comunicación bidireccional, información por niveles, tecnología, seguimiento, contactos informales).",
+    "Tercero, educar a los clientes sobre el valor (biblioteca de materiales, capacitación accesible, casos de éxito, embajadores, campañas de beneficios, portal de la PMO). Cuarto, medir la efectividad con siete medidas cuantitativas y cualitativas. Quinto, mejorar continuamente los esfuerzos de conciencia (compartir resultados, revisar y comparar con otras PMO).",
+    "El capítulo incluye una autoevaluación de 25 preguntas (cinco secciones de cinco), con puntaje de 1 a 5 y cinco rangos de interpretación, de Excelente a Crítico. Termina anunciando el paso 2, la evaluación de necesidades, que usa la base de comprensión y apoyo ya construida."
+  ],
+  "puntos_clave": [
+    "Awareness Building es el paso 1 del volante y la base de los demás pasos.",
+    "No es un evento único: es continuo y se ajusta con retroalimentación.",
+    "Va más allá de anunciar la PMO: comunica de forma estratégica cómo apoya a cada función.",
+    "Tiene 5 bloques de implementación: identificar clientes, puntos de contacto, educar, medir efectividad y mejorar continuamente.",
+    "La segmentación se hace por madurez en gestión de proyectos, necesidades, puntos de dolor y nivel de posible participación.",
+    "Cada mensaje debe responder a la pregunta de cada grupo: qué gano yo con esto.",
+    "El programa de embajadores de la PMO usa a clientes satisfechos como defensores ante sus pares.",
+    "Se miden 7 aspectos: alcance, participación en contenidos, niveles de conciencia, consultas, asistencia, uso de servicios y calidad de comentarios.",
+    "La autoevaluación tiene 25 preguntas y puntajes de 25 a 125."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Bloques de implementación del paso 1",
+      "nombre_en": "Implementing the Awareness-Building Step",
+      "pagina": 147,
+      "nota": "Cinco bloques numerados tal como los presenta el libro: identificar, contactar, educar, medir, mejorar.",
+      "items": [
+        {
+          "es": "Identificar a los clientes potenciales de la PMO",
+          "en": "Identifying Potential PMO Customers",
+          "detalle": "Mapear y segmentar a quienes participan en proyectos y priorizarlos."
+        },
+        {
+          "es": "Establecer puntos de contacto regulares",
+          "en": "Establishing Regular Touchpoints",
+          "detalle": "Definir mensajes, canales, contenido y cadencia de comunicación."
+        },
+        {
+          "es": "Educar a los clientes sobre el valor de la PMO",
+          "en": "Educating Customers About PMO Value",
+          "detalle": "Crear materiales, capacitación, casos de éxito, embajadores, campañas y portal."
+        },
+        {
+          "es": "Medir la efectividad",
+          "en": "Measuring Effectiveness",
+          "detalle": "Definir métricas de alcance, participación y percepción."
+        },
+        {
+          "es": "Mejora continua de los esfuerzos de conciencia",
+          "en": "Continuous Improvement of Awareness Efforts",
+          "detalle": "Compartir resultados, revisar tendencias y comparar con referentes."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades para identificar a los clientes potenciales",
+      "nombre_en": "Identifying Potential PMO Customers",
+      "pagina": 147,
+      "items": [
+        {
+          "es": "Mapeo de la estructura organizacional",
+          "en": "Organizational structure mapping",
+          "detalle": "Analizar la estructura y detectar departamentos, equipos y personas (ejecutivos, gerentes de proyecto, líderes, gerentes funcionales); evaluar sus retos, su influencia y su impacto."
+        },
+        {
+          "es": "Segmentación estratégica",
+          "en": "Strategic segmentation",
+          "detalle": "Dividir a los clientes por madurez en gestión de proyectos, necesidades, puntos de dolor y nivel de posible participación."
+        },
+        {
+          "es": "Dinámicas de poder organizacional",
+          "en": "Organizational power dynamics",
+          "detalle": "Entender decisiones y poder; identificar influyentes y decisores que puedan defender las iniciativas."
+        },
+        {
+          "es": "Desarrollo de personas de cliente",
+          "en": "Developing customer personas",
+          "detalle": "Crear personas detalladas basadas en resultados por segmento: características, necesidades, preferencias y posibles objeciones."
+        },
+        {
+          "es": "Priorización de clientes",
+          "en": "Customer prioritization",
+          "detalle": "Priorizar grupos según su impacto potencial en el éxito de la PMO y en las metas estratégicas."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades para establecer puntos de contacto regulares",
+      "nombre_en": "Establishing Regular Touchpoints",
+      "pagina": 147,
+      "items": [
+        {
+          "es": "Adaptación a la audiencia",
+          "en": "Audience tailoring",
+          "detalle": "Conocer por encuestas o entrevistas los canales y frecuencia preferidos; mensajes claros y adaptados por segmento."
+        },
+        {
+          "es": "Canales de comunicación",
+          "en": "Communication channels",
+          "detalle": "Mezclar medios según cultura y preferencias; ejemplos: boletín mensual, publicación semanal en intranet, reunión general trimestral, informe anual."
+        },
+        {
+          "es": "Estrategia de contenido",
+          "en": "Content strategy",
+          "detalle": "Mezcla de contenido informativo y atractivo: casos de éxito, infografías, videos cortos, avances; responder qué gano yo a cada grupo."
+        },
+        {
+          "es": "Calendario de contenidos",
+          "en": "Content calendar",
+          "detalle": "Planificar temas, frecuencia y canales con cadencia confiable; la constancia es clave."
+        },
+        {
+          "es": "Comunicación interactiva",
+          "en": "Interactive communication",
+          "detalle": "Mecanismos de doble vía: preguntas y respuestas, formularios de opinión, horas de atención abiertas."
+        },
+        {
+          "es": "Información flexible",
+          "en": "Flexible information",
+          "detalle": "Niveles de comunicación a elección: los gerentes de proyecto pueden elegir más detalle y frecuencia; los ejecutivos, resúmenes trimestrales."
+        },
+        {
+          "es": "Integración tecnológica",
+          "en": "Tech integration",
+          "detalle": "Campañas automáticas de correo, plataformas de colaboración, tableros de la PMO compartidos con software de proyectos."
+        },
+        {
+          "es": "Seguimiento de la efectividad",
+          "en": "Track effectiveness",
+          "detalle": "Revisar métricas como apertura de correos, asistencia y participación en la intranet; ajustar la estrategia."
+        },
+        {
+          "es": "Compromisos informales",
+          "en": "Informal engagements",
+          "detalle": "Conversaciones casuales, reuniones entre departamentos y eventos sociales para construir relaciones."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades para educar sobre el valor de la PMO",
+      "nombre_en": "Educating Customers About PMO Value",
+      "pagina": 148,
+      "items": [
+        {
+          "es": "Biblioteca educativa",
+          "en": "Educational library",
+          "detalle": "Materiales por audiencia: resúmenes ejecutivos, catálogos de servicios para gerentes de proyecto, guías rápidas para equipos; en lenguaje claro sin jerga."
+        },
+        {
+          "es": "Capacitación accesible",
+          "en": "Accessible training",
+          "detalle": "Sesiones o talleres regulares, presenciales y virtuales, sobre el propósito de la PMO y conceptos de gestión de proyectos."
+        },
+        {
+          "es": "Casos de éxito",
+          "en": "Success stories",
+          "detalle": "Casos específicos, con datos y cercanos, que mezclen logros rápidos y de largo plazo."
+        },
+        {
+          "es": "Defensa entre pares",
+          "en": "Peer advocacy",
+          "detalle": "Programa de embajadores de la PMO (PMO ambassador): clientes satisfechos comparten su experiencia."
+        },
+        {
+          "es": "Destacar beneficios",
+          "en": "Benefit highlights",
+          "detalle": "Campañas de valor sobre beneficios o servicios específicos, por ejemplo asignación de recursos y luego gestión de riesgos."
+        },
+        {
+          "es": "Portal de la PMO",
+          "en": "PMO portal",
+          "detalle": "Portal o base de conocimiento con servicios, prácticas aceptadas, plantillas y herramientas; fácil de usar y actualizado."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Medidas de efectividad de la conciencia",
+      "nombre_en": "Key performance metrics for awareness",
+      "pagina": 149,
+      "nota": "Siete medidas, cuantitativas y cualitativas. Regla para recordar: alcance, interacción, conocimiento, consultas, asistencia, uso, calidad de comentarios.",
+      "items": [
+        {
+          "es": "Alcance",
+          "en": "Reach",
+          "detalle": "Número de clientes actuales o potenciales expuestos a las comunicaciones por los distintos canales."
+        },
+        {
+          "es": "Participación en contenidos",
+          "en": "Engagement",
+          "detalle": "Nivel de interacción: aperturas de correo, clics, asistencia a eventos."
+        },
+        {
+          "es": "Niveles de conciencia",
+          "en": "Awareness levels",
+          "detalle": "Encuestas regulares para medir la familiaridad con servicios y propuesta de valor."
+        },
+        {
+          "es": "Consultas",
+          "en": "Inquiries",
+          "detalle": "Número y naturaleza de solicitudes de información sobre los servicios."
+        },
+        {
+          "es": "Asistencia y participación",
+          "en": "Participation",
+          "detalle": "Asistencia y compromiso en talleres, capacitaciones y otros eventos."
+        },
+        {
+          "es": "Uso de servicios",
+          "en": "Service uptake",
+          "detalle": "Aumentos en la utilización de servicios después de las campañas."
+        },
+        {
+          "es": "Calidad de los comentarios",
+          "en": "Feedback quality",
+          "detalle": "Análisis de comentarios y preguntas para ver cómo se entiende y percibe el valor."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de mejora continua de la conciencia",
+      "nombre_en": "Continuous Improvement of Awareness Efforts",
+      "pagina": 149,
+      "items": [
+        {
+          "es": "Impacto de la conciencia",
+          "en": "Awareness impact",
+          "detalle": "Compartir resultados con clientes clave, equipo y liderazgo para demostrar el valor de estos esfuerzos y asegurar apoyo."
+        },
+        {
+          "es": "Mejora continua",
+          "en": "Continuous improvement",
+          "detalle": "Revisar resultados con regularidad buscando tendencias, patrones y anomalías."
+        },
+        {
+          "es": "Comparación con referentes",
+          "en": "Benchmarking",
+          "detalle": "Comparar con prácticas de la industria y otras PMO exitosas."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Secciones de la autoevaluación del paso 1",
+      "nombre_en": "Self-Assessment: Gauge the Effectiveness of PMO Awareness Building",
+      "pagina": 150,
+      "nota": "5 secciones x 5 preguntas = 25 preguntas; puntaje de 1 a 5 por pregunta.",
+      "items": [
+        {
+          "es": "Sección 1: Identificar a los clientes potenciales",
+          "en": "Section 1: Identifying Potential PMO Customers",
+          "detalle": "Mapa de clientes, personas, segmentación, dinámicas de poder, necesidades principales."
+        },
+        {
+          "es": "Sección 2: Establecer puntos de contacto regulares",
+          "en": "Section 2: Establishing Regular Touchpoints",
+          "detalle": "Estrategia documentada, canales preferidos, cadencia, estrategia de contenido, análisis de efectividad."
+        },
+        {
+          "es": "Sección 3: Educar sobre el valor de la PMO",
+          "en": "Section 3: Educating Customers About PMO Value",
+          "detalle": "Biblioteca, capacitación, casos de éxito, embajadores, portal."
+        },
+        {
+          "es": "Sección 4: Medir la efectividad",
+          "en": "Section 4: Measuring Effectiveness",
+          "detalle": "Métricas claras, encuestas, uso tras campañas, compartir resultados, benchmarking."
+        },
+        {
+          "es": "Sección 5: Mejora continua de los esfuerzos de conciencia",
+          "en": "Section 5: Continuous Improvement of Awareness Efforts",
+          "detalle": "Análisis de retroalimentación, ajustes de la estrategia, benchmarking, difusión de resultados, implementación de cambios."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Escala de interpretación de la autoevaluación (25 preguntas)",
+      "nombre_en": "Scoring and Interpretation",
+      "pagina": 152,
+      "items": [
+        {
+          "es": "Excelente: 113-125 puntos",
+          "en": "Excellent",
+          "detalle": "Se destaca en conciencia y visibilidad; seguir refinando."
+        },
+        {
+          "es": "Bueno: 98-112 puntos",
+          "en": "Good",
+          "detalle": "Esfuerzos sólidos, con mejoras puntuales posibles."
+        },
+        {
+          "es": "Promedio: 77-97 puntos",
+          "en": "Average",
+          "detalle": "Funcional, pero falta constancia y foco estratégico."
+        },
+        {
+          "es": "Deficiente: 51-76 puntos",
+          "en": "Poor",
+          "detalle": "Esfuerzos inconsistentes; brechas importantes de comunicación y visibilidad."
+        },
+        {
+          "es": "Crítico: 25-50 puntos",
+          "en": "Critical",
+          "detalle": "Esfuerzos mínimos o ineficaces; se necesita acción inmediata."
+        }
+      ]
+    }
+  ],
+  "terminos": [
+    {
+      "es": "Construcción de conciencia",
+      "en": "Awareness building",
+      "definicion": "Paso 1 del volante: proceso continuo para que clientes actuales y potenciales conozcan la PMO, sus capacidades y su valor."
+    },
+    {
+      "es": "Personas de cliente basadas en resultados",
+      "en": "Outcome-based customer personas",
+      "definicion": "Perfiles detallados de cada segmento importante (características, necesidades, preferencias, objeciones) que guían las estrategias de conciencia."
+    },
+    {
+      "es": "Embajador de la PMO",
+      "en": "PMO ambassador",
+      "definicion": "Cliente satisfecho que, en un programa formal, comparte con sus pares los beneficios que obtuvo de la PMO."
+    },
+    {
+      "es": "Campaña de valor",
+      "en": "Value campaign",
+      "definicion": "Serie de comunicaciones enfocada en un beneficio o servicio específico de la PMO, desarrollada de forma sucesiva."
+    },
+    {
+      "es": "Portal de la PMO",
+      "en": "PMO portal",
+      "definicion": "Sitio o base de conocimiento donde los clientes encuentran servicios, prácticas, plantillas y herramientas de la PMO."
+    }
+  ],
+  "trampas": [
+    "Pensar que la conciencia se logra con un anuncio de lanzamiento: el libro dice que es continua y se ajusta con retroalimentación.",
+    "Usar el mismo mensaje y canal para todos: el paso pide adaptar contenido, frecuencia y profundidad por segmento.",
+    "Medir solo la apertura de correos: las medidas incluyen también conciencia, uso de servicios y calidad de los comentarios.",
+    "Ignorar los contactos informales: el texto dice que no hay que subestimar su valor para construir relaciones.",
+    "Creer que este paso sirve solo para comunicar: también prepara el terreno para identificar necesidades y obtener apoyo."
+  ],
+  "reflexion": [
+    "Quiénes son los clientes de tu PMO o unidad de proyectos y qué saben realmente hoy de sus servicios?",
+    "Qué canales usan tus clientes (correo, reuniones, intranet) y cuál sería el mejor para llegar a cada grupo?",
+    "Qué caso de éxito concreto, con datos, podrías contar mañana para mostrar valor?",
+    "Cómo sabrías si el nivel de conciencia mejoró: qué medirías primero?"
+  ],
+  "tarjetas": [
+    {
+      "frente": "Cuál es el paso 1 del volante y su objetivo?",
+      "reverso": "Awareness Building: dar a conocer la PMO, sus capacidades y su valor para sentar la base de los demás pasos."
+    },
+    {
+      "frente": "Es la construcción de conciencia un evento único?",
+      "reverso": "No. Es un proceso continuo que se ajusta con la retroalimentación."
+    },
+    {
+      "frente": "Cuáles son los 5 bloques de implementación del paso 1?",
+      "reverso": "Identificar clientes potenciales, establecer puntos de contacto, educar sobre el valor, medir efectividad y mejora continua de los esfuerzos de conciencia."
+    },
+    {
+      "frente": "Cuáles son las 5 actividades para identificar clientes potenciales?",
+      "reverso": "Mapeo de la estructura, segmentación estratégica, dinámicas de poder, personas de cliente y priorización de clientes."
+    },
+    {
+      "frente": "Por qué factores se segmenta a los clientes potenciales?",
+      "reverso": "Por madurez en gestión de proyectos, necesidades, puntos de dolor y nivel de posible participación."
+    },
+    {
+      "frente": "Cuáles son las 7 medidas de efectividad de la conciencia?",
+      "reverso": "Reach, engagement, awareness levels, inquiries, participation, service uptake y feedback quality."
+    },
+    {
+      "frente": "Qué es un programa de embajadores de la PMO?",
+      "reverso": "Clientes satisfechos que comparten con sus pares su experiencia y beneficios; construye credibilidad y confianza."
+    },
+    {
+      "frente": "Qué pregunta debe responder el contenido para cada grupo?",
+      "reverso": "Qué gano yo con esto (What is in it for me)."
+    },
+    {
+      "frente": "Qué canales de ejemplo menciona el libro?",
+      "reverso": "Boletín mensual, publicaciones semanales en intranet, reunión general trimestral e informe anual."
+    },
+    {
+      "frente": "Cuántas preguntas tiene la autoevaluación del paso 1 y qué puntaje máximo?",
+      "reverso": "25 preguntas en 5 secciones; escala de 1 a 5; máximo 125 puntos."
+    },
+    {
+      "frente": "Cuáles son los 5 rangos de interpretación de la autoevaluación?",
+      "reverso": "Excelente 113-125, Bueno 98-112, Promedio 77-97, Deficiente 51-76 y Crítico 25-50."
+    },
+    {
+      "frente": "Qué paso sigue a la construcción de conciencia?",
+      "reverso": "Paso 2, Needs Assessment: comprender a fondo las necesidades y expectativas de los clientes."
+    }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Una PMO nueva organiza un gran evento de lanzamiento y, después, no vuelve a comunicarse con los clientes durante meses. Según el libro, cuál es el error principal?",
+      "opciones": [
+        "Tratar la construcción de conciencia como un evento único en vez de un proceso continuo.",
+        "Haber hecho un evento presencial en lugar de virtual.",
+        "No haber medido el costo del evento.",
+        "No haber pasado antes al paso de operación del servicio."
+      ],
+      "correcta": 0,
+      "explicacion": "El texto insiste en que la conciencia no es un evento único: requiere esfuerzo y ajustes constantes. Los otros puntos no son el problema central descrito.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Antes de definir mensajes, una PMO quiere agrupar a sus clientes potenciales por madurez, necesidades y puntos de dolor. Qué actividad del paso 1 está realizando?",
+      "opciones": [
+        "Priorización de clientes",
+        "Mapeo de la estructura organizacional",
+        "Segmentación estratégica",
+        "Desarrollo de personas"
+      ],
+      "correcta": 2,
+      "explicacion": "La segmentación estratégica divide a los clientes según madurez, necesidades, puntos de dolor y participación potencial. La priorización ordena los grupos por impacto, y las personas describen cada segmento en detalle.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Qué herramienta del paso 1 consiste en pedir a clientes satisfechos que compartan sus experiencias con colegas de otras áreas?",
+      "opciones": [
+        "Biblioteca educativa",
+        "Portal de la PMO",
+        "Calendario de contenidos",
+        "Programa de embajadores (peer advocacy)"
+      ],
+      "correcta": 3,
+      "explicacion": "El programa de embajadores usa la defensa entre pares para construir credibilidad y confianza. Las demás son recursos de contenido o planificación.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una PMO mide el aumento de solicitudes de servicios después de una campaña. Qué medida de efectividad está usando?",
+      "opciones": [
+        "Reach (alcance)",
+        "Service uptake (uso de servicios)",
+        "Awareness levels",
+        "Feedback quality"
+      ],
+      "correcta": 1,
+      "explicacion": "Service uptake mide el aumento en la utilización de servicios tras las campañas de conciencia. Reach cuenta personas expuestas; awareness levels mide familiaridad por encuesta.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Un ejecutivo no quiere detalles diarios y un gerente de proyecto quiere actualizaciones frecuentes. Qué práctica del libro resuelve mejor esta situación?",
+      "opciones": [
+        "Enviar a todos el mismo boletín mensual.",
+        "Eliminar los canales informales.",
+        "Información flexible con niveles de comunicación a elección.",
+        "Reducir la comunicación a un informe anual."
+      ],
+      "correcta": 2,
+      "explicacion": "El libro propone niveles de comunicación en los que cada cliente elige frecuencia y profundidad; por ejemplo, ejecutivos prefieren resúmenes trimestrales. Un mismo mensaje para todos ignora esas diferencias.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Cuál es el papel de la construcción de conciencia respecto de los demás pasos del volante?",
+      "opciones": [
+        "Es la base: facilita identificar necesidades e implementar servicios, y moldea percepciones.",
+        "Es el cierre del ciclo, tras el reconocimiento de valor.",
+        "Es opcional si la PMO ya tiene un mandato formal.",
+        "Reemplaza a la evaluación de necesidades."
+      ],
+      "correcta": 0,
+      "explicacion": "Se presenta como fundamento de las demás acciones de generación de valor. No reemplaza la evaluación de necesidades, que es el paso siguiente.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Una PMO obtiene 85 puntos en la autoevaluación de 25 preguntas. Cómo se interpreta?",
+      "opciones": [
+        "Excelente",
+        "Bueno",
+        "Crítico",
+        "Promedio: funcional pero falta consistencia y foco estratégico"
+      ],
+      "correcta": 3,
+      "explicacion": "El rango Promedio va de 77 a 97 puntos. Excelente empieza en 113, Bueno en 98 y Crítico llega hasta 50.",
+      "nivel": "aplicar"
+    }
+  ],
+  "paso": {
+    "numero": 1,
+    "objetivo": "Hacer que clientes actuales y potenciales conozcan la PMO, sus capacidades y su valor, de forma continua, para crear un entorno de apoyo.",
+    "entradas": [
+      "Estructura organizacional y mapa de quienes participan en proyectos (ejecutivos, gerentes de proyecto, líderes de equipo, gerentes funcionales)",
+      "Conocimiento de la cultura, los canales de comunicación y las dinámicas de poder de la organización",
+      "Información sobre servicios y logros de la PMO para comunicar (inferido)",
+      "Retroalimentación y métricas de esfuerzos de conciencia anteriores, si existen (inferido)"
+    ],
+    "actividades": [
+      "Identificar a los clientes potenciales: mapear estructura, segmentar, entender dinámicas de poder, crear personas y priorizar",
+      "Establecer puntos de contacto regulares: adaptar mensajes, elegir canales, definir contenido y calendario, comunicación interactiva, niveles flexibles, tecnología, seguimiento y contactos informales",
+      "Educar a los clientes sobre el valor: biblioteca educativa, capacitación, casos de éxito, embajadores, campañas de beneficios y portal de la PMO",
+      "Medir la efectividad con siete medidas: alcance, participación, niveles de conciencia, consultas, asistencia, uso de servicios y calidad de comentarios",
+      "Mejorar continuamente: compartir resultados, revisar tendencias y comparar con otras PMO"
+    ],
+    "salidas": [
+      "Mapa y segmentación de clientes con personas y prioridades",
+      "Estrategia y calendario de comunicación con canales definidos",
+      "Materiales educativos, casos de éxito, programa de embajadores y portal de la PMO",
+      "Medidas de conciencia y resultados compartidos",
+      "Clientes que conocen y valoran a la PMO, con apoyo y disposición a colaborar"
+    ],
+    "conecta_con": "Entrega al paso 2 (Needs Assessment) una base de comprensión y apoyo, y un mapa de clientes con canales y relaciones ya establecidos, que facilitan identificar sus necesidades y expectativas."
+  }
+}

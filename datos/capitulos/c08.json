@@ -1,0 +1,243 @@
+{
+  "id": "c08",
+  "numero": 8,
+  "parte": 1,
+  "titulo_es": "Desarrollar competencias para las PMO",
+  "titulo_en": "Developing Competencies for PMOs",
+  "paginas": "87-98",
+  "idea_central": "Los profesionales de la PMO necesitan 30 competencias núcleo, aplicadas en tres dominios (diseño, operación y mejora), y deben desarrollarlas de forma continua según los servicios que presta la PMO.",
+  "por_que_importa": "Una PMO solo es tan buena como las personas que la forman. Si el equipo carece de ciertas habilidades, aparecen errores, ineficiencia y pérdida de credibilidad. Este capítulo da un mapa de competencias y un método para evaluarlas, cerrar brechas y asignar a cada persona lo que mejor aporta.",
+  "resumen": [
+    "El capítulo sostiene que el desarrollo de competencias es una vía de crecimiento profesional y a la vez una condición para que la PMO mantenga su relevancia estratégica. Las competencias núcleo son la base del profesionalismo en la PMO (comunicación, liderazgo, pensamiento analítico, involucramiento de interesados, entre otras) y todos deberían dominarlas. Según los servicios, pueden hacer falta además competencias especializadas.",
+    "El nivel de dominio requerido varía con la complejidad de los servicios, la madurez de la organización y, sobre todo, los acuerdos de nivel de servicio (SLA) con los clientes. Si faltan habilidades, se afecta tanto lo inmediato como la credibilidad de la PMO. Por eso la PMO debe evaluar de forma regular las competencias de su equipo, detectar brechas, capacitar y fomentar una cultura de aprendizaje continuo.",
+    "El libro presenta 30 competencias núcleo identificadas con la experiencia de líderes de PMO de todo el mundo. Cubren desde lo técnico hasta las habilidades blandas y todas se formulan en términos de valor para el cliente. Van de «exactitud» (Accuracy) a «habilidades de formación» (Training skills), en orden alfabético en inglés.",
+    "Las competencias se aplican en tres dominios de competencia de la PMO (figura 8-1): diseño, operación y mejora. Representan las áreas de responsabilidad de los profesionales de la PMO respecto de sus servicios: concebirlos, ejecutarlos y refinarlos. La tabla 8-1 da un ejemplo de aplicación de cada una de las 30 competencias en cada dominio.",
+    "Luego se explica que no todas las competencias pesan igual para cada servicio. Los servicios estratégicos piden sobre todo visión de negocio, pensamiento estratégico e influencia estratégica; los tácticos, como la gestión del conocimiento y la capacitación, piden colaboración, habilidades de formación y mejora continua; los operativos, como auditoría y aseguramiento de la calidad, piden atención al detalle y objetividad. El apéndice X4 trae los perfiles de competencias críticas para cada uno de los 26 servicios.",
+    "El capítulo termina con cinco pasos para desarrollar competencias (evaluar, identificar brechas, planificar, aprender y recoger retroalimentación) y sugiere un programa formal de gestión del talento de la PMO. También anuncia que la Parte 2 presenta el marco PMO Value Ring™."
+  ],
+  "puntos_clave": [
+    "Las competencias núcleo son la base del profesionalismo en la PMO; los servicios específicos pueden exigir además competencias especializadas.",
+    "El nivel de dominio requerido depende de la complejidad de los servicios, la madurez de la organización y los SLA acordados con los clientes.",
+    "El libro define 30 competencias núcleo, formuladas todas en función del valor al cliente.",
+    "Hay tres dominios de competencia de la PMO: diseño, operación y mejora (figura 8-1).",
+    "Cada competencia tiene aplicación distinta en cada dominio (tabla 8-1).",
+    "No todas las competencias pesan igual para cada servicio; el apéndice X4 da el perfil de competencias críticas de los 26 servicios.",
+    "Alinear competencias con servicios permite armar equipos más cohesionados y mejor asignados.",
+    "El desarrollo de competencias sigue cinco pasos: evaluar, identificar y priorizar brechas, planificar con metas SMART, buscar variedad de aprendizaje y recoger retroalimentación.",
+    "Se recomienda usar retroalimentación de 360 grados y un programa formal de gestión del talento.",
+    "La falta de competencias genera ineficiencias, errores, oportunidades perdidas y erosiona la credibilidad de la PMO."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Dominios de competencia de la PMO",
+      "nombre_en": "PMO Competency Domains",
+      "pagina": 90,
+      "nota": "Figura 8-1: tres dominios que giran en ciclo. Recuerde el orden: se diseña el servicio, se opera y se mejora; la mejora vuelve a alimentar el diseño.",
+      "items": [
+        { "es": "Diseño", "en": "Design", "detalle": "Concebir y desarrollar los servicios de la PMO; sienta la base para que estén alineados con la estrategia y atiendan las necesidades de los interesados." },
+        { "es": "Operación", "en": "Operation", "detalle": "Gestión y ejecución diaria de los servicios según lo planificado, con consistencia, eficiencia, calidad y entrega de valor." },
+        { "es": "Mejora", "en": "Improvement", "detalle": "Refinar y optimizar los servicios para elevar su eficiencia, eficacia y valor, mediante análisis de desempeño, retroalimentación y acciones de mejora continua." }
+      ]
+    },
+    {
+      "nombre_es": "Las 30 competencias núcleo de los profesionales de la PMO",
+      "nombre_en": "Core Competencies for PMO Professionals",
+      "pagina": 88,
+      "nota": "Lista numerada como en el libro (orden alfabético en inglés). Cada elemento muestra la idea de la competencia y su aplicación en Diseño / Operación / Mejora (tabla 8-1, pp. 92-95).",
+      "items": [
+        { "es": "1. Exactitud", "en": "Accuracy", "detalle": "Corrección en lo que entrega la PMO y verificación de detalles. Diseño: definiciones y requisitos precisos. Operación: calidad constante en la entrega. Mejora: analizar datos con exactitud para detectar mejoras." },
+        { "es": "2. Adaptabilidad", "en": "Adaptability", "detalle": "Ajustarse con rapidez a cambios de necesidades, mercado y prioridades. Diseño: modelos de servicio flexibles. Operación: ajustar los servicios a necesidades cambiantes. Mejora: aplicar enfoques nuevos con base en retroalimentación y tendencias." },
+        { "es": "3. Habilidades analíticas", "en": "Analytical skills", "detalle": "Usar el análisis de datos para ver patrones e informar decisiones. Diseño: datos para decisiones de diseño. Operación: monitorear métricas de desempeño. Mejora: detectar patrones y tendencias para optimizar." },
+        { "es": "4. Visión de negocio", "en": "Business acumen", "detalle": "Entender el negocio para alinear la PMO con los objetivos. Diseño: alinear el diseño con la estrategia. Operación: asegurar valor de negocio. Mejora: proponer mejoras alineadas con las metas." },
+        { "es": "5. Colaboración", "en": "Collaboration", "detalle": "Trabajo en equipo interfuncional por metas comunes. Diseño: definir requisitos con los clientes. Operación: coordinar con equipos. Mejora: involucrar equipos interfuncionales en mejoras." },
+        { "es": "6. Comunicación", "en": "Communication", "detalle": "Expresar e intercambiar información adaptando el mensaje a cada audiencia. Diseño: explicar conceptos y planes con claridad. Operación: informar con regularidad el desempeño. Mejora: presentar con eficacia las propuestas de mejora." },
+        { "es": "7. Resolución de conflictos", "en": "Conflict resolution", "detalle": "Atender desacuerdos preservando las relaciones con el cliente. Diseño: abordar desacuerdos en la planificación. Operación: resolver conflictos durante la entrega. Mejora: manejar opiniones distintas sobre cambios." },
+        { "es": "8. Mejora continua", "en": "Continuous improvement", "detalle": "Elevar de forma constante servicios, procesos y prácticas. Diseño: incluir ciclos de retroalimentación. Operación: detectar oportunidades de mejoras incrementales. Mejora: aumentar la madurez del servicio y medir las iniciativas." },
+        { "es": "9. Conciencia cultural", "en": "Cultural awareness", "detalle": "Reconocer y respetar diferencias culturales para servir mejor. Diseño: considerar factores culturales. Operación: adaptar la entrega a contextos diversos. Mejora: incorporar lo aprendido de lo cultural." },
+        { "es": "10. Enfoque en el cliente", "en": "Customer focus", "detalle": "Priorizar necesidades y expectativas del cliente en todo. Diseño: centrar el diseño en el cliente. Operación: entrega receptiva y satisfactoria. Mejora: usar la retroalimentación del cliente para mejorar." },
+        { "es": "11. Toma de decisiones", "en": "Decision-making", "detalle": "Elegir a tiempo y con información, equilibrando cliente, metas y valor. Diseño: elecciones estratégicas del diseño. Operación: decisiones oportunas durante la entrega. Mejora: decidir qué mejoras priorizar." },
+        { "es": "12. Inteligencia interpersonal", "en": "Interpersonal intelligence", "detalle": "Inteligencia emocional y empatía para manejar relaciones complejas. Diseño: entender emociones y necesidades del cliente. Operación: gestionar relaciones durante la entrega. Mejora: manejar emociones en procesos de cambio." },
+        { "es": "13. Integridad y ética", "en": "Integrity and ethics", "detalle": "Mantener estándares éticos que sostengan la confianza. Diseño: consideraciones éticas en el diseño. Operación: estándares éticos en la entrega. Mejora: integridad en los procesos de mejora." },
+        { "es": "14. Innovación", "en": "Innovation", "detalle": "Generar y aplicar soluciones creativas que aumenten el valor. Diseño: conceptos de servicio novedosos. Operación: soluciones creativas en la entrega. Mejora: ideas innovadoras de mejora." },
+        { "es": "15. Liderazgo", "en": "Leadership", "detalle": "Guiar al equipo de la PMO, a clientes e interesados hacia metas de valor. Diseño: guiar la visión de nuevos servicios. Operación: inspirar al equipo. Mejora: liderar iniciativas de cambio en la PMO." },
+        { "es": "16. Negociación", "en": "Negotiation", "detalle": "Equilibrar intereses diversos para llegar a acuerdos de valor. Diseño: equilibrar intereses del cliente. Operación: negociar recursos para la entrega. Mejora: lograr aceptación de cambios en el servicio." },
+        { "es": "17. Objetividad", "en": "Objectivity", "detalle": "Perspectiva imparcial para decisiones justas. Diseño: imparcialidad en decisiones de diseño. Operación: evaluar el desempeño sin sesgo. Mejora: evaluar con objetividad las necesidades de mejora." },
+        { "es": "18. Proactividad", "en": "Proactivity", "detalle": "Anticipar necesidades y desafíos y tomar la iniciativa. Diseño: anticipar necesidades futuras. Operación: atender posibles problemas antes de que ocurran. Mejora: iniciar procesos de mejora por cuenta propia." },
+        { "es": "19. Resolución de problemas", "en": "Problem-solving", "detalle": "Identificar y resolver con eficiencia lo que amenaza los resultados. Diseño: afrontar retos de la concepción del servicio. Operación: resolver problemas de entrega. Mejora: abordar problemas complejos de mejora." },
+        { "es": "20. Gestión de procesos", "en": "Process management", "detalle": "Optimizar procesos de la PMO en eficiencia, calidad y valor. Diseño: desarrollar procesos de servicio eficientes. Operación: ejecución fluida de procesos. Mejora: optimizar procesos para mejor entrega." },
+        { "es": "21. Gestión de proyectos", "en": "Project management", "detalle": "Aplicar buenas prácticas para gestionar proyectos con valor óptimo. Diseño: planificar la implantación de nuevos servicios. Operación: ofrecer servicio de gestión de proyectos a clientes. Mejora: supervisar las iniciativas de mejora de la PMO." },
+        { "es": "22. Construcción de relaciones", "en": "Relationship building", "detalle": "Alianzas sólidas con clientes que den confianza y reconocimiento del valor. Diseño: contacto con clientes para recoger insumos. Operación: mantener relaciones durante la entrega. Mejora: colaborar con clientes en las mejoras." },
+        { "es": "23. Resiliencia", "en": "Resilience", "detalle": "Mantener el foco en generar valor pese a los tropiezos. Diseño: persistir ante retos del desarrollo. Operación: adaptarse a obstáculos en la entrega. Mejora: superar la resistencia al cambio." },
+        { "es": "24. Gestión de riesgos", "en": "Risk management", "detalle": "Identificar y mitigar riesgos para la satisfacción y la entrega. Diseño: identificar riesgos del diseño. Operación: mitigar riesgos durante la entrega. Mejora: evaluar riesgos de los cambios al servicio." },
+        { "es": "25. Involucramiento de interesados", "en": "Stakeholder engagement", "detalle": "Involucrar a los interesados para alinear metas centradas en el cliente. Diseño: involucrar a los clientes en la planificación. Operación: gestionar expectativas durante la entrega. Mejora: involucrar a los clientes en las iniciativas de mejora." },
+        { "es": "26. Influencia estratégica", "en": "Strategic influence", "detalle": "Persuadir y educar a los clientes sobre el valor estratégico de la PMO. Diseño: ganar apoyo para nuevos servicios. Operación: promover el valor de los servicios vigentes. Mejora: abogar por las mejoras necesarias." },
+        { "es": "27. Pensamiento estratégico", "en": "Strategic thinking", "detalle": "Alinear estrategias, propuesta de valor y servicios con metas de largo plazo. Diseño: alinear el diseño con metas de largo plazo. Operación: asegurar que la entrega apoye objetivos estratégicos. Mejora: identificar oportunidades estratégicas para mejorar la propuesta de valor." },
+        { "es": "28. Trabajo en equipo", "en": "Teamwork", "detalle": "Ambiente colaborativo dentro del equipo de la PMO. Diseño: colaborar en equipos de diseño. Operación: fomentar el trabajo en equipo en la entrega. Mejora: trabajar juntos en iniciativas de mejora." },
+        { "es": "29. Gestión del tiempo", "en": "Time management", "detalle": "Priorizar tareas para maximizar el valor dentro de plazos. Diseño: cumplir plazos de desarrollo. Operación: entrega oportuna. Mejora: equilibrar esfuerzos de mejora con la operación en curso." },
+        { "es": "30. Habilidades de formación", "en": "Training skills", "detalle": "Diseñar estrategias de aprendizaje: capacitación, mentoría y coaching. Diseño: planes de capacitación para la incorporación de servicios. Operación: capacitación continua para la entrega. Mejora: capacitar a los equipos en nuevos procesos o mejoras." }
+      ]
+    },
+    {
+      "nombre_es": "Competencias más relevantes según la categoría de servicio (ejemplos del libro)",
+      "nombre_en": "Aligning Core Competencies With PMO Services",
+      "pagina": 91,
+      "nota": "El texto da ejemplos, no una lista cerrada. El perfil completo de cada uno de los 26 servicios está en el apéndice X4.",
+      "items": [
+        { "es": "Servicios estratégicos", "en": "Strategic services", "detalle": "Ejemplos: asesoría ejecutiva y apoyo a la planificación estratégica. Competencias destacadas: visión de negocio, pensamiento estratégico e influencia estratégica; también comunicación e integridad." },
+        { "es": "Servicios tácticos", "en": "Tactical services", "detalle": "Ejemplos: gestión del conocimiento y capacitación. Competencias destacadas: colaboración, habilidades de formación y mejora continua." },
+        { "es": "Servicios operativos", "en": "Operational services", "detalle": "Ejemplos: evaluaciones de auditoría y aseguramiento de la calidad. Competencias destacadas: atención al detalle y objetividad." }
+      ]
+    },
+    {
+      "nombre_es": "Cinco pasos para desarrollar competencias",
+      "nombre_en": "How to Develop Competencies for PMO Professionals",
+      "pagina": 96,
+      "nota": "Ciclo: evaluar, detectar brechas, planificar, aprender y recoger retroalimentación (que reinicia el ciclo).",
+      "items": [
+        { "es": "Evaluar las competencias actuales", "en": "Conduct a thorough assessment of current competencies", "detalle": "Medir las habilidades frente a lo que pide la PMO en general y cada servicio; usar herramientas estandarizadas y opiniones de pares y superiores." },
+        { "es": "Identificar brechas y priorizar", "en": "Identify competency gaps and prioritize areas for improvement", "detalle": "Analizar los resultados para ubicar deficiencias y priorizar según las metas de la organización y de la PMO." },
+        { "es": "Elaborar un plan de desarrollo personalizado", "en": "Develop a personalized development plan", "detalle": "Plan detallado con metas SMART (específicas, medibles, alcanzables, relevantes y con plazo), de corto y largo plazo." },
+        { "es": "Buscar oportunidades de aprendizaje diversas", "en": "Pursue diverse learning opportunities", "detalle": "Capacitación formal y certificaciones, experiencia práctica en encargos desafiantes y proyectos interfuncionales, y talleres y seminarios del sector." },
+        { "es": "Recoger retroalimentación y actuar", "en": "Continuously gather and act on feedback", "detalle": "Sistema estructurado con colegas, clientes y mentores, autorreflexión periódica y mecanismos de retroalimentación de 360 grados." }
+      ]
+    }
+  ],
+  "terminos": [
+    { "es": "Competencias núcleo", "en": "Core competencies", "definicion": "Conjunto de 30 habilidades base que todo profesional de la PMO debería dominar, desde lo técnico hasta lo interpersonal." },
+    { "es": "Competencias especializadas", "en": "Specialized competencies", "definicion": "Habilidades adicionales que pueden requerirse según los servicios concretos que presta la PMO." },
+    { "es": "Dominios de competencia de la PMO", "en": "PMO competency domains", "definicion": "Áreas de responsabilidad de los profesionales de la PMO respecto de sus servicios: diseño, operación y mejora." },
+    { "es": "Acuerdo de nivel de servicio", "en": "Service-level agreement (SLA)", "definicion": "Compromiso con los clientes de la PMO; a mayores expectativas, más alto el dominio de competencias necesario." },
+    { "es": "Metas SMART", "en": "SMART goals", "definicion": "Metas específicas, medibles, alcanzables, relevantes y con plazo, usadas en el plan de desarrollo personal." },
+    { "es": "Retroalimentación de 360 grados", "en": "360-degree feedback", "definicion": "Mecanismo que reúne opiniones de distintas personas del entorno para tener una visión completa del desempeño." },
+    { "es": "Programa formal de gestión del talento de la PMO", "en": "Formal PMO talent management program", "definicion": "Iniciativa que alinea los planes de crecimiento individual con los objetivos de la organización, da recursos y crea oportunidades de compartir conocimiento." },
+    { "es": "Perfiles de competencias críticas", "en": "Critical Competency Profiles for PMO Service Delivery", "definicion": "Análisis del apéndice X4 con las competencias críticas de cada uno de los 26 servicios y por qué importan." }
+  ],
+  "trampas": [
+    "Pensar que competencias son solo técnicas: la lista incluye muchas habilidades blandas como empatía, resiliencia, ética y negociación.",
+    "Suponer que todas las competencias pesan lo mismo en todos los servicios: algunas son más críticas según el servicio, y de ahí el apéndice X4.",
+    "Creer que una competencia vale solo en un momento del ciclo del servicio: cada una se aplica en diseño, operación y mejora.",
+    "Considerar el desarrollo de competencias un evento único: es un proceso continuo con evaluación, plan, aprendizaje y retroalimentación.",
+    "Fijar el nivel de dominio sin mirar los SLA con los clientes: los acuerdos y la complejidad de los servicios elevan el nivel exigido."
+  ],
+  "reflexion": [
+    "¿Cuáles de las 30 competencias serían más críticas para el servicio principal de la oficina de proyectos de su entidad, y cuáles tiene hoy el equipo?",
+    "¿Cómo evalúan hoy las competencias del equipo? ¿Qué parte del ciclo (evaluar, brechas, plan, aprender, retroalimentación) falta?",
+    "¿Su equipo cubre bien los tres dominios (diseño, operación y mejora) o hay mucha operación y poco diseño y mejora?",
+    "¿Qué competencia podría elegir para su propio plan de desarrollo con una meta SMART en los próximos seis meses?"
+  ],
+  "tarjetas": [
+    { "frente": "¿Cuántas competencias núcleo define el libro para profesionales de la PMO?", "reverso": "30." },
+    { "frente": "¿Cuáles son los tres dominios de competencia de la PMO?", "reverso": "Diseño, operación y mejora." },
+    { "frente": "¿En qué consiste el dominio de diseño?", "reverso": "Concebir y desarrollar los servicios de la PMO, alineados con la estrategia y las necesidades de los interesados." },
+    { "frente": "¿En qué consiste el dominio de operación?", "reverso": "Gestionar y ejecutar a diario los servicios con consistencia, eficiencia, calidad y valor." },
+    { "frente": "¿En qué consiste el dominio de mejora?", "reverso": "Refinar y optimizar los servicios con análisis de desempeño, retroalimentación y acciones de mejora continua." },
+    { "frente": "¿Qué factores influyen en el nivel de dominio requerido de las competencias?", "reverso": "Complejidad de los servicios, madurez de la organización y los acuerdos de nivel de servicio con los clientes." },
+    { "frente": "¿Qué consecuencias tiene la falta de competencias en la PMO?", "reverso": "Ineficiencias, errores, oportunidades perdidas y erosión de la credibilidad." },
+    { "frente": "Nombre las competencias 1 a 10 de la lista.", "reverso": "Exactitud, adaptabilidad, habilidades analíticas, visión de negocio, colaboración, comunicación, resolución de conflictos, mejora continua, conciencia cultural, enfoque en el cliente." },
+    { "frente": "Nombre las competencias 11 a 20 de la lista.", "reverso": "Toma de decisiones, inteligencia interpersonal, integridad y ética, innovación, liderazgo, negociación, objetividad, proactividad, resolución de problemas, gestión de procesos." },
+    { "frente": "Nombre las competencias 21 a 30 de la lista.", "reverso": "Gestión de proyectos, construcción de relaciones, resiliencia, gestión de riesgos, involucramiento de interesados, influencia estratégica, pensamiento estratégico, trabajo en equipo, gestión del tiempo, habilidades de formación." },
+    { "frente": "¿Qué competencias destacan para servicios estratégicos?", "reverso": "Visión de negocio, pensamiento estratégico e influencia estratégica." },
+    { "frente": "¿Qué competencias destacan para servicios tácticos como gestión del conocimiento y capacitación?", "reverso": "Colaboración, habilidades de formación y mejora continua." },
+    { "frente": "¿Qué competencias destacan en servicios operativos como auditoría y aseguramiento de la calidad?", "reverso": "Atención al detalle y objetividad." },
+    { "frente": "¿Cuáles son los cinco pasos para desarrollar competencias?", "reverso": "Evaluar competencias actuales, identificar brechas y priorizar, plan personal con metas SMART, buscar aprendizaje diverso, y recoger y usar retroalimentación." },
+    { "frente": "¿Dónde están los perfiles de competencias críticas de los 26 servicios?", "reverso": "En el apéndice X4." }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Una PMO tiene excelentes ejecutores del servicio diario, pero casi nadie que conciba servicios nuevos o los revise con datos. ¿Qué desequilibrio muestra según el modelo de dominios?",
+      "opciones": [
+        "Exceso de competencia en mejora.",
+        "Fortaleza solo en operación, con debilidad en diseño y mejora.",
+        "Fortaleza solo en diseño.",
+        "No hay desequilibrio; un dominio es suficiente."
+      ],
+      "correcta": 1,
+      "explicacion": "El modelo pide un equipo con mezcla equilibrada de los tres dominios para cubrir la gestión de servicios desde su concepción hasta su optimización.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Cuál de las siguientes NO es un dominio de competencia de la PMO?",
+      "opciones": [
+        "Diseño",
+        "Operación",
+        "Gobernanza",
+        "Mejora"
+      ],
+      "correcta": 2,
+      "explicacion": "Los tres dominios son diseño, operación y mejora. La gobernanza es un servicio de la PMO, no un dominio de competencia.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una PMO planea reforzar al equipo que presta auditorías y aseguramiento de la calidad. Según el capítulo, ¿qué competencias son las más críticas?",
+      "opciones": [
+        "Influencia estratégica y visión de negocio.",
+        "Atención al detalle y objetividad.",
+        "Innovación y construcción de relaciones.",
+        "Habilidades de formación y colaboración."
+      ],
+      "correcta": 1,
+      "explicacion": "Para servicios operativos como auditoría y calidad, el libro destaca atención al detalle y objetividad, que permiten evaluaciones imparciales. La influencia estratégica y la formación con colaboración se asocian más con servicios estratégicos y tácticos.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Un profesional de la PMO hace una autoevaluación, descubre brechas y las prioriza. ¿Cuál es el paso siguiente del enfoque del libro?",
+      "opciones": [
+        "Recoger retroalimentación de 360 grados.",
+        "Elaborar un plan de desarrollo personalizado con metas SMART.",
+        "Solicitar una certificación sin más análisis.",
+        "Esperar la siguiente revisión anual."
+      ],
+      "correcta": 1,
+      "explicacion": "El orden es: evaluar, identificar brechas y priorizar, planificar con metas SMART, buscar aprendizaje diverso y recoger retroalimentación.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Qué factor es, según el capítulo, el más importante para determinar el nivel de dominio requerido en las competencias núcleo?",
+      "opciones": [
+        "El tamaño del equipo.",
+        "Los acuerdos de nivel de servicio establecidos con los clientes de la PMO.",
+        "El tipo de software que usa la PMO.",
+        "La antigüedad de la PMO."
+      ],
+      "correcta": 1,
+      "explicacion": "El libro cita la complejidad de los servicios, la madurez organizacional y, sobre todo, los SLA. Las otras opciones no aparecen como factores.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Un líder dice que, como la tabla 8-1 muestra la misma competencia en tres dominios, basta con evaluar a cada persona en uno de ellos. ¿Qué corrige el capítulo?",
+      "opciones": [
+        "Que cada competencia se aplica de forma distinta en diseño, operación y mejora, y el equipo debe cubrir los tres.",
+        "Que solo importa el dominio de operación.",
+        "Que las competencias de diseño no se necesitan en una PMO madura.",
+        "Que la tabla es solo de ejemplos para directivos."
+      ],
+      "correcta": 0,
+      "explicacion": "La tabla 8-1 da ejemplos de aplicación de cada competencia en los tres dominios; el modelo busca un equipo con mezcla equilibrada que cubra desde la concepción hasta la optimización.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "¿Qué se logra, según el libro, al asignar competencias por servicio y armar equipos con base en ellas?",
+      "opciones": [
+        "Se elimina la necesidad de capacitar.",
+        "Se aprovechan mejor las fortalezas, formando equipos más cohesionados y de mayor desempeño.",
+        "Se reducen los servicios a los estratégicos.",
+        "Se evita medir el desempeño."
+      ],
+      "correcta": 1,
+      "explicacion": "El capítulo señala que mapear competencias a servicios permite una asignación estratégica del recurso humano, con impacto en el éxito de los proyectos. Nada indica que reemplace la capacitación.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "En la tabla 8-1, ¿cuál de estos ejemplos corresponde a la competencia de gestión de proyectos en el dominio de operación?",
+      "opciones": [
+        "Planificar la implantación de nuevos servicios de la PMO.",
+        "Supervisar iniciativas de mejora de servicios de la PMO.",
+        "Ofrecer un servicio de gestión de proyectos a los clientes.",
+        "Capacitar a los equipos en nuevos procesos."
+      ],
+      "correcta": 2,
+      "explicacion": "En diseño se planifica la implantación de servicios; en operación se ofrece el servicio de gestión de proyectos a clientes; en mejora se supervisan las iniciativas de mejora. Capacitar equipos corresponde a la competencia de formación, no a la de gestión de proyectos.",
+      "nivel": "recordar"
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "id": "c13",
+  "numero": 13,
+  "parte": 3,
+  "titulo_es": "Visión general del volante (flywheel)",
+  "titulo_en": "Flywheel Overview",
+  "paginas": "139-144",
+  "idea_central": "El volante de la PMO generadora de valor convierte el ciclo de experiencia del cliente de la PMO en 10 pasos conectados, que se refuerzan entre sí y no forman una secuencia lineal.",
+  "por_que_importa": "Muchas PMO se quedan en hacer cumplir procesos y no logran mostrar su valor. Este capítulo da una hoja de ruta de 10 pasos centrada en el cliente, para que la PMO deje de ser un costo administrativo y pase a ser un socio que genera y demuestra valor de forma continua.",
+  "resumen": [
+    "El capítulo presenta el volante de la PMO generadora de valor (Value-Generating PMO Flywheel) como un modelo que pasa de una PMO centrada en procesos a una PMO dinámica y centrada en el cliente. Su meta es la mejora continua y la creación de valor visible. El texto lo describe como una guía práctica para diseñar, operar y mejorar la PMO.",
+    "El volante es la forma accionable de aplicar el ciclo de experiencia del cliente de la PMO, que forma parte del marco PMO Value Ring™. Ese ciclo tiene cinco etapas, y el volante divide cada etapa en dos pasos. El resultado son 10 pasos que van desde dar a conocer la PMO hasta lograr que el cliente reconozca su valor.",
+    "El término flywheel viene de la filosofía de negocios de Jim Collins (libro Good to Great). Un volante mecánico cuesta mucho poner en marcha, pero una vez girando se mantiene por inercia. Aplicado a la PMO: cada vuelta exitosa del ciclo hace más fácil y más efectiva la siguiente, y así se forma un círculo virtuoso.",
+    "El libro insiste en que el volante no es lineal. Se parece a un conjunto de engranajes en movimiento constante: mientras un engranaje (paso) gira, engancha al siguiente. En un momento dado la PMO está en varias etapas a la vez, por ejemplo incorporando un servicio nuevo mientras monitorea y mejora otros que ya operan, y evaluando necesidades emergentes mientras mide la percepción de valor.",
+    "Como los pasos se alimentan entre sí, lo aprendido en uno puede influir de inmediato en otro. Un ejemplo del texto: lo que se descubre en el reconocimiento de valor sobre los beneficios percibidos puede disparar el rediseño de un servicio en el desarrollo de servicios. Además, el modelo busca varios puntos de contacto con el cliente y un diálogo continuo, no un contacto único.",
+    "El capítulo lista los 10 pasos agrupados en las cinco etapas (exploración, diseño, despliegue, mejora y realización). Al terminar el paso 10, la PMO no se detiene: el reconocimiento de valor da el impulso para iniciar un nuevo ciclo de crecimiento.",
+    "Se justifica el modelo con cinco razones: enfoque en el cliente, creación de valor, construcción de impulso, adaptabilidad y mejora continua. El capítulo cierra con la idea de transformar la PMO de centro de costos a generadora de valor, de aplicadora de procesos a facilitadora del éxito, y de carga administrativa a socio indispensable, y anuncia que los capítulos siguientes revisan cada paso, empezando por la construcción de conciencia."
+  ],
+  "puntos_clave": [
+    "El volante tiene 10 pasos y es la versión accionable del ciclo de experiencia del cliente de la PMO del PMO Value Ring™.",
+    "Cada una de las 5 etapas del ciclo (exploración, diseño, despliegue, mejora, realización) corresponde a 2 pasos del volante.",
+    "El nombre flywheel se toma de Jim Collins: esfuerzos sostenidos e incrementales crean un círculo que se refuerza solo.",
+    "No es un proceso lineal: es un sistema interconectado donde la PMO trabaja en varios pasos al mismo tiempo, con distintos servicios y clientes.",
+    "Lo aprendido en un paso puede cambiar de inmediato lo que se hace en otro (por ejemplo, reconocimiento de valor puede llevar a rediseñar un servicio).",
+    "El paso 10 (reconocimiento de valor) da el impulso para iniciar un nuevo ciclo; el volante no termina.",
+    "La PMO mantiene múltiples puntos de contacto y un diálogo continuo con sus clientes, no un contacto único.",
+    "Las cinco razones de su importancia: enfoque en el cliente, creación de valor, construcción de impulso, adaptabilidad y mejora continua.",
+    "El resultado esperado es pasar de centro de costos a generador de valor, de aplicador de procesos a facilitador del éxito."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Los 10 pasos del volante de la PMO generadora de valor",
+      "nombre_en": "The 10 Steps of the Value-Generating PMO Flywheel",
+      "pagina": 142,
+      "nota": "Regla de memoria: cada etapa tiene 2 pasos, en orden 2-2-2-2-2. Idea corta por etapa: Explorar (dar a conocer y descubrir), Diseñar (prometer y construir), Desplegar (introducir y operar), Mejorar (medir y perfeccionar), Realizar (entregar valor y lograr que se reconozca).",
+      "items": [
+        {
+          "es": "Paso 1: Construcción de conciencia",
+          "en": "Step 1 - Awareness Building",
+          "detalle": "Hacer que los clientes potenciales y actuales conozcan la existencia y las capacidades de la PMO, y educarlos sobre cómo puede apoyar su trabajo."
+        },
+        {
+          "es": "Paso 2: Evaluación de necesidades",
+          "en": "Step 2 - Needs Assessment",
+          "detalle": "Descubrimiento profundo del panorama actual, las necesidades de los clientes y las oportunidades, con escucha activa, datos y análisis."
+        },
+        {
+          "es": "Paso 3: Propuesta de valor",
+          "en": "Step 3 - Value Proposition",
+          "detalle": "Formular con claridad cómo la PMO atenderá las necesidades identificadas, qué resultados y beneficios dará y qué valor generará para la organización."
+        },
+        {
+          "es": "Paso 4: Desarrollo de servicios",
+          "en": "Step 4 - Service Development",
+          "detalle": "Crear, refinar o rediseñar los servicios de la PMO con todo detalle; es un proceso creativo y colaborativo."
+        },
+        {
+          "es": "Paso 5: Incorporación de servicios",
+          "en": "Step 5 - Service Onboarding",
+          "detalle": "Introducir servicios nuevos o mejorados a los clientes, con gestión del cambio, capacitación y adopción fluida."
+        },
+        {
+          "es": "Paso 6: Operación del servicio",
+          "en": "Step 6 - Service Operation",
+          "detalle": "Entregar los servicios, gestionando la operación diaria y asegurando calidad y eficiencia constantes."
+        },
+        {
+          "es": "Paso 7: Monitoreo del servicio",
+          "en": "Step 7 - Service Monitoring",
+          "detalle": "Medir el desempeño de los servicios, con datos y retroalimentación, para saber si se cumplen las metas de eficiencia acordadas."
+        },
+        {
+          "es": "Paso 8: Mejora del servicio",
+          "en": "Step 8 - Service Improvement",
+          "detalle": "A partir de una evaluación integral de la madurez del servicio, identificar oportunidades y mejorar los servicios."
+        },
+        {
+          "es": "Paso 9: Entrega de valor",
+          "en": "Step 9 - Value Delivery",
+          "detalle": "Medir si se cumplió el valor prometido al cliente mediante los resultados esperados, y comunicar el valor creado."
+        },
+        {
+          "es": "Paso 10: Reconocimiento de valor",
+          "en": "Step 10 - Value Recognition",
+          "detalle": "Evaluar y medir la percepción del cliente para que la organización reconozca el aporte de la PMO; esto da impulso para iniciar un nuevo ciclo."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Las 5 etapas del ciclo de experiencia del cliente de la PMO y sus pasos",
+      "nombre_en": "PMO Customer Experience Cycle Stages (and their flywheel steps)",
+      "pagina": 142,
+      "nota": "El libro llama etapas (stages) a la agrupación del ciclo; cada una agrupa dos pasos consecutivos. Los nombres en inglés de las etapas son Exploration, Design, Deployment, Enhancement y Realization (el texto las nombra en minúscula, en inglés).",
+      "items": [
+        {
+          "es": "Exploración",
+          "en": "Exploration stage",
+          "detalle": "Pasos 1 y 2: Awareness Building y Needs Assessment."
+        },
+        {
+          "es": "Diseño",
+          "en": "Design stage",
+          "detalle": "Pasos 3 y 4: Value Proposition y Service Development."
+        },
+        {
+          "es": "Despliegue",
+          "en": "Deployment stage",
+          "detalle": "Pasos 5 y 6: Service Onboarding y Service Operation."
+        },
+        {
+          "es": "Mejora",
+          "en": "Enhancement stage",
+          "detalle": "Pasos 7 y 8: Service Monitoring y Service Improvement."
+        },
+        {
+          "es": "Realización",
+          "en": "Realization stage",
+          "detalle": "Pasos 9 y 10: Value Delivery y Value Recognition."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Razones de la importancia del volante",
+      "nombre_en": "The Importance of the Value-Generating PMO Flywheel",
+      "pagina": 143,
+      "nota": "Cinco razones; el libro las presenta en este orden.",
+      "items": [
+        {
+          "es": "Enfoque en el cliente",
+          "en": "Customer centricity",
+          "detalle": "Al centrarse en las necesidades y experiencias del cliente, la PMO sigue siendo relevante y valiosa para sus usuarios."
+        },
+        {
+          "es": "Creación de valor",
+          "en": "Value creation",
+          "detalle": "Con pasos explícitos de entrega y reconocimiento de valor, la PMO va más allá de gestionar procesos y genera valor real."
+        },
+        {
+          "es": "Construcción de impulso",
+          "en": "Momentum building",
+          "detalle": "A medida que el volante gana velocidad, aumentan el impacto y la eficiencia de la PMO, en un ciclo que se refuerza solo."
+        },
+        {
+          "es": "Adaptabilidad",
+          "en": "Adaptability",
+          "detalle": "La evaluación y mejora continuas permiten adaptarse rápido a los cambios en las necesidades de la organización."
+        },
+        {
+          "es": "Mejora continua",
+          "en": "Continuous improvement",
+          "detalle": "La naturaleza cíclica anima a refinar y adaptar los servicios de forma permanente."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Transformaciones que promete el modelo",
+      "nombre_en": "PMO transformations promised by the flywheel",
+      "pagina": 144,
+      "nota": "Tres pares de tipo de PMO antes/después; sirven para recordar el cambio de mentalidad.",
+      "items": [
+        {
+          "es": "De centro de costos a impulsor de valor",
+          "en": "From cost centers to value drivers",
+          "detalle": "La PMO deja de verse como gasto y pasa a mostrar la riqueza que genera."
+        },
+        {
+          "es": "De aplicador de procesos a habilitador del éxito",
+          "en": "From process enforcers to success enablers",
+          "detalle": "La PMO pasa de exigir cumplimiento a facilitar que los clientes logren resultados."
+        },
+        {
+          "es": "De carga administrativa a socio indispensable",
+          "en": "From administrative overhead to indispensable partners",
+          "detalle": "La PMO se vuelve un aliado clave en los logros de la organización."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Elementos del contexto que rodean el diagrama del volante (Figura 13-1)",
+      "nombre_en": "Context elements shown around the flywheel (Figure 13-1)",
+      "pagina": 140,
+      "nota": "Interpretación mía: el texto extraído de la figura muestra estos rótulos alrededor del círculo de 10 pasos; el cuerpo del capítulo no los explica, así que conviene verificarlos en la figura del libro.",
+      "items": [
+        {
+          "es": "Estrategia organizacional",
+          "en": "Organizational Strategy",
+          "detalle": "Aparece como elemento de contexto en la figura."
+        },
+        {
+          "es": "Mandato de la PMO",
+          "en": "PMO Mandate",
+          "detalle": "Aparece como elemento de contexto en la figura."
+        },
+        {
+          "es": "Cultura y madurez organizacional",
+          "en": "Organizational Culture and Maturity",
+          "detalle": "Aparece como elemento de contexto en la figura."
+        },
+        {
+          "es": "Estructura organizacional",
+          "en": "Organizational Structure",
+          "detalle": "Aparece como elemento de contexto en la figura."
+        },
+        {
+          "es": "Perfil específico de la industria",
+          "en": "Industry-Specific Profile",
+          "detalle": "Aparece como elemento de contexto en la figura."
+        }
+      ]
+    }
+  ],
+  "terminos": [
+    {
+      "es": "Volante de la PMO generadora de valor",
+      "en": "Value-Generating PMO Flywheel",
+      "definicion": "Modelo de 10 pasos que aplica el ciclo de experiencia del cliente de la PMO y busca que cada vuelta refuerce a la siguiente, generando valor continuo."
+    },
+    {
+      "es": "Ciclo de experiencia del cliente de la PMO",
+      "en": "PMO customer experience cycle",
+      "definicion": "Marco de alto nivel del PMO Value Ring™ con cinco etapas: exploración, diseño, despliegue, mejora y realización."
+    },
+    {
+      "es": "Efecto volante",
+      "en": "Flywheel effect",
+      "definicion": "Idea tomada de Jim Collins: los esfuerzos pequeños y sostenidos acumulan impulso hasta que el sistema se mueve con su propia inercia."
+    },
+    {
+      "es": "Círculo virtuoso",
+      "en": "Virtuous circle",
+      "definicion": "Situación en que cada éxito facilita el siguiente; en la PMO, cada ciclo exitoso hace más fácil y más impactante el próximo."
+    },
+    {
+      "es": "Puntos de contacto",
+      "en": "Touchpoints",
+      "definicion": "Momentos y canales en que la PMO interactúa con sus clientes; el modelo busca mantener varios y de forma continua."
+    },
+    {
+      "es": "PMO centrada en el cliente",
+      "en": "Customer-centric PMO",
+      "definicion": "PMO que organiza sus servicios alrededor de las necesidades y la experiencia de sus clientes, no alrededor de sus propios procesos."
+    }
+  ],
+  "trampas": [
+    "Pensar que los 10 pasos se hacen una sola vez y en fila: el libro dice que no es lineal y que la PMO trabaja en varios pasos a la vez.",
+    "Creer que el paso 10 cierra el modelo: al contrario, el reconocimiento de valor da el impulso para iniciar un nuevo ciclo.",
+    "Confundir ciclo con volante: el ciclo tiene 5 etapas; el volante lo desglosa en 10 pasos (2 por etapa).",
+    "Pensar que el volante reemplaza al PMO Value Ring™: es la forma de implementar una parte de él, el ciclo de experiencia del cliente.",
+    "Suponer que un solo contacto con el cliente basta: el modelo pide diálogo continuo y varios puntos de contacto."
+  ],
+  "reflexion": [
+    "En tu entidad, en qué pasos del volante está hoy la PMO o la unidad que gestiona proyectos, y cuáles prácticamente no existen?",
+    "Hay servicios que ya operan mientras otros apenas se diseñan? Cómo se aprovecha lo aprendido en unos para mejorar otros?",
+    "Quién percibe a la PMO como un centro de costos y qué evidencia de valor necesitaría ver para cambiar de opinión?",
+    "Qué diferencia habría en tu organización entre ejecutar una secuencia de pasos una sola vez y mantener un volante en marcha?"
+  ],
+  "tarjetas": [
+    {
+      "frente": "Cuántos pasos tiene el volante de la PMO generadora de valor?",
+      "reverso": "10 pasos, dos por cada una de las 5 etapas del ciclo de experiencia del cliente."
+    },
+    {
+      "frente": "Cuáles son los 10 pasos del volante en orden?",
+      "reverso": "1 Awareness Building, 2 Needs Assessment, 3 Value Proposition, 4 Service Development, 5 Service Onboarding, 6 Service Operation, 7 Service Monitoring, 8 Service Improvement, 9 Value Delivery, 10 Value Recognition."
+    },
+    {
+      "frente": "Cuáles son las 5 etapas del ciclo de experiencia del cliente de la PMO?",
+      "reverso": "Exploration, Design, Deployment, Enhancement, Realization (exploración, diseño, despliegue, mejora, realización)."
+    },
+    {
+      "frente": "Qué pasos pertenecen a la etapa de exploración?",
+      "reverso": "Paso 1 Awareness Building y paso 2 Needs Assessment."
+    },
+    {
+      "frente": "Qué pasos pertenecen a la etapa de diseño?",
+      "reverso": "Paso 3 Value Proposition y paso 4 Service Development."
+    },
+    {
+      "frente": "Qué pasos pertenecen a la etapa de despliegue?",
+      "reverso": "Paso 5 Service Onboarding y paso 6 Service Operation."
+    },
+    {
+      "frente": "Qué pasos pertenecen a la etapa de mejora?",
+      "reverso": "Paso 7 Service Monitoring y paso 8 Service Improvement."
+    },
+    {
+      "frente": "Qué pasos pertenecen a la etapa de realización?",
+      "reverso": "Paso 9 Value Delivery y paso 10 Value Recognition."
+    },
+    {
+      "frente": "De dónde viene la idea de flywheel y qué significa?",
+      "reverso": "De Jim Collins (Good to Great). Esfuerzos sostenidos crean un ciclo que, una vez en marcha, se refuerza con su propio impulso."
+    },
+    {
+      "frente": "Por qué el volante no es un proceso lineal?",
+      "reverso": "Porque funciona como engranajes en movimiento: la PMO está en varios pasos a la vez y lo aprendido en uno influye de inmediato en otros."
+    },
+    {
+      "frente": "Cuáles son las 5 razones de la importancia del volante?",
+      "reverso": "Customer centricity, value creation, momentum building, adaptability y continuous improvement."
+    },
+    {
+      "frente": "Con qué marco se relaciona el volante?",
+      "reverso": "Es la implementación accionable del ciclo de experiencia del cliente de la PMO del PMO Value Ring™."
+    },
+    {
+      "frente": "Qué pasa después del paso 10?",
+      "reverso": "No termina: el reconocimiento de valor da impulso para iniciar un nuevo ciclo, apoyado en lo aprendido."
+    }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Un nuevo director de PMO explica el volante a su equipo y dice que primero deben terminar por completo la construcción de conciencia, luego la evaluación de necesidades, y así sucesivamente sin volver atrás. Según el libro, qué corrección es la más adecuada?",
+      "opciones": [
+        "El volante es un sistema interconectado y la PMO suele trabajar en varios pasos a la vez, con distintos servicios en distintas fases.",
+        "Es correcto: cada paso debe cerrarse antes de iniciar el siguiente.",
+        "Solo los pasos de la misma etapa pueden hacerse en paralelo.",
+        "El volante es lineal hasta el paso 6 y circular desde el 7."
+      ],
+      "correcta": 0,
+      "explicacion": "El libro dice que el volante no es lineal: opera como engranajes y la PMO puede, por ejemplo, incorporar un servicio nuevo mientras mejora otros. Las otras opciones imponen una secuencia que el texto rechaza.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Cuántos pasos tiene el volante y cómo se relaciona con el ciclo de experiencia del cliente de la PMO?",
+      "opciones": [
+        "5 pasos, uno por etapa del ciclo.",
+        "8 pasos, divididos en dos mitades.",
+        "10 pasos, dos por cada una de las cinco etapas del ciclo.",
+        "12 pasos, uno por mes del año."
+      ],
+      "correcta": 2,
+      "explicacion": "El ciclo tiene cinco etapas y cada una se desglosa en dos pasos, de ahí los 10 pasos del volante.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "En qué etapa del ciclo se ubican los pasos de monitoreo y mejora del servicio?",
+      "opciones": [
+        "Exploración",
+        "Diseño",
+        "Realización",
+        "Mejora (Enhancement)"
+      ],
+      "correcta": 3,
+      "explicacion": "Service Monitoring (paso 7) y Service Improvement (paso 8) forman la etapa Enhancement. Value Delivery y Value Recognition son de Realización.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una PMO recibe retroalimentación en el paso de reconocimiento de valor: los clientes dicen que un servicio de reportes les aporta poco. Qué ilustra mejor el libro sobre lo que debería ocurrir?",
+      "opciones": [
+        "Esperar a completar el ciclo y recién entonces revisar el servicio.",
+        "Usar ese aprendizaje de inmediato para influir en el desarrollo de servicios, incluso rediseñando el servicio existente.",
+        "Ignorarlo, porque el reconocimiento de valor es el último paso.",
+        "Reiniciar desde la construcción de conciencia sin cambiar nada más."
+      ],
+      "correcta": 1,
+      "explicacion": "El texto da justamente este ejemplo: los hallazgos del reconocimiento de valor pueden alimentar el desarrollo de servicios y disparar un rediseño. No hay que esperar al final del ciclo.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Qué significa la analogía del volante (flywheel) tomada de Jim Collins aplicada a la PMO?",
+      "opciones": [
+        "La PMO debe girar rápido desde el primer día para no perder clientes.",
+        "La PMO debe repetir siempre los mismos servicios sin cambios.",
+        "El esfuerzo sostenido genera impulso, de modo que cada ciclo exitoso facilita y potencia el siguiente.",
+        "El volante reemplaza la necesidad de medir resultados."
+      ],
+      "correcta": 2,
+      "explicacion": "Un volante cuesta arrancar pero luego se mueve con su propio impulso; en la PMO, los éxitos acumulados crean un círculo virtuoso. No se trata de velocidad inicial ni de repetir sin cambios.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Cuál de las siguientes NO es una de las cinco razones de importancia del volante que menciona el libro?",
+      "opciones": [
+        "Reducción de personal de la PMO",
+        "Enfoque en el cliente (customer centricity)",
+        "Construcción de impulso (momentum building)",
+        "Adaptabilidad"
+      ],
+      "correcta": 0,
+      "explicacion": "Las cinco son: customer centricity, value creation, momentum building, adaptability y continuous improvement. La reducción de personal no aparece.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Qué paso del volante es el que, según el libro, da el impulso para iniciar un nuevo ciclo?",
+      "opciones": [
+        "Paso 1, Awareness Building",
+        "Paso 6, Service Operation",
+        "Paso 9, Value Delivery",
+        "Paso 10, Value Recognition"
+      ],
+      "correcta": 3,
+      "explicacion": "El reconocimiento de valor, al medir la percepción de los clientes, fortalece el apoyo y proporciona el impulso para un nuevo ciclo. La entrega de valor (paso 9) mide el valor prometido, pero no es la que se describe como inicio de la nueva vuelta.",
+      "nivel": "comprender"
+    }
+  ]
+}

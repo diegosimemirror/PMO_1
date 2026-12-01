@@ -1,0 +1,241 @@
+{
+  "nombre_en": "PMO Value Ring™",
+  "descripcion": "Es el marco de la Parte 2: el cliente al centro y, hacia afuera, el volante de 10 pasos, el ciclo de 5 etapas, los 3 pilares estructurales y los 4 elementos base de la organización.",
+  "nota_figura": "Disposición verificada contra la figura 9-1 del libro (p. 103). El dibujo del sitio es un esquema propio, no una reproducción de la figura.",
+  "capas": [
+    {
+      "id": "cliente",
+      "nombre_es": "Cliente de la PMO",
+      "nombre_en": "PMO customer",
+      "capitulo": 9,
+      "posicion": "Centro: el círculo del cliente de la PMO.",
+      "descripcion": "Referencia principal de los profesionales de la PMO para dar forma a estrategias, definir objetivos y gestionar operaciones. Todo el marco gira alrededor de este elemento.",
+      "elementos": [
+        {
+          "es": "Cliente de la PMO",
+          "en": "PMO customer",
+          "detalle": "Se convierte en socio real de la PMO para generar valor para él y para la organización.",
+          "orden": 1
+        }
+      ]
+    },
+    {
+      "id": "volante",
+      "nombre_es": "Volante generador de valor de la PMO",
+      "nombre_en": "Value-generating PMO flywheel",
+      "capitulo": 13,
+      "posicion": "Primer anillo: diez cuñas numeradas del 1 al 10 en sentido horario, empezando arriba (el paso 10 queda junto al 1).",
+      "descripcion": "Desglosa cada una de las cinco etapas del ciclo en dos pasos accionables (10 en total). No es lineal: los pasos se engranan como engranajes en movimiento y la PMO trabaja varios a la vez; cada vuelta da impulso a la siguiente.",
+      "elementos": [
+        {
+          "es": "Paso 1: Construcción de conciencia",
+          "en": "Awareness Building",
+          "detalle": "Dar a conocer la PMO y educar a clientes actuales y potenciales; etapa de exploración.",
+          "orden": 1
+        },
+        {
+          "es": "Paso 2: Evaluación de necesidades",
+          "en": "Needs Assessment",
+          "detalle": "Descubrir el panorama, las necesidades y oportunidades mediante escucha, datos y análisis; etapa de exploración.",
+          "orden": 2
+        },
+        {
+          "es": "Paso 3: Propuesta de valor",
+          "en": "Value Proposition",
+          "detalle": "Formular cómo la PMO atenderá las necesidades y generará valor; etapa de diseño.",
+          "orden": 3
+        },
+        {
+          "es": "Paso 4: Desarrollo de servicios",
+          "en": "Service Development",
+          "detalle": "Crear, refinar o rediseñar los servicios en detalle; etapa de diseño.",
+          "orden": 4
+        },
+        {
+          "es": "Paso 5: Incorporación de servicios",
+          "en": "Service Onboarding",
+          "detalle": "Presentar servicios nuevos o mejorados con gestión del cambio y capacitación; etapa de despliegue.",
+          "orden": 5
+        },
+        {
+          "es": "Paso 6: Operación de servicios",
+          "en": "Service Operation",
+          "detalle": "Entregar los servicios y gestionar la operación diaria con calidad y eficiencia; etapa de despliegue.",
+          "orden": 6
+        },
+        {
+          "es": "Paso 7: Monitoreo de servicios",
+          "en": "Service Monitoring",
+          "detalle": "Medir el desempeño y recoger datos y comentarios; etapa de mejora.",
+          "orden": 7
+        },
+        {
+          "es": "Paso 8: Mejora de servicios",
+          "en": "Service Improvement",
+          "detalle": "Mejorar los servicios a partir de la evaluación de madurez; etapa de mejora.",
+          "orden": 8
+        },
+        {
+          "es": "Paso 9: Entrega de valor",
+          "en": "Value Delivery",
+          "detalle": "Medir el valor prometido mediante los resultados esperados; etapa de realización.",
+          "orden": 9
+        },
+        {
+          "es": "Paso 10: Reconocimiento del valor",
+          "en": "Value Recognition",
+          "detalle": "Asegurar que los clientes reconozcan la contribución de la PMO y dar impulso a un nuevo ciclo; etapa de realización.",
+          "orden": 10
+        }
+      ]
+    },
+    {
+      "id": "ciclo",
+      "nombre_es": "Ciclo de experiencia del cliente de la PMO",
+      "nombre_en": "PMO customer experience cycle",
+      "capitulo": 12,
+      "posicion": "Segundo anillo: cinco arcos, cada uno abarca dos pasos. Exploración arriba a la derecha, Diseño a la derecha, Despliegue abajo, Mejora a la izquierda y Realización arriba a la izquierda.",
+      "descripcion": "Cinco etapas iterativas que responden a necesidades, expectativas y comentarios cambiantes de los clientes; actúan como agente de unión entre clientes y PMO. Cada revolución se apoya en la anterior y forma una espiral de valor creciente.",
+      "elementos": [
+        {
+          "es": "Exploración",
+          "en": "Exploration",
+          "detalle": "Descubrir el panorama y las necesidades y educar a los clientes; corresponde a los pasos 1 y 2.",
+          "orden": 1
+        },
+        {
+          "es": "Diseño",
+          "en": "Design",
+          "detalle": "Elaborar la propuesta de valor, el portafolio y la hoja de ruta; pasos 3 y 4.",
+          "orden": 2
+        },
+        {
+          "es": "Despliegue",
+          "en": "Deployment",
+          "detalle": "Llevar los servicios a la operación; pasos 5 y 6.",
+          "orden": 3
+        },
+        {
+          "es": "Mejora",
+          "en": "Enhancement",
+          "detalle": "Medir y mejorar servicios y avanzar la madurez; pasos 7 y 8.",
+          "orden": 4
+        },
+        {
+          "es": "Realización",
+          "en": "Realization",
+          "detalle": "Demostrar el valor y la percepción de valor, y preparar el nuevo ciclo; pasos 9 y 10.",
+          "orden": 5
+        }
+      ]
+    },
+    {
+      "id": "estructurales",
+      "nombre_es": "Componentes estructurales de la PMO",
+      "nombre_en": "PMO structural components",
+      "capitulo": 11,
+      "posicion": "Tercer anillo: tres arcos. Mandato arriba, Gobernanza abajo a la derecha y Estrategia de la PMO abajo a la izquierda.",
+      "descripcion": "Los tres pilares sobre los que se construye la PMO. El mandato es el por qué, la gobernanza el quién y el cuándo, y la estrategia el qué y el cómo. Se refuerzan entre sí y cada uno está influido por los cuatro elementos base (figura 11-2).",
+      "elementos": [
+        {
+          "es": "Mandato de la PMO",
+          "en": "PMO mandate",
+          "detalle": "Propósito, alcance de cobertura y justificación de la PMO; se formaliza en el acta.",
+          "orden": 1
+        },
+        {
+          "es": "Gobernanza de la PMO",
+          "en": "PMO governance",
+          "detalle": "Decisiones, roles, responsabilidades, rendición de cuentas y políticas de la PMO como entidad.",
+          "orden": 2
+        },
+        {
+          "es": "Estrategia de la PMO",
+          "en": "PMO strategy",
+          "detalle": "Plan dinámico a corto, mediano y largo plazo para entregar valor y evolucionar.",
+          "orden": 3
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "nombre_es": "Elementos base organizacionales",
+      "nombre_en": "Organizational baseline elements",
+      "capitulo": 10,
+      "posicion": "Fondo: los cuatro lados del cuadrado. Estrategia organizacional arriba, Estructura a la derecha, Perfil de industria abajo, y Cultura y madurez a la izquierda.",
+      "descripcion": "El ADN organizacional: el contexto que condiciona el diseño y la operación de la PMO. Son estáticos solo en apariencia: cambian con el mercado y el crecimiento, y un desajuste entre ellos afecta el valor de la PMO.",
+      "elementos": [
+        {
+          "es": "Estrategia organizacional",
+          "en": "Organizational strategy",
+          "detalle": "Brújula que da dirección y propósito a la PMO.",
+          "orden": 1
+        },
+        {
+          "es": "Cultura y madurez organizacional",
+          "en": "Organizational culture and maturity",
+          "detalle": "Fuerzas invisibles que impulsan o frenan a la PMO.",
+          "orden": 2
+        },
+        {
+          "es": "Estructura organizacional",
+          "en": "Organizational structure",
+          "detalle": "Jerarquías, canales y decisión dentro de los que opera la PMO; hay que conocer la estructura real.",
+          "orden": 3
+        },
+        {
+          "es": "Perfil específico de industria",
+          "en": "Industry-specific profile",
+          "detalle": "Regulaciones, prácticas y desafíos del sector que condicionan la PMO.",
+          "orden": 4
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    "Orden conceptual de adentro hacia afuera según la figura: cliente (centro) → volante de 10 pasos → ciclo de 5 etapas → componentes estructurales (3 pilares) → elementos base (4, perímetro). El orden de presentación en el libro es otro: los cinco elementos se listan como cliente, base, estructurales, ciclo y volante, y los capítulos 10 a 12 los desarrollan en el orden base, estructurales, ciclo.",
+    "Cada etapa del ciclo equivale a dos pasos del volante: Exploración = pasos 1 y 2 (Awareness Building, Needs Assessment); Diseño = 3 y 4 (Value Proposition, Service Development); Despliegue = 5 y 6 (Service Onboarding, Service Operation); Mejora = 7 y 8 (Service Monitoring, Service Improvement); Realización = 9 y 10 (Value Delivery, Value Recognition).",
+    "El ciclo y el volante son iterativos: la realización (paso 10) alimenta una nueva exploración y las etapas se solapan. El volante se describe como un conjunto de engranajes: la PMO trabaja en varios pasos a la vez sobre servicios distintos, y lo aprendido en un paso (por ejemplo, la percepción de valor en el paso 10) puede alterar de inmediato otro (por ejemplo, el desarrollo de servicios en el paso 4).",
+    "Cada elemento base influye en cada uno de los tres pilares (12 relaciones, figura 11-2): la estrategia organizacional fija dirección y alineación, la estructura determina autoridad y reporte, la cultura y madurez moldea la formalización y la evolución, y el perfil de industria define requisitos y cumplimiento.",
+    "Los pilares se influyen entre sí (figura 11-2): el mandato estructura la gobernanza (A) y orienta la estrategia (B); la gobernanza asegura que la estrategia se implemente (C); a su vez, la estrategia puede refinar o ampliar el mandato, la gobernanza informa ajustes al mandato y la estrategia evolutiva moldea la adaptación de la gobernanza.",
+    "Los pilares estructurales dan forma, dirección y propósito a la PMO; el ciclo y el volante son la parte que se mueve y entrega valor al cliente. El libro dice que el ciclo ayuda a que los componentes estructurales se usen eficazmente para crear experiencias positivas.",
+    "Dentro del ciclo, el acta del mandato se revisa y valida en pasos posteriores del marco; la gobernanza y la estrategia comienzan como propuestas simples basadas en las suposiciones iniciales y ganan detalle a medida que la PMO conoce a sus clientes."
+  ],
+  "mapa_etapa_pasos": [
+    {
+      "etapa": "Exploración (Exploration)",
+      "pasos": [
+        1,
+        2
+      ]
+    },
+    {
+      "etapa": "Diseño (Design)",
+      "pasos": [
+        3,
+        4
+      ]
+    },
+    {
+      "etapa": "Despliegue (Deployment)",
+      "pasos": [
+        5,
+        6
+      ]
+    },
+    {
+      "etapa": "Mejora (Enhancement)",
+      "pasos": [
+        7,
+        8
+      ]
+    },
+    {
+      "etapa": "Realización (Realization)",
+      "pasos": [
+        9,
+        10
+      ]
+    }
+  ]
+}

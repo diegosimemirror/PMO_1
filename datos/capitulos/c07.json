@@ -1,0 +1,308 @@
+{
+  "id": "c07",
+  "numero": 7,
+  "parte": 1,
+  "titulo_es": "Servicios de la PMO y madurez de la PMO",
+  "titulo_en": "PMO Services and PMO Maturity",
+  "paginas": "71-86",
+  "idea_central": "La PMO debe pensar en servicios y no en funciones; ofrece 26 servicios comunes con seis enfoques de entrega según la madurez del cliente, y su madurez se mide por la calidad de sus servicios, no por su tipo.",
+  "por_que_importa": "Quien trabaja en una PMO suele oír etiquetas como «PMO directiva» o «PMO de control» que no reflejan la práctica. Este capítulo da un catálogo de servicios y un modelo flexible de enfoques que permite ofrecer el mismo servicio de distinta forma a clientes distintos. También corrige mitos sobre la madurez que llevan a perseguir una PMO «estratégica» sin que nadie la necesite.",
+  "resumen": [
+    "El capítulo propone pasar de ver a la PMO como un conjunto de funciones a verla como un proveedor de servicios. Hablar de servicios hace más fácil definir, medir y evaluar la oferta, favorece una relación de doble vía con el cliente y permite acordar expectativas y acuerdos de nivel de servicio. Los servicios no son estáticos: cambian con las metas de la organización, los clientes y la madurez de la PMO.",
+    "Los servicios se clasifican en tres categorías (estratégicos, tácticos y operativos, tabla 7-1) y se aplican en tres dominios (portafolio, programa y proyecto). Lo estratégico se alinea con la estrategia y el nivel ejecutivo; lo táctico sirve a varios proyectos a la vez y estandariza; lo operativo sirve a un proyecto, programa o cliente concreto en el día a día.",
+    "La tabla 7-2 presenta los 26 servicios más comunes observados en la comunidad global de PMO: 7 estratégicos, 5 tácticos y 14 operativos, cada uno con sus dominios. El libro aclara que existen otros servicios y variantes menos frecuentes que no por eso son menos necesarios, pues sirven para adaptar la PMO a cada organización.",
+    "Luego se introducen los enfoques de servicio (service approaches). El modelo clásico de tipos fijos de PMO (consultiva, directiva, de apoyo, de control) se considera insuficiente: una PMO puede ofrecer el mismo servicio a dos clientes con enfoques distintos según su madurez en gestión de proyectos. Hay seis enfoques que van de más autonomía del cliente (consultivo) a menos (gestionado), como se ve en la figura 7-1. El capítulo da diez ejemplos de servicios con sus enfoques.",
+    "El enfoque se elige según cultura organizacional, madurez del cliente, recursos disponibles y naturaleza de los proyectos, y puede ser híbrido. Con el tiempo, la PMO suele pasar de enfoques más prácticos y controladores hacia otros más consultivos a medida que sus clientes maduran. La PMO moderna se define por su capacidad de transitar entre enfoques, no por uno solo.",
+    "La última parte trata la madurez de los servicios (PMO service maturity). Distingue la madurez de la PMO de la madurez organizacional en gestión de proyectos, critica los modelos que consideran madura a una PMO por el solo hecho de existir y rechaza un modelo único de «PMO madura». Se desmontan dos mitos y se enfatiza que la madurez sin alineación con las necesidades reales no genera percepción de valor. La Evaluación de Madurez de Servicios de la PMO está en el apéndice X3."
+  ],
+  "puntos_clave": [
+    "Pasar de funciones a servicios coloca a la PMO como proveedor de valor, hace sus ofertas más fáciles de definir y medir y permite acuerdos de nivel de servicio.",
+    "Los servicios se agrupan en tres categorías (estratégicos, tácticos, operativos) y tres dominios (portafolio, programa, proyecto).",
+    "El libro lista los 26 servicios más comunes: 7 estratégicos, 5 tácticos y 14 operativos.",
+    "Los tipos fijos de PMO (consultiva, directiva, de apoyo, de control) no reflejan la realidad; la PMO usa distintos enfoques según el cliente y el servicio.",
+    "Hay seis enfoques de servicio: consultivo, de apoyo, facilitador, directivo, de control y gestionado.",
+    "A mayor madurez del cliente, más autonomía; a menor madurez, más dirección o control por parte de la PMO.",
+    "Los enfoques pueden combinarse (modelo híbrido) y pueden cambiar con el tiempo, normalmente hacia lo más consultivo.",
+    "La madurez de la PMO es distinta de la madurez organizacional en gestión de proyectos, y se mide por cómo de bien entrega sus servicios.",
+    "Dos mitos: «una PMO estratégica es una PMO madura» y «la PMO debe evolucionar de operativa a estratégica».",
+    "Ser estratégica, táctica u operativa es una consecuencia de atender necesidades, no un objetivo; el nivel de madurez correcto es el que la organización necesita, no el más alto."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Categorías de servicios de la PMO",
+      "nombre_en": "PMO Service Categories (Strategic, Tactical, Operational)",
+      "pagina": 73,
+      "nota": "Tabla 7-1. Regla para recordarlas: estratégico = toda la organización; táctico = varios proyectos a la vez; operativo = un proyecto o cliente concreto.",
+      "items": [
+        { "es": "Estratégico", "en": "Strategic", "detalle": "Se alinea directamente con el portafolio, la estrategia y las metas; implica decisión y supervisión de nivel ejecutivo; impacta a toda la organización o a varios departamentos; influye en la cultura y la madurez en gestión de proyectos." },
+        { "es": "Táctico", "en": "Tactical", "detalle": "Sirve a varios programas, proyectos o clientes a la vez; involucra a la gerencia media y a profesionales de proyecto senior; estandariza procesos y metodologías; gestiona recursos compartidos e interdependencias; facilita la comunicación y la coordinación entre iniciativas." },
+        { "es": "Operativo", "en": "Operational", "detalle": "Sirve a programas, proyectos o clientes individuales; involucra directamente a gerentes y equipos; da apoyo y resolución de problemas del día a día; se enfoca en entregables e hitos específicos." }
+      ]
+    },
+    {
+      "nombre_es": "Dominios de aplicación de los servicios",
+      "nombre_en": "PMO Service Domains (Portfolio, Program, Project)",
+      "pagina": 72,
+      "nota": "Cada servicio de la tabla 7-2 indica en qué dominios aplica.",
+      "items": [
+        { "es": "Portafolio", "en": "Portfolio", "detalle": "Gestión estratégica de todos los programas y proyectos: planificación, priorización, medición del desempeño y alineación con la estrategia." },
+        { "es": "Programa", "en": "Program", "detalle": "Gestión coordinada de varios proyectos relacionados para una meta común: gobernanza del programa, asignación de recursos, riesgos y realización de beneficios." },
+        { "es": "Proyecto", "en": "Project", "detalle": "Gestión de proyectos individuales a tiempo, dentro del presupuesto y con la calidad requerida: planificación, ejecución, monitoreo y cierre." }
+      ]
+    },
+    {
+      "nombre_es": "Servicios estratégicos de la PMO (7)",
+      "nombre_en": "Strategic PMO Services",
+      "pagina": 74,
+      "nota": "Servicios 1 a 7 de la tabla 7-2. Se indican los dominios en que aplica cada uno.",
+      "items": [
+        { "es": "1. Asesoría al nivel ejecutivo", "en": "Advice to executive level", "detalle": "Orientación estratégica a la alta dirección sobre gestión de portafolio, programas y proyectos para alinear con los objetivos. Dominios: portafolio, programa y proyecto." },
+        { "es": "2. Gestión de la realización de beneficios", "en": "Benefits realization management", "detalle": "Gestionar y medir los beneficios del portafolio de programas y proyectos para que entreguen el valor esperado. Dominios: portafolio y programa." },
+        { "es": "3. Fomento de la cultura de proyectos", "en": "Foster project culture", "detalle": "Promover la cultura de gestión de proyectos para elevar la conciencia, el apoyo y la colaboración. Dominios: portafolio, programa y proyecto." },
+        { "es": "4. Supervisión de la gobernanza", "en": "Governance oversight", "detalle": "Establecer y mantener marcos de gobernanza para que se gestione según políticas y estándares. Dominios: portafolio, programa y proyecto." },
+        { "es": "5. Gestión del cambio organizacional", "en": "Organizational change management", "detalle": "Gestionar el impacto de los cambios organizacionales sobre programas y proyectos para transiciones fluidas. Dominios: programa y proyecto." },
+        { "es": "6. Gestión de portafolio", "en": "Portfolio management", "detalle": "Supervisar selección, priorización, monitoreo y gestión de programas y proyectos del portafolio. Dominio: portafolio." },
+        { "es": "7. Apoyo a la planificación estratégica", "en": "Strategic planning support", "detalle": "Apoyar la planificación estratégica para que programas y proyectos se alineen con metas de largo plazo. Dominio: portafolio." }
+      ]
+    },
+    {
+      "nombre_es": "Servicios tácticos de la PMO (5)",
+      "nombre_en": "Tactical PMO Services",
+      "pagina": 74,
+      "nota": "Servicios 8 a 12 de la tabla 7-2.",
+      "items": [
+        { "es": "8. Gestión del conocimiento", "en": "Knowledge management", "detalle": "Capturar, organizar y compartir conocimiento, lecciones aprendidas y buenas prácticas para el aprendizaje organizacional. Dominios: portafolio, programa y proyecto." },
+        { "es": "9. Gestión de metodologías y marcos", "en": "Methodologies and frameworks management", "detalle": "Desarrollar, implantar y mantener metodologías y marcos estandarizados para dar consistencia y calidad. Dominios: portafolio, programa y proyecto." },
+        { "es": "10. Gestión de recursos", "en": "Resource management", "detalle": "Asignar y gestionar recursos entre proyectos para un uso óptimo y menos conflictos. Dominio: proyecto." },
+        { "es": "11. Gestión de sistemas y herramientas", "en": "Systems and tools management", "detalle": "Gestionar y mantener los sistemas y herramientas que apoyan la gestión de portafolio, programa y proyecto. Dominios: portafolio, programa y proyecto." },
+        { "es": "12. Capacitación y desarrollo", "en": "Training and development", "detalle": "Ofrecer programas que mejoren habilidades y competencias en gestión de portafolio, programa y proyecto. Dominios: portafolio, programa y proyecto." }
+      ]
+    },
+    {
+      "nombre_es": "Servicios operativos de la PMO (14)",
+      "nombre_en": "Operational PMO Services",
+      "pagina": 75,
+      "nota": "Servicios 13 a 26 de la tabla 7-2. Casi todos aplican al dominio de proyecto.",
+      "items": [
+        { "es": "13. Evaluaciones de auditoría", "en": "Audit assessments", "detalle": "Auditar y evaluar proyectos para verificar cumplimiento, detectar problemas y recomendar mejoras. Dominio: proyecto." },
+        { "es": "14. Gestión del control de cambios", "en": "Change control management", "detalle": "Supervisar el proceso de control de cambios en programas y proyectos con mínima disrupción y alineación con los objetivos. Dominios: programa y proyecto." },
+        { "es": "15. Gestión de relaciones con el cliente", "en": "Customer relationship management", "detalle": "Mantener y mejorar la relación y la interfaz con los clientes de proyecto durante todo el ciclo de vida. Dominio: proyecto." },
+        { "es": "16. Analítica de datos y reportes", "en": "Data analytics and reporting", "detalle": "Dar analítica y reportes para monitorear el desempeño, ver tendencias y apoyar decisiones. Dominio: proyecto." },
+        { "es": "17. Gestión de incidencias", "en": "Issue management", "detalle": "Identificar, dar seguimiento y gestionar incidencias de proyecto para resolverlas a tiempo. Dominio: proyecto." },
+        { "es": "18. Mentoría y coaching", "en": "Mentoring and coaching", "detalle": "Mentoría y coaching a gerentes y equipos para elevar habilidades, conocimiento y desempeño. Dominio: proyecto." },
+        { "es": "19. Gestión del desempeño", "en": "Performance management", "detalle": "Monitorear y gestionar el desempeño de programas y proyectos para lograr objetivos, productos y resultados. Dominios: programa y proyecto." },
+        { "es": "20. Gestión de programas", "en": "Program management", "detalle": "Gestionar y coordinar varios proyectos relacionados como un programa para lograr beneficios y metas estratégicas. Dominio: programa." },
+        { "es": "21. Gestión de proyectos", "en": "Project management", "detalle": "Gestionar y coordinar un proyecto para lograr objetivos dentro de restricciones de alcance, tiempo, presupuesto y calidad. Dominio: proyecto." },
+        { "es": "22. Servicios de apoyo a proyectos", "en": "Project support services", "detalle": "Apoyo técnico integral al gerente de proyecto (planificación, coordinación de tareas), bajo su guía. Dominio: proyecto." },
+        { "es": "23. Aseguramiento de la calidad", "en": "Quality assurance", "detalle": "Asegurar que los entregables cumplan estándares de calidad mediante procesos sistemáticos. Dominio: proyecto." },
+        { "es": "24. Gestión de riesgos", "en": "Risk management", "detalle": "Identificar, evaluar y gestionar riesgos durante el ciclo de vida de programas y proyectos. Dominios: programa y proyecto." },
+        { "es": "25. Servicios especializados", "en": "Specialized services", "detalle": "Servicios a medida para necesidades únicas de proyectos, con expertos que cubren lo técnico o de dominio que el gerente no domina. Dominio: proyecto." },
+        { "es": "26. Involucramiento de interesados", "en": "Stakeholder engagement", "detalle": "Identificar y gestionar expectativas e involucramiento de interesados para asegurar su apoyo. Dominio: proyecto." }
+      ]
+    },
+    {
+      "nombre_es": "Enfoques de servicio de la PMO (de mayor a menor madurez del cliente)",
+      "nombre_en": "PMO Service Approaches",
+      "pagina": 77,
+      "nota": "Figura 7-1: el eje vertical es la madurez del cliente (alta arriba, baja abajo). De arriba abajo: consultivo, de apoyo, facilitador, directivo, de control y gestionado. Cuanto más abajo, menos autonomía del cliente y más control de la PMO. Los paréntesis son las etiquetas de la figura. No todos los servicios admiten los seis enfoques.",
+      "items": [
+        { "es": "Consultivo (dirección estratégica)", "en": "Consultative", "detalle": "La PMO asesora con recomendaciones; el cliente conserva el control total y decide. Apto para clientes maduros con capacidades sólidas." },
+        { "es": "De apoyo (rol de asesoría)", "en": "Supportive", "detalle": "La PMO da ayuda práctica, herramientas y recursos; el cliente mantiene mucho control. Eficaz con clientes de capacidad y madurez moderadas." },
+        { "es": "Facilitador (coordinación y apoyo)", "en": "Facilitative", "detalle": "La PMO facilita actividades en sesiones colaborativas; el cliente participa y se apropia. Útil en escenarios interfuncionales con capacidad y madurez moderadas." },
+        { "es": "Directivo (guía estructurada)", "en": "Directive", "detalle": "La PMO implanta procesos estandarizados y guías claras; el cliente los sigue y controla menos cómo se ejecutan. Puede ser necesario con clientes de baja capacidad y madurez." },
+        { "es": "De control (supervisión estricta)", "en": "Controlling", "detalle": "La PMO supervisa y regula procesos que son responsabilidad del cliente y puede decidir y actuar, lo que reduce mucho su autonomía. Para proyectos de alto riesgo o clientes de muy baja madurez." },
+        { "es": "Gestionado (propiedad total)", "en": "Managed", "detalle": "El enfoque más práctico: la PMO asume la responsabilidad total de gestionar ciertas actividades; el cliente controla lo mínimo. Para iniciativas estratégicas de toda la organización o cuando el cliente no tiene capacidad." }
+      ]
+    },
+    {
+      "nombre_es": "Factores para elegir el enfoque de servicio",
+      "nombre_en": "Factors for choosing the service approach",
+      "pagina": 78,
+      "nota": "El libro dice que «pueden depender de varios factores» y menciona estos cuatro.",
+      "items": [
+        { "es": "Cultura de la organización", "en": "Organization's culture", "detalle": "El estilo de la organización condiciona cuánto control o autonomía es aceptable." },
+        { "es": "Madurez en gestión de proyectos del cliente", "en": "Customer's project management maturity", "detalle": "Es el factor central del modelo: más madurez, más autonomía." },
+        { "es": "Recursos disponibles", "en": "Available resources", "detalle": "Lo que la PMO y el cliente pueden dedicar." },
+        { "es": "Naturaleza de los proyectos", "en": "Nature of the projects", "detalle": "Por ejemplo, alto riesgo o carácter estratégico." }
+      ]
+    },
+    {
+      "nombre_es": "Ejemplos de servicios con sus enfoques (10)",
+      "nombre_en": "Applying Service Approaches in Various PMO Services",
+      "pagina": 79,
+      "nota": "Cada servicio se ilustra con solo algunos enfoques, lo que confirma que no todos los servicios admiten los seis.",
+      "items": [
+        { "es": "Ejemplo 1: Asesoría al nivel ejecutivo", "en": "Example #1: Advice to executive level", "detalle": "Enfoques mostrados: consultivo, de apoyo, facilitador y directivo." },
+        { "es": "Ejemplo 2: Gestión de la realización de beneficios", "en": "Example #2: Benefits realization management", "detalle": "Enfoques mostrados: consultivo, de apoyo, directivo y gestionado." },
+        { "es": "Ejemplo 3: Gestión de metodologías y marcos", "en": "Example #3: Methodologies and frameworks management", "detalle": "Enfoques mostrados: consultivo, de apoyo, facilitador y directivo." },
+        { "es": "Ejemplo 4: Capacitación y desarrollo", "en": "Example #4: Training and development", "detalle": "Enfoques mostrados: consultivo (coaching personalizado), de apoyo, facilitador (talleres) y directivo (capacitación obligatoria)." },
+        { "es": "Ejemplo 5: Evaluaciones de auditoría", "en": "Example #5: Audit assessments", "detalle": "Enfoques mostrados: consultivo, de apoyo, directivo (auditorías obligatorias) y gestionado (la PMO audita y corrige)." },
+        { "es": "Ejemplo 6: Gestión de relaciones con el cliente", "en": "Example #6: Customer relationship management", "detalle": "Enfoques mostrados: consultivo, de apoyo, facilitador y directivo." },
+        { "es": "Ejemplo 7: Gestión de riesgos", "en": "Example #7: Risk management", "detalle": "Enfoques mostrados: consultivo, de apoyo, facilitador (talleres de riesgos) y directivo (procesos obligatorios)." },
+        { "es": "Ejemplo 8: Supervisión de la gobernanza", "en": "Example #8: Governance oversight", "detalle": "Enfoques mostrados: consultivo, de apoyo, facilitador y de control (auditorías, verificaciones y autoridad para detener proyectos)." },
+        { "es": "Ejemplo 9: Gestión de recursos", "en": "Example #9: Resource management", "detalle": "Enfoques mostrados: consultivo, de apoyo, facilitador y de control (la PMO centraliza asignación y uso de recursos)." },
+        { "es": "Ejemplo 10: Gestión de portafolio", "en": "Example #10: Portfolio management", "detalle": "Enfoques mostrados: consultivo, de apoyo, facilitador y de control (la PMO puede aprobar o rechazar proyectos)." }
+      ]
+    },
+    {
+      "nombre_es": "Mitos sobre la madurez de la PMO (2)",
+      "nombre_en": "Two myths about PMO maturity",
+      "pagina": 84,
+      "nota": "Ambos mitos ignoran que la madurez se mide por eficacia en la entrega de servicios y que la ruta la define el cliente.",
+      "items": [
+        { "es": "Una PMO estratégica es una PMO madura", "en": "A strategic PMO is a mature PMO", "detalle": "Falso: la madurez es eficacia de la entrega, no el tipo de servicio. Una PMO con solo servicios estratégicos puede tener baja madurez si no los entrega bien." },
+        { "es": "La PMO debe evolucionar de lo operativo a lo estratégico", "en": "A PMO should evolve from an operational to a strategic approach", "detalle": "Falso: el enfoque lo definen las necesidades y expectativas del cliente, no una trayectoria predeterminada." }
+      ]
+    },
+    {
+      "nombre_es": "Qué ofrece la Evaluación de Madurez de Servicios de la PMO (X3)",
+      "nombre_en": "PMO Service Maturity Assessment (Appendix X3)",
+      "pagina": 84,
+      "nota": "Modelo para evaluar la madurez de los 26 servicios comunes.",
+      "items": [
+        { "es": "Medición del nivel de madurez actual", "en": "Structured approach to measure current maturity", "detalle": "Una forma estructurada de medir la madurez actual de los servicios." },
+        { "es": "Fortalezas y áreas de mejora", "en": "Strengths and areas for improvement", "detalle": "Identifica lo que se hace bien y lo que se puede mejorar." },
+        { "es": "Referentes y metas", "en": "Benchmarks and goals", "detalle": "Ayuda a fijar referencias y metas de desarrollo de la PMO." },
+        { "es": "Guía para mejorar los servicios", "en": "Guidance on enhancing services", "detalle": "Orienta cómo elevar la calidad de los servicios." }
+      ]
+    }
+  ],
+  "terminos": [
+    { "es": "Servicio de la PMO", "en": "PMO service", "definicion": "Oferta de la PMO formulada como un servicio con propuesta de valor, en lugar de una función interna; es más fácil de definir, medir y evaluar." },
+    { "es": "Enfoque de servicio", "en": "PMO service approach", "definicion": "Forma en que la PMO entrega un servicio concreto a un cliente concreto, según la madurez del cliente; reemplaza la idea de un tipo único de PMO." },
+    { "es": "Madurez del cliente", "en": "Customer maturity", "definicion": "Nivel de capacidades del cliente en gestión de proyectos; es el eje de la figura 7-1 y determina cuánta autonomía conviene dejarle." },
+    { "es": "Modelo híbrido", "en": "Hybrid model", "definicion": "Combinación de enfoques, por ejemplo uno gestionado para proyectos estratégicos clave y otro de apoyo para el resto, con uno directivo en iniciativas prioritarias." },
+    { "es": "Madurez de la PMO", "en": "PMO maturity", "definicion": "Sofisticación y eficacia con que la PMO entrega sus servicios y contribuye al éxito; distinta de la madurez organizacional en gestión de proyectos." },
+    { "es": "Madurez de los servicios de la PMO", "en": "PMO service maturity", "definicion": "Enfoque que mide el nivel de sofisticación con que se entrega cada servicio; dos PMO pueden prestar el mismo servicio con niveles de madurez muy distintos." },
+    { "es": "Acuerdo de nivel de servicio", "en": "Service-level agreement (SLA)", "definicion": "Expectativas claras que se establecen con los clientes cuando se habla de servicios; elevan la responsabilidad y la calidad percibida." }
+  ],
+  "trampas": [
+    "Clasificar a la PMO en un único tipo (directiva, de control, de apoyo): una misma PMO usa varios enfoques a la vez según el servicio y el cliente.",
+    "Creer que más control es siempre mejor: el control solo se justifica por baja madurez del cliente o alto riesgo, y se busca ir hacia lo consultivo con el tiempo.",
+    "Considerar madura a una PMO por ofrecer servicios estratégicos o por el hecho de existir: la madurez es la calidad de la entrega.",
+    "Asumir que toda PMO debe llegar a ser estratégica: el camino lo definen las necesidades del cliente.",
+    "Confundir madurez de la PMO con madurez organizacional en gestión de proyectos: son conceptos distintos.",
+    "Perseguir el nivel más alto de madurez en todo: lo correcto es el nivel adecuado a las necesidades, y una alta madurez desalineada se desperdicia."
+  ],
+  "reflexion": [
+    "En su organización, ¿qué servicios de la tabla 7-2 se ofrecen realmente, y cuáles se ofrecen sin llamarlos así?",
+    "Piense en dos áreas de su entidad con distinta experiencia en proyectos. ¿Con qué enfoque debería servirlas la PMO para un mismo servicio, por ejemplo riesgos?",
+    "¿Se ha medido la PMO por tener servicios estratégicos más que por la calidad de lo que entrega? ¿Qué cambiaría si se midiera la madurez de cada servicio?",
+    "¿Qué servicio que hoy se entrega con enfoque de control podría pasar a uno más consultivo a medida que sus clientes maduran?"
+  ],
+  "tarjetas": [
+    { "frente": "¿Qué ventajas tiene hablar de servicios en lugar de funciones?", "reverso": "Flexibilidad, facilidad de definir y medir, relación de doble vía con el cliente, expectativas claras y acuerdos de nivel de servicio, más personalización." },
+    { "frente": "¿Cuáles son las tres categorías de servicios de la PMO?", "reverso": "Estratégicos, tácticos y operativos." },
+    { "frente": "¿Y los tres dominios en que se aplican?", "reverso": "Portafolio, programa y proyecto." },
+    { "frente": "¿Cuántos servicios comunes lista el libro y cómo se reparten?", "reverso": "26: 7 estratégicos, 5 tácticos y 14 operativos." },
+    { "frente": "¿Cuáles son los 7 servicios estratégicos?", "reverso": "Asesoría ejecutiva, realización de beneficios, cultura de proyectos, supervisión de gobernanza, cambio organizacional, gestión de portafolio y apoyo a la planificación estratégica." },
+    { "frente": "¿Cuáles son los 5 servicios tácticos?", "reverso": "Gestión del conocimiento, metodologías y marcos, recursos, sistemas y herramientas, y capacitación y desarrollo." },
+    { "frente": "Nombre 8 de los 14 servicios operativos.", "reverso": "Por ejemplo: auditoría, control de cambios, relación con el cliente, analítica y reportes, incidencias, mentoría y coaching, desempeño, gestión de programas (hay más: proyectos, apoyo, calidad, riesgos, especializados, interesados)." },
+    { "frente": "¿Cuáles son los seis enfoques de servicio de la PMO?", "reverso": "Consultivo, de apoyo, facilitador, directivo, de control y gestionado." },
+    { "frente": "¿Cuál es el eje de la figura 7-1?", "reverso": "La madurez del cliente en gestión de proyectos: más alta = más autonomía; más baja = más dirección o control de la PMO." },
+    { "frente": "¿Qué enfoque tiene la PMO asumiendo toda la responsabilidad de una actividad?", "reverso": "El gestionado (managed approach)." },
+    { "frente": "¿Qué factores influyen en la elección del enfoque?", "reverso": "Cultura organizacional, madurez del cliente, recursos disponibles y naturaleza de los proyectos." },
+    { "frente": "¿Cuáles son los dos mitos sobre la madurez de la PMO?", "reverso": "Que una PMO estratégica es una PMO madura, y que la PMO debe evolucionar de operativa a estratégica." },
+    { "frente": "¿Qué mide la madurez de los servicios de la PMO?", "reverso": "Qué tan sofisticada y eficaz es la entrega de cada servicio, no cuáles servicios ofrece." },
+    { "frente": "¿En qué apéndice está la evaluación de madurez de servicios?", "reverso": "En el X3 (PMO Service Maturity Assessment)." },
+    { "frente": "¿Qué dice la cita de Drucker usada en el capítulo?", "reverso": "Es inútil hacer con eficiencia lo que no debería hacerse; ilustra que ofrecer bien servicios sin necesidad real no aporta valor." }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "La PMO presta el servicio de gestión de riesgos a dos áreas: TI, con mucha experiencia en proyectos, y Finanzas, con poca. ¿Qué es lo más coherente con el capítulo?",
+      "opciones": [
+        "Usar el mismo enfoque directivo con ambas para mantener la uniformidad.",
+        "Ofrecer un enfoque más consultivo a TI y uno más directivo a Finanzas.",
+        "Pedir a Finanzas que se autogestione hasta madurar.",
+        "Clasificar a la PMO como «de control» y aplicarlo a todas."
+      ],
+      "correcta": 1,
+      "explicacion": "El capítulo dice que el mismo servicio puede ofrecerse con distintos enfoques según la madurez del cliente: más autonomía a quien tiene más capacidad. Un tipo único de PMO es justo lo que el modelo cuestiona.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Cuántos servicios estratégicos, tácticos y operativos aparecen en la tabla 7-2, respectivamente?",
+      "opciones": [
+        "5, 7 y 14",
+        "7, 5 y 14",
+        "7, 14 y 5",
+        "14, 7 y 5"
+      ],
+      "correcta": 1,
+      "explicacion": "Hay 7 estratégicos (servicios 1-7), 5 tácticos (8-12) y 14 operativos (13-26), para un total de 26.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una directora afirma que su PMO es madura porque solo ofrece servicios estratégicos. ¿Qué responde mejor el capítulo?",
+      "opciones": [
+        "Es correcto: lo estratégico siempre implica mayor madurez.",
+        "Es incorrecto: la madurez es la eficacia de la entrega del servicio, y una PMO solo estratégica puede tener baja madurez.",
+        "Es correcto si además tiene auditoría.",
+        "Es incorrecto: una PMO madura debe ofrecer los 26 servicios."
+      ],
+      "correcta": 1,
+      "explicacion": "Se trata del mito «una PMO estratégica es una PMO madura». La madurez depende de qué tan bien se entregan los servicios, no del tipo ni de la cantidad.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Un servicio requiere que la PMO asuma la responsabilidad completa de ejecutar actividades porque el cliente no tiene capacidad para hacerlo. ¿Qué enfoque es?",
+      "opciones": [
+        "Directivo",
+        "De control",
+        "Facilitador",
+        "Gestionado"
+      ],
+      "correcta": 3,
+      "explicacion": "El enfoque gestionado es el más práctico: la PMO asume la gestión de actividades y el cliente conserva un control mínimo. El de control supervisa y regula procesos que siguen siendo del cliente, y el directivo impone procesos que el cliente ejecuta.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "En la figura 7-1, ¿qué enfoque se asocia con clientes de madurez alta y plena autonomía?",
+      "opciones": [
+        "Consultivo",
+        "De apoyo",
+        "Directivo",
+        "Gestionado"
+      ],
+      "correcta": 0,
+      "explicacion": "En el enfoque consultivo la PMO solo asesora y el cliente retiene el control total; es el extremo de máxima autonomía. El gestionado es el extremo opuesto.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una PMO evalúa pasar de ser solo operativa a ser estratégica «porque es el camino natural de toda PMO». ¿Qué debería considerar según el capítulo?",
+      "opciones": [
+        "Que es una ruta obligatoria para madurar.",
+        "Que el enfoque debe definirse por las necesidades y expectativas de los clientes, no por una trayectoria predeterminada.",
+        "Que lo estratégico reduce la necesidad de medir servicios.",
+        "Que solo puede lograrse tras alcanzar el máximo nivel de madurez en todo."
+      ],
+      "correcta": 1,
+      "explicacion": "El segundo mito del capítulo es que la PMO debe evolucionar de operativa a estratégica. El camino lo marcan los clientes y, además, el objetivo no es el nivel más alto en todo, sino el adecuado.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Qué distingue a los servicios tácticos de los operativos, según la tabla 7-1?",
+      "opciones": [
+        "Los tácticos atienden a un único proyecto y los operativos a varios.",
+        "Los tácticos sirven a varios programas, proyectos o clientes a la vez y estandarizan procesos; los operativos atienden a clientes individuales en el día a día.",
+        "Los tácticos requieren decisión ejecutiva y los operativos no.",
+        "No hay diferencia, son sinónimos."
+      ],
+      "correcta": 1,
+      "explicacion": "Lo táctico es transversal (estándares, recursos compartidos, coordinación); lo operativo es puntual (entregables e hitos concretos). La decisión ejecutiva es rasgo de lo estratégico.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Una PMO tiene un servicio técnicamente impecable pero que nadie en la organización necesita. Según el capítulo, ¿qué es lo más probable?",
+      "opciones": [
+        "Que la alta madurez compense la falta de alineación.",
+        "Que no se perciba valor, se desperdicien recursos y la PMO decline.",
+        "Que el servicio pase a ser estratégico.",
+        "Que el servicio se reclasifique como operativo."
+      ],
+      "correcta": 1,
+      "explicacion": "El libro advierte que alta madurez sin alineación con necesidades reales no genera percepción de valor y lleva al deterioro de la PMO. Para eso sirve la cita de Drucker.",
+      "nivel": "comprender"
+    }
+  ]
+}

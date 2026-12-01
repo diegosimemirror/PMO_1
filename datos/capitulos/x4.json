@@ -1,0 +1,852 @@
+{
+ "id": "x4",
+ "numero": null,
+ "parte": 4,
+ "titulo_es": "Apéndice X4: Perfiles de competencias críticas para entregar los servicios de la PMO",
+ "titulo_en": "Appendix X4: Critical Competency Profiles for PMO Service Delivery",
+ "paginas": "295-306",
+ "idea_central": "Para cada uno de los 26 servicios de PMO, el apéndice indica las competencias críticas, elegidas de 30 competencias centrales, que más pesan en una entrega eficaz.",
+ "por_que_importa": "Orienta qué habilidades desarrollar según los servicios que presta la PMO, en vez de capacitar de forma genérica. Ayuda a elegir perfiles al contratar y a diseñar planes de formación del equipo.",
+ "resumen": [
+  "El apéndice presenta un análisis de las competencias más críticas, tomadas de 30 competencias centrales, para entregar cada uno de los 26 servicios más comunes. La lista refleja la experiencia colectiva de la comunidad global de PMO.",
+  "El texto aclara que las competencias que no aparecen bajo un servicio no son poco importantes: simplemente no se destacaron con el mismo peso en las experiencias recogidas. Es una guía de énfasis, no una lista cerrada.",
+  "Cada competencia lleva un código C1 a C30 (en orden alfabético en inglés) y cada servicio un código S1 a S26. Junto a cada competencia hay una frase corta de por qué importa en ese servicio.",
+  "Los servicios con más competencias críticas son Program Management y Project Management (15 cada uno), Benefits Realization (14), Strategic Planning Support, Specialized Services y Stakeholder Engagement (13). Los de menos son Data Analytics and Reporting (4), Training and Development (5), y Systems and Tools y Resource Management (6 cada uno).",
+  "Las competencias más repetidas son Communication (C6, en 24 de los 26 servicios), Process management (C20, 17) y Accuracy (C1, 14), entre otras. Los conteos son míos, hechos sobre las listas del apéndice.",
+  "Uso práctico: tomar los servicios que la PMO presta o quiere prestar, reunir las competencias críticas de cada uno, comparar con las del equipo y armar un plan de desarrollo en las brechas más importantes."
+ ],
+ "puntos_clave": [
+  "Hay 30 competencias centrales y 26 servicios; cada servicio destaca un subconjunto.",
+  "Que una competencia no aparezca en un servicio no significa que sea irrelevante.",
+  "Los códigos son C1-C30 para competencias y S1-S26 para servicios.",
+  "Communication aparece en 24 de los 26 servicios, la más frecuente (conteo mío).",
+  "Project management (C21) es fundamental en servicios como Project Management, Project Support y Specialized Services.",
+  "Risk management (C24) es fundamental en Risk Management, y Stakeholder engagement (C25) en Stakeholder Engagement.",
+  "Los servicios estratégicos piden más visión de negocio, pensamiento estratégico e influencia.",
+  "Sirve para orientar capacitación, selección de personal y planes de carrera en la PMO."
+ ],
+ "listas": [
+  {
+   "nombre_es": "Competencias que aparecen con más frecuencia en los perfiles",
+   "nombre_en": "Most frequent competencies",
+   "pagina": 295,
+   "nota": "Conteo propio sobre las listas del apéndice; el libro no da estadística. Se muestran las que aparecen en 10 o más servicios.",
+   "items": [
+    {
+     "es": "Communication",
+     "en": "Communication (comunicación)",
+     "detalle": "C6: aparece en 24 de los 26 servicios (conteo mío)."
+    },
+    {
+     "es": "Process management",
+     "en": "Process management (gestión de procesos)",
+     "detalle": "C20: aparece en 17 de los 26 servicios (conteo mío)."
+    },
+    {
+     "es": "Accuracy",
+     "en": "Accuracy (precisión)",
+     "detalle": "C1: aparece en 14 de los 26 servicios (conteo mío)."
+    },
+    {
+     "es": "Analytical skills",
+     "en": "Analytical skills (análisis)",
+     "detalle": "C3: aparece en 13 de los 26 servicios (conteo mío)."
+    },
+    {
+     "es": "Project management",
+     "en": "Project management (gestión de proyectos)",
+     "detalle": "C21: aparece en 13 de los 26 servicios (conteo mío)."
+    },
+    {
+     "es": "Collaboration",
+     "en": "Collaboration (colaboración)",
+     "detalle": "C5: aparece en 12 de los 26 servicios (conteo mío)."
+    },
+    {
+     "es": "Continuous improvement",
+     "en": "Continuous improvement (mejora continua)",
+     "detalle": "C8: aparece en 12 de los 26 servicios (conteo mío)."
+    },
+    {
+     "es": "Problem-solving",
+     "en": "Problem-solving (resolución de problemas)",
+     "detalle": "C19: aparece en 12 de los 26 servicios (conteo mío)."
+    },
+    {
+     "es": "Teamwork",
+     "en": "Teamwork (trabajo en equipo)",
+     "detalle": "C28: aparece en 12 de los 26 servicios (conteo mío)."
+    },
+    {
+     "es": "Decision-making",
+     "en": "Decision-making (toma de decisiones)",
+     "detalle": "C11: aparece en 11 de los 26 servicios (conteo mío)."
+    },
+    {
+     "es": "Leadership",
+     "en": "Leadership (liderazgo)",
+     "detalle": "C15: aparece en 10 de los 26 servicios (conteo mío)."
+    },
+    {
+     "es": "Stakeholder engagement",
+     "en": "Stakeholder engagement (participación de interesados)",
+     "detalle": "C25: aparece en 10 de los 26 servicios (conteo mío)."
+    },
+    {
+     "es": "Strategic thinking",
+     "en": "Strategic thinking (pensamiento estratégico)",
+     "detalle": "C27: aparece en 10 de los 26 servicios (conteo mío)."
+    }
+   ]
+  },
+  {
+   "nombre_es": "Las 30 competencias centrales (las 29 que aparecen en los perfiles)",
+   "nombre_en": "Core competencies",
+   "pagina": 295,
+   "nota": "El texto del apéndice no lista la C23 en ningún perfil; no la nombro porque no figura en el texto.",
+   "items": [
+    {
+     "es": "precisión",
+     "en": "C1 Accuracy",
+     "detalle": "Aparece en 14 de los 26 servicios."
+    },
+    {
+     "es": "adaptabilidad",
+     "en": "C2 Adaptability",
+     "detalle": "Aparece en 7 de los 26 servicios."
+    },
+    {
+     "es": "análisis",
+     "en": "C3 Analytical skills",
+     "detalle": "Aparece en 13 de los 26 servicios."
+    },
+    {
+     "es": "visión de negocio",
+     "en": "C4 Business acumen",
+     "detalle": "Aparece en 8 de los 26 servicios."
+    },
+    {
+     "es": "colaboración",
+     "en": "C5 Collaboration",
+     "detalle": "Aparece en 12 de los 26 servicios."
+    },
+    {
+     "es": "comunicación",
+     "en": "C6 Communication",
+     "detalle": "Aparece en 24 de los 26 servicios."
+    },
+    {
+     "es": "resolución de conflictos",
+     "en": "C7 Conflict resolution",
+     "detalle": "Aparece en 2 de los 26 servicios."
+    },
+    {
+     "es": "mejora continua",
+     "en": "C8 Continuous improvement",
+     "detalle": "Aparece en 12 de los 26 servicios."
+    },
+    {
+     "es": "conciencia cultural",
+     "en": "C9 Cultural awareness",
+     "detalle": "Aparece en 2 de los 26 servicios."
+    },
+    {
+     "es": "enfoque en el cliente",
+     "en": "C10 Customer focus",
+     "detalle": "Aparece en 4 de los 26 servicios."
+    },
+    {
+     "es": "toma de decisiones",
+     "en": "C11 Decision-making",
+     "detalle": "Aparece en 11 de los 26 servicios."
+    },
+    {
+     "es": "inteligencia interpersonal",
+     "en": "C12 Interpersonal intelligence",
+     "detalle": "Aparece en 4 de los 26 servicios."
+    },
+    {
+     "es": "integridad y ética",
+     "en": "C13 Integrity and ethics",
+     "detalle": "Aparece en 8 de los 26 servicios."
+    },
+    {
+     "es": "innovación",
+     "en": "C14 Innovation",
+     "detalle": "Aparece en 2 de los 26 servicios."
+    },
+    {
+     "es": "liderazgo",
+     "en": "C15 Leadership",
+     "detalle": "Aparece en 10 de los 26 servicios."
+    },
+    {
+     "es": "negociación",
+     "en": "C16 Negotiation",
+     "detalle": "Aparece en 1 de los 26 servicios."
+    },
+    {
+     "es": "objetividad",
+     "en": "C17 Objectivity",
+     "detalle": "Aparece en 7 de los 26 servicios."
+    },
+    {
+     "es": "proactividad",
+     "en": "C18 Proactivity",
+     "detalle": "Aparece en 1 de los 26 servicios."
+    },
+    {
+     "es": "resolución de problemas",
+     "en": "C19 Problem-solving",
+     "detalle": "Aparece en 12 de los 26 servicios."
+    },
+    {
+     "es": "gestión de procesos",
+     "en": "C20 Process management",
+     "detalle": "Aparece en 17 de los 26 servicios."
+    },
+    {
+     "es": "gestión de proyectos",
+     "en": "C21 Project management",
+     "detalle": "Aparece en 13 de los 26 servicios."
+    },
+    {
+     "es": "construcción de relaciones",
+     "en": "C22 Relationship building",
+     "detalle": "Aparece en 3 de los 26 servicios."
+    },
+    {
+     "es": "gestión de riesgos",
+     "en": "C24 Risk management",
+     "detalle": "Aparece en 8 de los 26 servicios."
+    },
+    {
+     "es": "participación de interesados",
+     "en": "C25 Stakeholder engagement",
+     "detalle": "Aparece en 10 de los 26 servicios."
+    },
+    {
+     "es": "influencia estratégica",
+     "en": "C26 Strategic influence",
+     "detalle": "Aparece en 3 de los 26 servicios."
+    },
+    {
+     "es": "pensamiento estratégico",
+     "en": "C27 Strategic thinking",
+     "detalle": "Aparece en 10 de los 26 servicios."
+    },
+    {
+     "es": "trabajo en equipo",
+     "en": "C28 Teamwork",
+     "detalle": "Aparece en 12 de los 26 servicios."
+    },
+    {
+     "es": "gestión del tiempo",
+     "en": "C29 Time management",
+     "detalle": "Aparece en 6 de los 26 servicios."
+    },
+    {
+     "es": "habilidades de formación",
+     "en": "C30 Training skills",
+     "detalle": "Aparece en 4 de los 26 servicios."
+    }
+   ]
+  },
+  {
+   "nombre_es": "Servicios con más competencias críticas",
+   "nombre_en": "Services with most critical competencies",
+   "pagina": 302,
+   "items": [
+    {
+     "es": "Gestión de programas",
+     "en": "S20 Program Management",
+     "detalle": "15 competencias."
+    },
+    {
+     "es": "Gestión de proyectos",
+     "en": "S21 Project Management",
+     "detalle": "15 competencias."
+    },
+    {
+     "es": "Gestión de la realización de beneficios",
+     "en": "S2 Benefits Realization Management",
+     "detalle": "14 competencias."
+    },
+    {
+     "es": "Apoyo a la planificación estratégica",
+     "en": "S7 Strategic Planning Support",
+     "detalle": "13 competencias."
+    },
+    {
+     "es": "Servicios especializados",
+     "en": "S25 Specialized Services",
+     "detalle": "13 competencias."
+    },
+    {
+     "es": "Participación de interesados",
+     "en": "S26 Stakeholder Engagement",
+     "detalle": "13 competencias."
+    }
+   ]
+  }
+ ],
+ "perfiles": [
+  {
+   "servicio_es": "Asesoría al nivel ejecutivo",
+   "servicio_en": "Advice to Executive Level",
+   "competencias": [
+    "Analytical skills (análisis)",
+    "Business acumen (visión de negocio)",
+    "Communication (comunicación)",
+    "Decision-making (toma de decisiones)",
+    "Interpersonal intelligence (inteligencia interpersonal)",
+    "Integrity and ethics (integridad y ética)",
+    "Leadership (liderazgo)",
+    "Objectivity (objetividad)",
+    "Relationship building (construcción de relaciones)",
+    "Stakeholder engagement (participación de interesados)",
+    "Strategic influence (influencia estratégica)",
+    "Strategic thinking (pensamiento estratégico)"
+   ]
+  },
+  {
+   "servicio_es": "Gestión de la realización de beneficios",
+   "servicio_en": "Benefits Realization Management",
+   "competencias": [
+    "Accuracy (precisión)",
+    "Analytical skills (análisis)",
+    "Business acumen (visión de negocio)",
+    "Communication (comunicación)",
+    "Continuous improvement (mejora continua)",
+    "Customer focus (enfoque en el cliente)",
+    "Decision-making (toma de decisiones)",
+    "Integrity and ethics (integridad y ética)",
+    "Objectivity (objetividad)",
+    "Problem-solving (resolución de problemas)",
+    "Process management (gestión de procesos)",
+    "Risk management (gestión de riesgos)",
+    "Stakeholder engagement (participación de interesados)",
+    "Strategic thinking (pensamiento estratégico)"
+   ]
+  },
+  {
+   "servicio_es": "Fomento de la cultura de proyectos",
+   "servicio_en": "Foster Project Culture",
+   "competencias": [
+    "Adaptability (adaptabilidad)",
+    "Collaboration (colaboración)",
+    "Communication (comunicación)",
+    "Cultural awareness (conciencia cultural)",
+    "Leadership (liderazgo)",
+    "Project management (gestión de proyectos)",
+    "Stakeholder engagement (participación de interesados)",
+    "Teamwork (trabajo en equipo)"
+   ]
+  },
+  {
+   "servicio_es": "Supervisión de la gobernanza",
+   "servicio_en": "Governance Oversight",
+   "competencias": [
+    "Accuracy (precisión)",
+    "Analytical skills (análisis)",
+    "Business acumen (visión de negocio)",
+    "Communication (comunicación)",
+    "Decision-making (toma de decisiones)",
+    "Integrity and ethics (integridad y ética)",
+    "Objectivity (objetividad)",
+    "Process management (gestión de procesos)",
+    "Risk management (gestión de riesgos)",
+    "Strategic thinking (pensamiento estratégico)"
+   ]
+  },
+  {
+   "servicio_es": "Gestión del cambio organizacional",
+   "servicio_en": "Organizational Change Management",
+   "competencias": [
+    "Adaptability (adaptabilidad)",
+    "Collaboration (colaboración)",
+    "Communication (comunicación)",
+    "Conflict resolution (resolución de conflictos)",
+    "Cultural awareness (conciencia cultural)",
+    "Customer focus (enfoque en el cliente)",
+    "Leadership (liderazgo)",
+    "Proactivity (proactividad)",
+    "Project management (gestión de proyectos)",
+    "Stakeholder engagement (participación de interesados)"
+   ]
+  },
+  {
+   "servicio_es": "Gestión de portafolios",
+   "servicio_en": "Portfolio Management",
+   "competencias": [
+    "Accuracy (precisión)",
+    "Analytical skills (análisis)",
+    "Business acumen (visión de negocio)",
+    "Communication (comunicación)",
+    "Continuous improvement (mejora continua)",
+    "Decision-making (toma de decisiones)",
+    "Integrity and ethics (integridad y ética)",
+    "Process management (gestión de procesos)",
+    "Risk management (gestión de riesgos)",
+    "Strategic thinking (pensamiento estratégico)"
+   ]
+  },
+  {
+   "servicio_es": "Apoyo a la planificación estratégica",
+   "servicio_en": "Strategic Planning Support",
+   "competencias": [
+    "Analytical skills (análisis)",
+    "Business acumen (visión de negocio)",
+    "Collaboration (colaboración)",
+    "Communication (comunicación)",
+    "Continuous improvement (mejora continua)",
+    "Decision-making (toma de decisiones)",
+    "Innovation (innovación)",
+    "Leadership (liderazgo)",
+    "Process management (gestión de procesos)",
+    "Stakeholder engagement (participación de interesados)",
+    "Strategic influence (influencia estratégica)",
+    "Strategic thinking (pensamiento estratégico)",
+    "Teamwork (trabajo en equipo)"
+   ]
+  },
+  {
+   "servicio_es": "Gestión del conocimiento",
+   "servicio_en": "Knowledge Management",
+   "competencias": [
+    "Accuracy (precisión)",
+    "Collaboration (colaboración)",
+    "Communication (comunicación)",
+    "Continuous improvement (mejora continua)",
+    "Process management (gestión de procesos)",
+    "Teamwork (trabajo en equipo)",
+    "Training skills (habilidades de formación)"
+   ]
+  },
+  {
+   "servicio_es": "Gestión de metodologías y marcos",
+   "servicio_en": "Methodologies and Frameworks Management",
+   "competencias": [
+    "Accuracy (precisión)",
+    "Collaboration (colaboración)",
+    "Communication (comunicación)",
+    "Continuous improvement (mejora continua)",
+    "Innovation (innovación)",
+    "Process management (gestión de procesos)",
+    "Project management (gestión de proyectos)",
+    "Teamwork (trabajo en equipo)",
+    "Training skills (habilidades de formación)"
+   ]
+  },
+  {
+   "servicio_es": "Gestión de recursos",
+   "servicio_en": "Resource Management",
+   "competencias": [
+    "Adaptability (adaptabilidad)",
+    "Continuous improvement (mejora continua)",
+    "Decision-making (toma de decisiones)",
+    "Process management (gestión de procesos)",
+    "Project management (gestión de proyectos)",
+    "Time management (gestión del tiempo)"
+   ]
+  },
+  {
+   "servicio_es": "Gestión de sistemas y herramientas",
+   "servicio_en": "Systems and Tools Management",
+   "competencias": [
+    "Accuracy (precisión)",
+    "Adaptability (adaptabilidad)",
+    "Continuous improvement (mejora continua)",
+    "Process management (gestión de procesos)",
+    "Project management (gestión de proyectos)",
+    "Time management (gestión del tiempo)"
+   ]
+  },
+  {
+   "servicio_es": "Capacitación y desarrollo",
+   "servicio_en": "Training and Development",
+   "competencias": [
+    "Collaboration (colaboración)",
+    "Communication (comunicación)",
+    "Continuous improvement (mejora continua)",
+    "Project management (gestión de proyectos)",
+    "Training skills (habilidades de formación)"
+   ]
+  },
+  {
+   "servicio_es": "Evaluaciones de auditoría",
+   "servicio_en": "Audit Assessments",
+   "competencias": [
+    "Accuracy (precisión)",
+    "Analytical skills (análisis)",
+    "Communication (comunicación)",
+    "Integrity and ethics (integridad y ética)",
+    "Objectivity (objetividad)",
+    "Problem-solving (resolución de problemas)",
+    "Process management (gestión de procesos)"
+   ]
+  },
+  {
+   "servicio_es": "Gestión del control de cambios",
+   "servicio_en": "Change Control Management",
+   "competencias": [
+    "Accuracy (precisión)",
+    "Communication (comunicación)",
+    "Integrity and ethics (integridad y ética)",
+    "Objectivity (objetividad)",
+    "Problem-solving (resolución de problemas)",
+    "Process management (gestión de procesos)",
+    "Project management (gestión de proyectos)"
+   ]
+  },
+  {
+   "servicio_es": "Gestión de la relación con el cliente",
+   "servicio_en": "Customer Relationship Management",
+   "competencias": [
+    "Adaptability (adaptabilidad)",
+    "Collaboration (colaboración)",
+    "Communication (comunicación)",
+    "Customer focus (enfoque en el cliente)",
+    "Interpersonal intelligence (inteligencia interpersonal)",
+    "Leadership (liderazgo)",
+    "Relationship building (construcción de relaciones)",
+    "Stakeholder engagement (participación de interesados)"
+   ]
+  },
+  {
+   "servicio_es": "Análisis de datos y reportes",
+   "servicio_en": "Data Analytics and Reporting",
+   "competencias": [
+    "Communication (comunicación)",
+    "Continuous improvement (mejora continua)",
+    "Problem-solving (resolución de problemas)",
+    "Time management (gestión del tiempo)"
+   ]
+  },
+  {
+   "servicio_es": "Gestión de problemas (issues)",
+   "servicio_en": "Issue Management",
+   "competencias": [
+    "Analytical skills (análisis)",
+    "Communication (comunicación)",
+    "Decision-making (toma de decisiones)",
+    "Problem-solving (resolución de problemas)",
+    "Risk management (gestión de riesgos)",
+    "Teamwork (trabajo en equipo)"
+   ]
+  },
+  {
+   "servicio_es": "Mentoría y coaching",
+   "servicio_en": "Mentoring and Coaching",
+   "competencias": [
+    "Adaptability (adaptabilidad)",
+    "Collaboration (colaboración)",
+    "Communication (comunicación)",
+    "Continuous improvement (mejora continua)",
+    "Interpersonal intelligence (inteligencia interpersonal)",
+    "Leadership (liderazgo)",
+    "Problem-solving (resolución de problemas)",
+    "Project management (gestión de proyectos)",
+    "Teamwork (trabajo en equipo)",
+    "Training skills (habilidades de formación)"
+   ]
+  },
+  {
+   "servicio_es": "Gestión del desempeño",
+   "servicio_en": "Performance Management",
+   "competencias": [
+    "Accuracy (precisión)",
+    "Analytical skills (análisis)",
+    "Communication (comunicación)",
+    "Continuous improvement (mejora continua)",
+    "Decision-making (toma de decisiones)",
+    "Problem-solving (resolución de problemas)",
+    "Process management (gestión de procesos)",
+    "Risk management (gestión de riesgos)",
+    "Teamwork (trabajo en equipo)"
+   ]
+  },
+  {
+   "servicio_es": "Gestión de programas",
+   "servicio_en": "Program Management",
+   "competencias": [
+    "Accuracy (precisión)",
+    "Analytical skills (análisis)",
+    "Business acumen (visión de negocio)",
+    "Collaboration (colaboración)",
+    "Communication (comunicación)",
+    "Decision-making (toma de decisiones)",
+    "Leadership (liderazgo)",
+    "Problem-solving (resolución de problemas)",
+    "Process management (gestión de procesos)",
+    "Project management (gestión de proyectos)",
+    "Risk management (gestión de riesgos)",
+    "Stakeholder engagement (participación de interesados)",
+    "Strategic thinking (pensamiento estratégico)",
+    "Teamwork (trabajo en equipo)",
+    "Time management (gestión del tiempo)"
+   ]
+  },
+  {
+   "servicio_es": "Gestión de proyectos",
+   "servicio_en": "Project Management",
+   "competencias": [
+    "Accuracy (precisión)",
+    "Analytical skills (análisis)",
+    "Business acumen (visión de negocio)",
+    "Collaboration (colaboración)",
+    "Communication (comunicación)",
+    "Decision-making (toma de decisiones)",
+    "Leadership (liderazgo)",
+    "Problem-solving (resolución de problemas)",
+    "Process management (gestión de procesos)",
+    "Project management (gestión de proyectos)",
+    "Risk management (gestión de riesgos)",
+    "Stakeholder engagement (participación de interesados)",
+    "Strategic thinking (pensamiento estratégico)",
+    "Teamwork (trabajo en equipo)",
+    "Time management (gestión del tiempo)"
+   ]
+  },
+  {
+   "servicio_es": "Servicios de apoyo a proyectos",
+   "servicio_en": "Project Support Services",
+   "competencias": [
+    "Collaboration (colaboración)",
+    "Communication (comunicación)",
+    "Continuous improvement (mejora continua)",
+    "Process management (gestión de procesos)",
+    "Project management (gestión de proyectos)",
+    "Teamwork (trabajo en equipo)"
+   ]
+  },
+  {
+   "servicio_es": "Aseguramiento de la calidad",
+   "servicio_en": "Quality Assurance",
+   "competencias": [
+    "Accuracy (precisión)",
+    "Analytical skills (análisis)",
+    "Communication (comunicación)",
+    "Integrity and ethics (integridad y ética)",
+    "Objectivity (objetividad)",
+    "Problem-solving (resolución de problemas)",
+    "Process management (gestión de procesos)"
+   ]
+  },
+  {
+   "servicio_es": "Gestión de riesgos",
+   "servicio_en": "Risk Management",
+   "competencias": [
+    "Accuracy (precisión)",
+    "Analytical skills (análisis)",
+    "Communication (comunicación)",
+    "Decision-making (toma de decisiones)",
+    "Problem-solving (resolución de problemas)",
+    "Process management (gestión de procesos)",
+    "Risk management (gestión de riesgos)",
+    "Strategic thinking (pensamiento estratégico)",
+    "Teamwork (trabajo en equipo)",
+    "Time management (gestión del tiempo)"
+   ]
+  },
+  {
+   "servicio_es": "Servicios especializados",
+   "servicio_en": "Specialized Services",
+   "competencias": [
+    "Accuracy (precisión)",
+    "Adaptability (adaptabilidad)",
+    "Analytical skills (análisis)",
+    "Business acumen (visión de negocio)",
+    "Collaboration (colaboración)",
+    "Communication (comunicación)",
+    "Customer focus (enfoque en el cliente)",
+    "Leadership (liderazgo)",
+    "Problem-solving (resolución de problemas)",
+    "Process management (gestión de procesos)",
+    "Project management (gestión de proyectos)",
+    "Stakeholder engagement (participación de interesados)",
+    "Strategic thinking (pensamiento estratégico)"
+   ]
+  },
+  {
+   "servicio_es": "Participación de interesados",
+   "servicio_en": "Stakeholder Engagement",
+   "competencias": [
+    "Communication (comunicación)",
+    "Conflict resolution (resolución de conflictos)",
+    "Interpersonal intelligence (inteligencia interpersonal)",
+    "Integrity and ethics (integridad y ética)",
+    "Leadership (liderazgo)",
+    "Negotiation (negociación)",
+    "Objectivity (objetividad)",
+    "Project management (gestión de proyectos)",
+    "Relationship building (construcción de relaciones)",
+    "Stakeholder engagement (participación de interesados)",
+    "Strategic influence (influencia estratégica)",
+    "Strategic thinking (pensamiento estratégico)",
+    "Teamwork (trabajo en equipo)"
+   ]
+  }
+ ],
+ "competencias_frecuentes": [
+  "Communication (comunicación): 24 servicios",
+  "Process management (gestión de procesos): 17 servicios",
+  "Accuracy (precisión): 14 servicios",
+  "Analytical skills (análisis): 13 servicios",
+  "Project management (gestión de proyectos): 13 servicios",
+  "Collaboration (colaboración): 12 servicios",
+  "Continuous improvement (mejora continua): 12 servicios",
+  "Problem-solving (resolución de problemas): 12 servicios"
+ ],
+ "terminos": [
+  {
+   "es": "Competencia crítica",
+   "en": "Critical competency",
+   "definicion": "Competencia que la comunidad de PMO considera especialmente importante para entregar bien un servicio dado."
+  },
+  {
+   "es": "Perfil de competencias",
+   "en": "Competency profile",
+   "definicion": "Conjunto de competencias críticas asociado a un servicio de PMO."
+  },
+  {
+   "es": "Códigos C y S",
+   "en": "C and S codes",
+   "definicion": "C1 a C30 identifican competencias y S1 a S26 identifican servicios; permiten cruzar ambas listas."
+  }
+ ],
+ "trampas": [
+  "Pensar que las competencias no listadas bajo un servicio sobran: solo no fueron destacadas.",
+  "Asumir que cada servicio exige las mismas competencias; el número y la mezcla varían bastante (de 4 a 15).",
+  "Creer que el apéndice mide el nivel de competencia de las personas; solo indica qué competencias importan para cada servicio."
+ ],
+ "reflexion": [
+  "Para los tres servicios más importantes de su PMO, ¿qué competencias críticas tiene hoy su equipo y cuáles faltan?",
+  "¿Qué competencia aparece en casi todos los servicios y cómo se desarrolla en su equipo?",
+  "¿Cómo cambiaría su plan de capacitación si lo orientara por servicios y no por cursos generales?"
+ ],
+ "tarjetas": [
+  {
+   "frente": "¿Cuántas competencias centrales y cuántos servicios cruza el X4?",
+   "reverso": "30 competencias centrales y 26 servicios de PMO."
+  },
+  {
+   "frente": "¿Qué significan los códigos C y S del X4?",
+   "reverso": "C1-C30 son competencias; S1-S26 son servicios."
+  },
+  {
+   "frente": "¿Qué significa que una competencia no esté listada en un servicio?",
+   "reverso": "No es irrelevante; solo no se destacó con el mismo peso en las experiencias recogidas."
+  },
+  {
+   "frente": "¿En qué se basa la lista de competencias críticas?",
+   "reverso": "En la experiencia colectiva de la comunidad global de PMO."
+  },
+  {
+   "frente": "¿Cuál es el propósito del X4?",
+   "reverso": "Guiar a los profesionales de PMO para desarrollar habilidades alineadas con los servicios que prestan."
+  },
+  {
+   "frente": "¿Qué competencia aparece en casi todos los servicios?",
+   "reverso": "Communication (C6), en 24 de 26 según mi conteo."
+  },
+  {
+   "frente": "¿Qué servicios tienen más competencias críticas?",
+   "reverso": "Program Management y Project Management, con 15 cada uno."
+  },
+  {
+   "frente": "¿Qué servicio tiene menos competencias críticas?",
+   "reverso": "Data Analytics and Reporting, con 4: comunicación, mejora continua, resolución de problemas y gestión del tiempo."
+  },
+  {
+   "frente": "¿Qué competencias destacan en Advice to Executive Level?",
+   "reverso": "Entre las 12: análisis, visión de negocio, comunicación, decisión, inteligencia interpersonal, integridad, liderazgo, objetividad, relaciones, participación de interesados, influencia y pensamiento estratégico."
+  },
+  {
+   "frente": "¿Qué competencias se destacan en Audit Assessments?",
+   "reverso": "Accuracy, análisis, comunicación, integridad y ética, objetividad, resolución de problemas y gestión de procesos."
+  },
+  {
+   "frente": "¿Qué competencias de Risk Management se marcan como fundamental?",
+   "reverso": "Risk management (C24) es la competencia fundamental del servicio de riesgos."
+  },
+  {
+   "frente": "¿Qué competencia aparece para Training and Development y para Knowledge Management?",
+   "reverso": "Training skills (C30), junto con comunicación, mejora continua y colaboración."
+  }
+ ],
+ "preguntas": [
+  {
+   "enunciado": "Una PMO quiere reforzar su servicio de Audit Assessments. ¿Qué par de competencias críticas del X4 debería priorizar en el equipo?",
+   "opciones": [
+    "Innovation y Negotiation",
+    "Objectivity e Integrity and ethics",
+    "Cultural awareness y Time management",
+    "Leadership y Training skills"
+   ],
+   "correcta": 1,
+   "explicacion": "Para auditorías el apéndice destaca objetividad e integridad y ética, además de precisión, análisis, comunicación, resolución de problemas y gestión de procesos.",
+   "nivel": "aplicar"
+  },
+  {
+   "enunciado": "Un analista nota que el servicio Risk Management no lista la competencia Innovation. ¿Qué conclusión es correcta?",
+   "opciones": [
+    "La innovación está prohibida en riesgos",
+    "La innovación no es importante en ese servicio",
+    "Solo significa que no se destacó con el mismo peso",
+    "El apéndice tiene un error"
+   ],
+   "correcta": 2,
+   "explicacion": "El apéndice aclara que las no listadas no son necesariamente poco importantes; no fueron enfatizadas con la misma relevancia.",
+   "nivel": "comprender"
+  },
+  {
+   "enunciado": "¿Cuántos servicios y competencias centrales maneja el apéndice?",
+   "opciones": [
+    "26 servicios y 30 competencias",
+    "30 servicios y 26 competencias",
+    "26 servicios y 26 competencias",
+    "30 servicios y 30 competencias"
+   ],
+   "correcta": 0,
+   "explicacion": "Se analizan 26 servicios comunes y 30 competencias centrales (C1 a C30).",
+   "nivel": "recordar"
+  },
+  {
+   "enunciado": "Una PMO con presupuesto limitado de capacitación quiere elegir una competencia que le sirva en casi todos sus servicios. ¿Cuál es la mejor opción según el X4?",
+   "opciones": [
+    "Negotiation",
+    "Communication",
+    "Innovation",
+    "Training skills"
+   ],
+   "correcta": 1,
+   "explicacion": "Communication figura en casi todos los servicios (24 de 26 en mi conteo). Las otras aparecen en pocos.",
+   "nivel": "aplicar"
+  },
+  {
+   "enunciado": "¿Cuál de estos servicios tiene el perfil más corto, con solo cuatro competencias críticas?",
+   "opciones": [
+    "Program Management",
+    "Data Analytics and Reporting",
+    "Stakeholder Engagement",
+    "Benefits Realization Management"
+   ],
+   "correcta": 1,
+   "explicacion": "Data Analytics and Reporting destaca comunicación, mejora continua, resolución de problemas y gestión del tiempo. Los otros tienen entre 13 y 15.",
+   "nivel": "recordar"
+  },
+  {
+   "enunciado": "Un director de PMO quiere contratar a alguien para el servicio de Stakeholder Engagement. ¿Qué rasgos tienen respaldo en el X4?",
+   "opciones": [
+    "Negociación, influencia estratégica y construcción de relaciones",
+    "Solo habilidades técnicas de proyectos",
+    "Precisión contable y análisis de datos únicamente",
+    "Innovación y gestión del tiempo"
+   ],
+   "correcta": 0,
+   "explicacion": "El perfil del servicio 26 incluye negociación, influencia estratégica, relaciones, comunicación, resolución de conflictos y liderazgo, entre otras.",
+   "nivel": "aplicar"
+  }
+ ]
+}

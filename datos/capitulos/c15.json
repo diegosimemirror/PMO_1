@@ -1,0 +1,540 @@
+{
+  "id": "c15",
+  "numero": 15,
+  "parte": 3,
+  "titulo_es": "Paso 2: Evaluación de necesidades",
+  "titulo_en": "Step 2: Needs Assessment",
+  "paginas": "153-160",
+  "idea_central": "La evaluación de necesidades identifica, comprende y documenta, con lenguaje de resultados, las necesidades explícitas e implícitas de los clientes para que los servicios de la PMO se dirijan a lo más importante.",
+  "por_que_importa": "Una PMO que diseña servicios por intuición corre el riesgo de ofrecer lo que nadie pidió. Este paso da una base de datos para decidir dónde enfocar esfuerzos y recursos, y para demostrar valor vinculando servicios con necesidades reales.",
+  "resumen": [
+    "La evaluación de necesidades (Needs Assessment) es el segundo paso del volante y actúa como puente entre la construcción de conciencia y la propuesta de valor. Su propósito es identificar, comprender y documentar a fondo las necesidades, retos y metas, tanto explícitos como implícitos, de los clientes de la PMO.",
+    "Hacerla bien permite ubicar dónde la PMO puede aportar más valor, priorizar actividades y desarrollar soluciones dirigidas. También crea un ambiente colaborativo: involucra a los clientes, genera confianza mediante la escucha activa y promueve su respaldo, algo esencial para implementar las iniciativas.",
+    "El primer bloque es la evaluación basada en resultados (outcome-based). Incluye mapear el panorama de proyectos de la organización con ocho aspectos (metodologías, herramientas, tasas de éxito, recursos, decisiones, reportes, satisfacción de interesados y alineación estratégica), construir una matriz de clientes con ejercicios de mapas de empatía, y usar lenguaje de resultados en lugar de preguntar por funciones de la PMO.",
+    "El segundo bloque es la recolección de datos y el análisis de resultados, con cinco métodos: entrevistas, encuestas, grupos focales, revisión de lecciones aprendidas y ciclos de retroalimentación. El libro remite a los 30 beneficios del capítulo de resultados de la PMO y al apéndice X2, la herramienta de evaluación de expectativas del cliente de la PMO.",
+    "Luego se hace el análisis de brechas y la identificación de oportunidades (mapa de dolores y ganancias, mapa del recorrido del cliente, matriz de expectativas de valor, visión del estado futuro y validación). Después se priorizan y atienden las necesidades (proceso estructurado, alineación con metas, comunicación de hallazgos, plan de acción, seguimiento).",
+    "El último bloque demuestra el valor de la evaluación: vincular hallazgos con resultados, justificar recursos, mostrar beneficios, involucrar a los clientes y medir el impacto a largo plazo. El capítulo trae una autoevaluación de 25 preguntas y anuncia el paso 3, la propuesta de valor."
+  ],
+  "puntos_clave": [
+    "Needs Assessment es el paso 2 y conecta Awareness Building con Value Proposition.",
+    "Busca necesidades explícitas e implícitas, retos y metas de los clientes.",
+    "Se usa lenguaje de resultados: preguntar qué quieren lograr y no qué funciones de la PMO necesitan.",
+    "El panorama de proyectos se analiza en 8 aspectos, desde metodologías hasta alineación estratégica.",
+    "Los 5 métodos de recolección son entrevistas, encuestas, grupos focales, lecciones aprendidas y ciclos de retroalimentación.",
+    "El análisis de brechas usa mapa de dolores y ganancias, mapa del recorrido, matriz de expectativas de valor, visión de estado futuro y validación.",
+    "La priorización considera impacto, urgencia y factibilidad, y se alinea con la estrategia.",
+    "El apéndice X2 (PMO Customer Expectation Assessment) se basa en los 30 resultados potenciales más comunes de la PMO.",
+    "La autoevaluación tiene 25 preguntas y puntajes de 25 a 125."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Bloques de implementación del paso 2",
+      "nombre_en": "Implementing the Needs Assessment Step",
+      "pagina": 154,
+      "nota": "Cinco bloques: entender el panorama, recolectar datos, analizar brechas, priorizar y demostrar valor.",
+      "items": [
+        {
+          "es": "Evaluación de necesidades basada en resultados",
+          "en": "Outcome-Based Needs Assessment",
+          "detalle": "Mapear el panorama de proyectos, construir una matriz de clientes y definir cómo dialogar."
+        },
+        {
+          "es": "Recolección de datos y análisis de resultados",
+          "en": "Data Collection and Outcome Analysis",
+          "detalle": "Reunir información sobre necesidades y expectativas con varios métodos."
+        },
+        {
+          "es": "Análisis de brechas e identificación de oportunidades",
+          "en": "Gap Analysis and Opportunity Identification",
+          "detalle": "Contrastar la situación actual con los resultados deseados."
+        },
+        {
+          "es": "Priorizar y atender las necesidades identificadas",
+          "en": "Prioritizing and Addressing Identified Needs",
+          "detalle": "Decidir qué atender primero y planificar cómo."
+        },
+        {
+          "es": "Demostrar el valor de la evaluación de necesidades",
+          "en": "Demonstrating the Value of Needs Assessment",
+          "detalle": "Mostrar cómo la evaluación contribuye al éxito de la organización."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Aspectos del panorama de proyectos a analizar (mapeo del panorama)",
+      "nombre_en": "Landscape mapping: key aspects",
+      "pagina": 154,
+      "nota": "Ocho aspectos; regla: metodología, herramientas, éxito, recursos, decisiones, reportes, interesados, estrategia.",
+      "items": [
+        {
+          "es": "Metodologías y marcos existentes",
+          "en": "Existing methodologies and frameworks",
+          "detalle": "Qué enfoques se usan (predictivo, adaptativo, híbrido) y qué tan bien se aplican."
+        },
+        {
+          "es": "Herramientas y tecnologías",
+          "en": "Tools and technologies",
+          "detalle": "Software de gestión de proyectos, plataformas de colaboración y otras tecnologías de apoyo."
+        },
+        {
+          "es": "Tasas de éxito",
+          "en": "Success rates",
+          "detalle": "Datos históricos de resultados de portafolios, programas y proyectos."
+        },
+        {
+          "es": "Asignación y uso de recursos",
+          "en": "Resource allocation and utilization",
+          "detalle": "Distribución de recursos humanos y financieros y su eficiencia."
+        },
+        {
+          "es": "Procesos de toma de decisiones",
+          "en": "Decision-making processes",
+          "detalle": "Cómo se decide en portafolios, programas y proyectos."
+        },
+        {
+          "es": "Prácticas de reporte y comunicación",
+          "en": "Reporting and communication practices",
+          "detalle": "Efectividad de los métodos para compartir estado, riesgos y problemas."
+        },
+        {
+          "es": "Participación y satisfacción de interesados",
+          "en": "Stakeholder engagement and satisfaction levels",
+          "detalle": "Qué tan involucrados y satisfechos están los distintos grupos."
+        },
+        {
+          "es": "Alineación con la estrategia organizacional",
+          "en": "Alignment with organizational strategy",
+          "detalle": "Qué tan bien portafolios, programas y proyectos se alinean con las metas más amplias."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de la evaluación basada en resultados",
+      "nombre_en": "Outcome-Based Needs Assessment activities",
+      "pagina": 154,
+      "items": [
+        {
+          "es": "Mapeo del panorama",
+          "en": "Landscape mapping",
+          "detalle": "Mapear el panorama de proyectos e identificar clientes de todos los niveles; da una línea base de madurez."
+        },
+        {
+          "es": "Matriz de clientes",
+          "en": "Customer matrix",
+          "detalle": "Clasificar a los clientes por rol, influencia e impacto potencial; usar mapas de empatía para descubrir necesidades no declaradas."
+        },
+        {
+          "es": "Enfoque de interacción",
+          "en": "Engagement approach",
+          "detalle": "Usar lenguaje orientado a resultados; por ejemplo, preguntar cómo sentirse más seguros al decidir y no si necesitan un proceso de riesgos."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Métodos de recolección de datos",
+      "nombre_en": "Data Collection and Outcome Analysis methods",
+      "pagina": 155,
+      "nota": "Cinco métodos: uno a uno, muchos a la vez (cuantitativo), grupo, documentos y continuidad.",
+      "items": [
+        {
+          "es": "Entrevistas con clientes",
+          "en": "Customer interviews",
+          "detalle": "Entrevistas individuales con clientes clave para detalles que no salen en grupo."
+        },
+        {
+          "es": "Encuestas y cuestionarios",
+          "en": "Surveys and questionnaires",
+          "detalle": "Instrumentos a un público amplio para datos cuantitativos de satisfacción, necesidades y mejoras."
+        },
+        {
+          "es": "Grupos focales",
+          "en": "Focus groups",
+          "detalle": "Representantes de distintos segmentos conversan sobre experiencias y expectativas."
+        },
+        {
+          "es": "Revisión de lecciones aprendidas",
+          "en": "Lessons learned reviews",
+          "detalle": "Analizar cierres de proyecto y lecciones aprendidas para detectar problemas y éxitos recurrentes."
+        },
+        {
+          "es": "Ciclos de retroalimentación",
+          "en": "Feedback loops",
+          "detalle": "Revisiones periódicas o formularios para recoger y usar información de forma continua."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de análisis de brechas e identificación de oportunidades",
+      "nombre_en": "Gap Analysis and Opportunity Identification",
+      "pagina": 156,
+      "items": [
+        {
+          "es": "Mapa de dolores y ganancias",
+          "en": "Pain and gain mapping",
+          "detalle": "Mapa por grupo de clientes de retos actuales y resultados positivos deseados; base de la propuesta de valor y de los servicios."
+        },
+        {
+          "es": "Mapa del recorrido del cliente",
+          "en": "Customer journey mapping",
+          "detalle": "Visualizar toda la experiencia del cliente con la PMO para ver puntos de contacto, dolores y oportunidades."
+        },
+        {
+          "es": "Matriz de expectativas de valor",
+          "en": "Value expectation matrix",
+          "detalle": "Relaciona grupos de clientes con resultados esperados; muestra temas comunes y expectativas en conflicto."
+        },
+        {
+          "es": "Visión del estado futuro",
+          "en": "Future state visioning",
+          "detalle": "Pedir que describan su entorno ideal de gestión de proyectos, enfocándose en resultados y no en servicios o procesos específicos."
+        },
+        {
+          "es": "Validación",
+          "en": "Validation",
+          "detalle": "Confirmar los hallazgos con los clientes para asegurar exactitud y alineación."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de priorización y atención de necesidades",
+      "nombre_en": "Prioritizing and Addressing Identified Needs",
+      "pagina": 156,
+      "nota": "Criterios de priorización: impacto, urgencia y factibilidad.",
+      "items": [
+        {
+          "es": "Proceso estructurado de priorización",
+          "en": "Structured prioritization process",
+          "detalle": "Evaluar impacto, urgencia y factibilidad de cada necesidad."
+        },
+        {
+          "es": "Alineación con las metas organizacionales",
+          "en": "Alignment with organizational goals",
+          "detalle": "Asegurar que las necesidades priorizadas contribuyan a los objetivos estratégicos."
+        },
+        {
+          "es": "Comunicación de hallazgos",
+          "en": "Communication of findings",
+          "detalle": "Compartir resultados con los clientes pertinentes; la transparencia da confianza y colaboración."
+        },
+        {
+          "es": "Planificación de acciones",
+          "en": "Action planning",
+          "detalle": "Planes con iniciativas, responsables, plazos y resultados esperados para las necesidades principales."
+        },
+        {
+          "es": "Seguimiento y ajuste del avance",
+          "en": "Progress tracking and adjustment",
+          "detalle": "Mecanismos de seguimiento y ajustes de la estrategia ante nuevos hallazgos o cambios."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades para demostrar el valor de la evaluación",
+      "nombre_en": "Demonstrating the Value of Needs Assessment",
+      "pagina": 157,
+      "items": [
+        {
+          "es": "Vincular hallazgos con resultados",
+          "en": "Link findings to outcomes",
+          "detalle": "Conectar necesidades de clientes, acciones de la PMO y resultados tangibles."
+        },
+        {
+          "es": "Justificar la asignación de recursos de la PMO",
+          "en": "Justify PMO resource allocation",
+          "detalle": "Usar datos de la evaluación para respaldar recursos y prioridades."
+        },
+        {
+          "es": "Mostrar beneficios tangibles",
+          "en": "Showcase tangible benefits",
+          "detalle": "Destacar beneficios entregados con casos de éxito y métricas."
+        },
+        {
+          "es": "Involucrar a los clientes de la PMO",
+          "en": "Involve PMO customers",
+          "detalle": "Incluir a decisores y clientes durante todo el proceso para asegurar apoyo."
+        },
+        {
+          "es": "Medir el impacto a largo plazo",
+          "en": "Measure long-term impact",
+          "detalle": "Evaluar el efecto de la evaluación en el desempeño de la PMO y ajustar."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Secciones de la autoevaluación del paso 2",
+      "nombre_en": "Self-Assessment: Gauge the Effectiveness of the PMO Needs Assessment",
+      "pagina": 158,
+      "nota": "5 secciones x 5 preguntas = 25 preguntas; escala de 1 a 5.",
+      "items": [
+        {
+          "es": "Sección 1: Evaluación de necesidades basada en resultados",
+          "en": "Section 1: Outcome-Based Needs Assessment",
+          "detalle": "Mapa del panorama, categorización de clientes, prácticas y marcos, herramientas, datos históricos."
+        },
+        {
+          "es": "Sección 2: Recolección de datos y análisis de resultados",
+          "en": "Section 2: Data Collection and Outcome Analysis",
+          "detalle": "Entrevistas, encuestas, grupos focales, lecciones aprendidas, retroalimentación continua."
+        },
+        {
+          "es": "Sección 3: Análisis de brechas e identificación de oportunidades",
+          "en": "Section 3: Gap Analysis and Opportunity Identification",
+          "detalle": "Lenguaje de resultados, mapas de empatía, mapa de dolores y ganancias, recorrido del cliente, matriz de expectativas."
+        },
+        {
+          "es": "Sección 4: Priorizar y atender las necesidades identificadas",
+          "en": "Section 4: Prioritizing and Addressing Identified Needs",
+          "detalle": "Proceso de priorización, alineación, comunicación, plan y seguimiento."
+        },
+        {
+          "es": "Sección 5: Demostrar el valor de la evaluación de necesidades",
+          "en": "Section 5: Demonstrating the Value of Needs Assessment",
+          "detalle": "Vínculo con resultados, justificación de recursos, beneficios, decisores y largo plazo."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Escala de interpretación de la autoevaluación (25 preguntas)",
+      "nombre_en": "Scoring and Interpretation",
+      "pagina": 160,
+      "items": [
+        {
+          "es": "Excelente: 113-125 puntos",
+          "en": "Excellent",
+          "detalle": "Proceso sólido y eficaz; mantener el estándar y refinar."
+        },
+        {
+          "es": "Bueno: 98-112 puntos",
+          "en": "Good",
+          "detalle": "Buen desempeño; crear planes para las áreas más bajas."
+        },
+        {
+          "es": "Promedio: 77-97 puntos",
+          "en": "Average",
+          "detalle": "Proceso básico; priorizar áreas de menor puntaje."
+        },
+        {
+          "es": "Deficiente: 51-76 puntos",
+          "en": "Poor",
+          "detalle": "Requiere trabajo sustancial; revisar todo el enfoque."
+        },
+        {
+          "es": "Crítico: 25-50 puntos",
+          "en": "Critical",
+          "detalle": "Hay que establecer prácticas básicas de evaluación de necesidades."
+        }
+      ]
+    }
+  ],
+  "terminos": [
+    {
+      "es": "Evaluación de necesidades",
+      "en": "Needs assessment",
+      "definicion": "Paso 2 del volante: identificar, comprender y documentar las necesidades, retos y metas explícitas e implícitas de los clientes de la PMO."
+    },
+    {
+      "es": "Lenguaje orientado a resultados",
+      "en": "Outcome-oriented language",
+      "definicion": "Forma de dialogar que se centra en lo que el cliente quiere lograr y no en funciones o procesos concretos de la PMO."
+    },
+    {
+      "es": "Mapa de empatía",
+      "en": "Empathy mapping",
+      "definicion": "Ejercicio para entender pensamientos, sentimientos y motivaciones del cliente respecto de la PMO y revelar necesidades no declaradas."
+    },
+    {
+      "es": "Mapa de dolores y ganancias",
+      "en": "Pain and gain map",
+      "definicion": "Mapa por grupo de clientes con sus retos actuales y los resultados positivos que desean."
+    },
+    {
+      "es": "Mapa del recorrido del cliente",
+      "en": "Customer journey map",
+      "definicion": "Representación visual de la experiencia completa de un grupo de clientes con la PMO, con puntos de contacto y dolores."
+    },
+    {
+      "es": "Matriz de expectativas de valor",
+      "en": "Value expectation matrix",
+      "definicion": "Herramienta visual que relaciona grupos de clientes con sus resultados esperados para ver coincidencias y conflictos."
+    },
+    {
+      "es": "Evaluación de expectativas del cliente de la PMO",
+      "en": "PMO Customer Expectation Assessment",
+      "definicion": "Herramienta del apéndice X2, basada en los 30 resultados potenciales más comunes de la PMO, para analizar necesidades y enfocar servicios."
+    }
+  ],
+  "trampas": [
+    "Preguntar a los clientes qué funciones de la PMO quieren: el libro propone preguntar por los resultados que desean lograr.",
+    "Quedarse solo con lo que el cliente dice: las necesidades implícitas se descubren con ejercicios como los mapas de empatía.",
+    "Hacer solo encuestas: se recomiendan varios métodos, porque las entrevistas dan detalles que no salen en grupo.",
+    "Priorizar solo por urgencia: el texto pide evaluar impacto, urgencia y factibilidad, y alinear con los objetivos estratégicos.",
+    "Pensar que la evaluación termina con el diagnóstico: hay que comunicar hallazgos, planificar acciones y dar seguimiento."
+  ],
+  "reflexion": [
+    "Qué datos de resultados históricos de proyectos de tu entidad podrías usar para entender el panorama?",
+    "Cómo reformularías una pregunta como necesitan una oficina de riesgos en una pregunta de resultados?",
+    "Qué grupos de clientes tienen expectativas que podrían entrar en conflicto entre sí?",
+    "Qué criterio usarías para decidir qué necesidad atender primero: impacto, urgencia o factibilidad?"
+  ],
+  "tarjetas": [
+    {
+      "frente": "Cuál es el paso 2 del volante y qué busca?",
+      "reverso": "Needs Assessment: identificar, comprender y documentar las necesidades, retos y metas explícitas e implícitas de los clientes de la PMO."
+    },
+    {
+      "frente": "Entre qué pasos funciona como puente la evaluación de necesidades?",
+      "reverso": "Entre Awareness Building (paso 1) y Value Proposition (paso 3)."
+    },
+    {
+      "frente": "Cuáles son los 5 bloques de implementación del paso 2?",
+      "reverso": "Evaluación basada en resultados; recolección de datos y análisis de resultados; análisis de brechas y oportunidades; priorización y atención de necesidades; demostración del valor de la evaluación."
+    },
+    {
+      "frente": "Cuáles son los 8 aspectos del panorama de proyectos a analizar?",
+      "reverso": "Metodologías, herramientas, tasas de éxito, asignación de recursos, toma de decisiones, reporte y comunicación, satisfacción de interesados y alineación estratégica."
+    },
+    {
+      "frente": "Cuáles son los 5 métodos de recolección de datos?",
+      "reverso": "Entrevistas, encuestas y cuestionarios, grupos focales, revisión de lecciones aprendidas y ciclos de retroalimentación."
+    },
+    {
+      "frente": "Qué significa usar lenguaje orientado a resultados?",
+      "reverso": "Preguntar qué quieren lograr los clientes en vez de qué funciones de la PMO quieren."
+    },
+    {
+      "frente": "Cuáles son las 5 actividades de análisis de brechas?",
+      "reverso": "Pain and gain mapping, customer journey mapping, value expectation matrix, future state visioning y validación."
+    },
+    {
+      "frente": "Qué tres criterios se usan para priorizar necesidades?",
+      "reverso": "Impacto, urgencia y factibilidad."
+    },
+    {
+      "frente": "Qué es el apéndice X2 y de qué se deriva?",
+      "reverso": "PMO Customer Expectation Assessment, basado en los 30 resultados potenciales más comunes de la PMO."
+    },
+    {
+      "frente": "Para qué sirve la matriz de expectativas de valor?",
+      "reverso": "Para relacionar grupos de clientes con resultados esperados y ver temas comunes y expectativas en conflicto."
+    },
+    {
+      "frente": "Cuáles son las 5 actividades para demostrar el valor de la evaluación?",
+      "reverso": "Vincular hallazgos con resultados, justificar recursos, mostrar beneficios tangibles, involucrar a clientes y medir el impacto a largo plazo."
+    },
+    {
+      "frente": "Cuántas preguntas y puntos máximos tiene la autoevaluación del paso 2?",
+      "reverso": "25 preguntas, escala 1 a 5, máximo 125 puntos; rangos: 113-125, 98-112, 77-97, 51-76 y 25-50."
+    }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Durante una entrevista, un analista de la PMO pregunta a un director: necesita usted un proceso formal de gestión de riesgos? Según el libro, cuál sería la mejora más adecuada?",
+      "opciones": [
+        "Preguntar cómo podría sentirse más seguro al tomar decisiones sobre sus portafolios, programas o proyectos.",
+        "Preguntar cuántos proyectos tiene a su cargo.",
+        "Ofrecer directamente el servicio de gestión de riesgos.",
+        "Enviar una encuesta con una lista de servicios para marcar."
+      ],
+      "correcta": 0,
+      "explicacion": "El libro pide un lenguaje de resultados: centrarse en lo que el cliente quiere lograr y no en funciones de la PMO. Las otras opciones repiten el enfoque en servicios.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Qué herramienta resume, para cada grupo de clientes, sus retos actuales y los resultados positivos que desean?",
+      "opciones": [
+        "Matriz de clientes",
+        "Mapa del recorrido del cliente",
+        "Mapa de dolores y ganancias (pain and gain map)",
+        "Matriz de expectativas de valor"
+      ],
+      "correcta": 2,
+      "explicacion": "El pain and gain map describe retos y resultados deseados y sirve de base a la propuesta de valor. La matriz de clientes los clasifica por rol e influencia; el recorrido muestra su experiencia con la PMO.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Qué método de recolección de datos ayuda a revelar patrones de problemas y éxitos recurrentes usando documentos de proyectos ya terminados?",
+      "opciones": [
+        "Focus groups",
+        "Entrevistas con clientes",
+        "Ciclos de retroalimentación",
+        "Revisión de lecciones aprendidas (lessons learned reviews)"
+      ],
+      "correcta": 3,
+      "explicacion": "Se analizan los cierres y documentos de lecciones aprendidas a la luz de los dolores y los resultados deseados. Los demás métodos recogen información directamente de las personas.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una PMO descubre que el área de finanzas desea mayor control del gasto, mientras el área técnica desea autonomía. Qué herramienta ayuda a identificar este conflicto de expectativas?",
+      "opciones": [
+        "Plan de acción",
+        "Matriz de expectativas de valor (value expectation matrix)",
+        "Biblioteca educativa",
+        "Mapa de la estructura organizacional"
+      ],
+      "correcta": 1,
+      "explicacion": "La matriz relaciona grupos de clientes con sus resultados esperados y permite ver temas comunes y expectativas en conflicto. Las otras opciones sirven para otros fines.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Cuáles son los criterios que menciona el libro para priorizar las necesidades de los clientes?",
+      "opciones": [
+        "Costo, plazo y alcance",
+        "Calidad, riesgo y satisfacción",
+        "Impacto, urgencia y factibilidad",
+        "Frecuencia, tamaño y antigüedad"
+      ],
+      "correcta": 2,
+      "explicacion": "El proceso estructurado de priorización evalúa impacto, urgencia y factibilidad de atender cada necesidad. Las demás son combinaciones que no corresponden al texto.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Por qué el libro recomienda ejercicios como los mapas de empatía en la evaluación de necesidades?",
+      "opciones": [
+        "Porque revelan necesidades y expectativas que los clientes no expresan de forma explícita.",
+        "Porque reemplazan por completo a las encuestas.",
+        "Porque sirven para calcular el presupuesto de la PMO.",
+        "Porque sustituyen la validación con los clientes."
+      ],
+      "correcta": 0,
+      "explicacion": "Los mapas de empatía exploran pensamientos, sentimientos y motivaciones y pueden mostrar necesidades implícitas. No reemplazan otros métodos ni la validación.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Una PMO obtiene 70 puntos en la autoevaluación de necesidades. Qué sugiere el libro?",
+      "opciones": [
+        "Excelente: mantener el estándar.",
+        "Bueno: trabajar solo en las áreas más bajas.",
+        "Crítico: iniciar desde las prácticas básicas.",
+        "Deficiente: se requiere trabajo sustancial y considerar revisar todo el enfoque."
+      ],
+      "correcta": 3,
+      "explicacion": "El rango Deficiente (Poor) es de 51 a 76 puntos. Crítico es de 25 a 50.",
+      "nivel": "aplicar"
+    }
+  ],
+  "paso": {
+    "numero": 2,
+    "objetivo": "Identificar y documentar las necesidades, retos y metas explícitas e implícitas de los clientes, y priorizarlas según su impacto, urgencia y factibilidad.",
+    "entradas": [
+      "Clientes y relaciones construidos en la construcción de conciencia (paso 1) (inferido)",
+      "Información sobre el panorama de proyectos: metodologías, herramientas, resultados históricos, recursos, decisiones, reportes, satisfacción y alineación estratégica",
+      "Lecciones aprendidas y cierres de proyectos anteriores",
+      "Estrategia y objetivos de la organización"
+    ],
+    "actividades": [
+      "Mapear el panorama de proyectos y construir la matriz de clientes con mapas de empatía, usando lenguaje de resultados",
+      "Recolectar datos con entrevistas, encuestas, grupos focales, revisión de lecciones aprendidas y ciclos de retroalimentación",
+      "Hacer el análisis de brechas: mapa de dolores y ganancias, mapa del recorrido, matriz de expectativas de valor, visión del estado futuro y validación",
+      "Priorizar las necesidades por impacto, urgencia y factibilidad, alinearlas con las metas, comunicar hallazgos, planificar acciones y dar seguimiento",
+      "Demostrar el valor de la evaluación vinculando hallazgos con resultados y justificando recursos"
+    ],
+    "salidas": [
+      "Mapa del panorama de proyectos y matriz de clientes",
+      "Datos cuantitativos y cualitativos sobre necesidades y expectativas",
+      "Mapas de dolores y ganancias, mapas del recorrido y matriz de expectativas de valor",
+      "Lista priorizada de necesidades, alineada con la estrategia, con plan de acción",
+      "Hallazgos comunicados y validados con los clientes"
+    ],
+    "conecta_con": "Entrega al paso 3 (Value Proposition) las necesidades priorizadas y los mapas de dolores y ganancias, que son la base para diseñar la propuesta de valor y los servicios."
+  }
+}

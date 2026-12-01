@@ -1,0 +1,203 @@
+{
+  "id": "c12",
+  "numero": 12,
+  "parte": 2,
+  "titulo_es": "El ciclo de experiencia del cliente de la PMO",
+  "titulo_en": "The PMO Customer Experience Cycle",
+  "paginas": "127-136",
+  "idea_central": "El ciclo de experiencia del cliente tiene cinco etapas iterativas, de exploración a realización, que mantienen a la PMO centrada en el cliente y en demostrar valor medible.",
+  "por_que_importa": "Muchas PMO miden su éxito por ejecutar proyectos, no por el valor que reciben sus clientes. Este capítulo ofrece una secuencia de etapas para descubrir necesidades, diseñar, desplegar, mejorar y demostrar valor, y empezar de nuevo con mejores bases.",
+  "resumen": [
+    "El ciclo de experiencia del cliente de la PMO coloca a los clientes en el centro de la operación. Su idea es que el éxito real no es solo ejecutar bien los proyectos de la organización, sino el valor tangible que se entrega a los clientes. Tiene cinco etapas: exploración, diseño, despliegue, mejora (enhancement) y realización.",
+    "Lo que lo hace poderoso es su naturaleza iterativa: no es lineal ni termina. Cada vuelta aprovecha lo aprendido en la anterior y genera una espiral de valor creciente. Las etapas siguen una secuencia lógica, pero se solapan y se entrelazan, de modo que la PMO pasa de función reactiva a creadora proactiva de valor.",
+    "En la exploración, la PMO actúa como educadora e investigadora: comprende el panorama actual, educa a los clientes (útil donde la madurez es baja), identifica necesidades explícitas e implícitas, construye relaciones y confianza y siembra la propuesta de valor. Esta etapa abre el ciclo, pero su espíritu de descubrimiento continúa en todo el ciclo.",
+    "En el diseño, la PMO convierte los hallazgos en un plano estratégico: formula la propuesta de valor, define el portafolio de servicios, detalla los servicios y crea una hoja de ruta de alto nivel que equilibra ganancias rápidas y mejoras de largo plazo. Debe ser flexible, no una propuesta rígida, y se hace con los clientes clave.",
+    "En el despliegue, los diseños se hacen realidad: se construye infraestructura, se asignan recursos, se implementan servicios, se involucra y se prepara a los clientes, y se gestionan riesgos, cambio y escalabilidad. En la mejora, la PMO mide el desempeño de sus servicios y evalúa su madurez para planear mejoras, refinar servicios, desarrollar capacidades y fomentar la innovación.",
+    "En la realización, la PMO cuantifica y demuestra los beneficios entregados, mide la percepción de valor de los clientes, documenta casos de éxito, informa y planea valor futuro. Es a la vez culminación y trampolín: inicia un nuevo ciclo y ayuda a transformar a la PMO de centro de costos en generador de valor reconocido. El ciclo se operacionaliza en el volante de la Parte 3."
+  ],
+  "puntos_clave": [
+    "El ciclo tiene cinco etapas: exploración, diseño, despliegue, mejora y realización.",
+    "Es iterativo y dinámico: sin fin definido; las etapas se solapan y cada vuelta se apoya en la anterior.",
+    "Exploración: descubrir, educar y sembrar la propuesta de valor; la PMO es educadora e investigadora.",
+    "Diseño: propuesta de valor, portafolio de servicios, detalle de servicios y hoja de ruta de alto nivel.",
+    "Despliegue: llevar los servicios a la operación con infraestructura, recursos, incorporación de clientes, riesgos, cambio y escalabilidad.",
+    "Mejora: medir desempeño de servicios y evaluar la madurez de la PMO para refinar y fomentar la innovación.",
+    "Realización: demostrar valor y percepción de valor, y preparar un nuevo ciclo.",
+    "La propuesta de valor y el portafolio de servicios son elementos vivos que se ajustan con la experiencia.",
+    "El volante (flywheel) de 10 pasos operacionaliza este ciclo, con dos pasos por etapa."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Las cinco etapas del ciclo de experiencia del cliente",
+      "nombre_en": "PMO customer experience cycle stages",
+      "pagina": 127,
+      "nota": "Figura 12-1, de la etapa 1 a la 5. Regla: Explorar, Diseñar, Desplegar, Mejorar (Enhance), Realizar el valor. Cada etapa equivale a dos pasos del volante.",
+      "items": [
+        { "es": "Exploración", "en": "Exploration stage", "detalle": "Inicio del ciclo: descubrimiento profundo del panorama, necesidades y oportunidades; educar a los clientes y escucharlos.", "orden": 1 },
+        { "es": "Diseño", "en": "Design stage", "detalle": "Usa lo aprendido para elaborar una propuesta a medida; resolución colaborativa de problemas, pensamiento innovador y diseño de servicios.", "orden": 2 },
+        { "es": "Despliegue", "en": "Deployment stage", "detalle": "Hace realidad lo diseñado; operación diaria con implementación fluida y niveles de servicio acordados.", "orden": 3 },
+        { "es": "Mejora", "en": "Enhancement stage", "detalle": "Mejora continua por métricas, retroalimentación, madurez de servicios y adaptaciones ágiles.", "orden": 4 },
+        { "es": "Realización", "en": "Realization stage", "detalle": "Mide resultados, demuestra el valor y asegura que se cumplan las expectativas; busca reconocimiento del valor.", "orden": 5 }
+      ]
+    },
+    {
+      "nombre_es": "Objetivos de la etapa de exploración",
+      "nombre_en": "Exploration stage objectives",
+      "pagina": 130,
+      "items": [
+        { "es": "Comprender el panorama actual", "en": "Understanding the current landscape", "detalle": "Evaluar el entorno de gestión de proyectos: procesos, herramientas, metodologías y datos sobre éxito, retos e ineficiencias." },
+        { "es": "Educar y nutrir a los clientes", "en": "Educating and nurturing customers", "detalle": "Elevar la alfabetización en gestión de proyectos con talleres, seminarios y comunicaciones dirigidas, para que valoren ofertas más sofisticadas." },
+        { "es": "Identificar necesidades de los clientes", "en": "Identifying customer needs", "detalle": "Conocer perspectivas, retos y aspiraciones; necesidades explícitas e implícitas y puntos de dolor." },
+        { "es": "Construir relaciones y confianza", "en": "Building relationships and trust", "detalle": "Con todos, desde la alta dirección hasta los equipos de proyecto." },
+        { "es": "Sembrar la propuesta de valor", "en": "Sowing the seeds of value proposition", "detalle": "Empezar a formular cómo la PMO agregará valor tangible, guiando servicios posteriores." }
+      ]
+    },
+    {
+      "nombre_es": "Objetivos de la etapa de diseño",
+      "nombre_en": "Design stage objectives",
+      "pagina": 132,
+      "items": [
+        { "es": "Formular la propuesta de valor de la PMO", "en": "Formulating the PMO value proposition", "detalle": "Propuesta clara y convincente con beneficios medibles como eficiencia, alineación de proyectos y mejor uso de recursos.", "orden": 1 },
+        { "es": "Desarrollar un portafolio de servicios de la PMO", "en": "Developing a portfolio of PMO services", "detalle": "Definir los tipos de servicio que atienden necesidades y respaldan la propuesta, sin detallarlos aún.", "orden": 2 },
+        { "es": "Detallar los servicios de la PMO", "en": "Detailing PMO services", "detalle": "Procesos, responsabilidades, recursos, indicadores, niveles de servicio acordados y metas de cada servicio.", "orden": 3 },
+        { "es": "Crear una hoja de ruta de alto nivel", "en": "Creating a high-level roadmap", "detalle": "Plan de implementación que equilibra ganancias rápidas con mejoras de largo plazo.", "orden": 4 }
+      ]
+    },
+    {
+      "nombre_es": "Objetivos de la etapa de despliegue",
+      "nombre_en": "Deployment stage objectives",
+      "pagina": 133,
+      "items": [
+        { "es": "Construir infraestructura", "en": "Building infrastructure", "detalle": "Establecer herramientas, tecnologías e infraestructura para las operaciones.", "orden": 1 },
+        { "es": "Asignar recursos", "en": "Allocating resources", "detalle": "Asignar y gestionar los recursos necesarios para desplegar los servicios.", "orden": 2 },
+        { "es": "Implementar servicios", "en": "Implementing services", "detalle": "Introducir servicios y procesos diseñados en toda la organización.", "orden": 3 },
+        { "es": "Involucrar a los clientes", "en": "Engaging PMO customers", "detalle": "Mantener comunicación activa durante todo el despliegue.", "orden": 4 },
+        { "es": "Incorporar a los clientes", "en": "Onboarding customers", "detalle": "Preparar y educar a los clientes sobre los nuevos servicios y procesos.", "orden": 5 },
+        { "es": "Mitigar riesgos", "en": "Mitigating risks", "detalle": "Identificar y atender riesgos y desafíos del despliegue.", "orden": 6 },
+        { "es": "Gestionar el cambio", "en": "Managing change", "detalle": "Gestionar la transición y la resistencia a las nuevas prácticas.", "orden": 7 },
+        { "es": "Planificar la escalabilidad", "en": "Planning scalability", "detalle": "Prepararse para ampliar los servicios al crecer la adopción y las necesidades.", "orden": 8 }
+      ]
+    },
+    {
+      "nombre_es": "Objetivos de la etapa de mejora",
+      "nombre_en": "Enhancement stage objectives",
+      "pagina": 134,
+      "nota": "Enfoque dual: medir y mejorar el desempeño de los servicios y evaluar y avanzar la madurez de la PMO.",
+      "items": [
+        { "es": "Medir el desempeño de los servicios", "en": "Measuring service performance", "detalle": "Establecer sistemas para medir el desempeño de los servicios de la PMO.", "orden": 1 },
+        { "es": "Evaluar la madurez de los servicios", "en": "Assessing service maturity", "detalle": "Evaluar el nivel de madurez e identificar brechas frente al nivel deseado.", "orden": 2 },
+        { "es": "Planificar la mejora", "en": "Planning improvement", "detalle": "Elaborar planes de acción para cerrar brechas y mejorar capacidades.", "orden": 3 },
+        { "es": "Refinar los servicios", "en": "Refining services", "detalle": "Mejorar servicios existentes con datos de desempeño y retroalimentación.", "orden": 4 },
+        { "es": "Desarrollar capacidades", "en": "Developing capabilities", "detalle": "Mejorar habilidades y competencias del personal de la PMO y de los gerentes de proyecto.", "orden": 5 },
+        { "es": "Fomentar la innovación", "en": "Fostering innovation", "detalle": "Impulsar enfoques innovadores para mejorar eficiencia y generar valor.", "orden": 6 }
+      ]
+    },
+    {
+      "nombre_es": "Objetivos de la etapa de realización",
+      "nombre_en": "Realization stage objectives",
+      "pagina": 135,
+      "items": [
+        { "es": "Medir la entrega de valor", "en": "Measuring value delivery", "detalle": "Cuantificar y demostrar los resultados y beneficios tangibles entregados.", "orden": 1 },
+        { "es": "Evaluar la percepción del cliente", "en": "Assessing customer perception", "detalle": "Medir y analizar cómo perciben los clientes el valor de los servicios.", "orden": 2 },
+        { "es": "Documentar casos de éxito", "en": "Documenting success stories", "detalle": "Capturar y comunicar historias y casos que demuestran el valor.", "orden": 3 },
+        { "es": "Informar el desempeño de valor", "en": "Reporting value performance", "detalle": "Elaborar informes completos de creación de valor y comunicar propuesta y logros a todos los niveles.", "orden": 4 },
+        { "es": "Planificar el valor futuro", "en": "Planning future value", "detalle": "Identificar oportunidades de entregar más valor en ciclos futuros.", "orden": 5 },
+        { "es": "Profundizar las relaciones con clientes", "en": "Deepening customer relationships", "detalle": "Fortalecer vínculos basados en el valor demostrado.", "orden": 6 }
+      ]
+    }
+  ],
+  "terminos": [
+    { "es": "Ciclo de experiencia del cliente de la PMO", "en": "PMO customer experience cycle", "definicion": "Modelo de cinco etapas iterativas que pone al cliente al centro y asegura que la PMO se adapte y demuestre valor medible." },
+    { "es": "Espiral de valor", "en": "Spiral of increasing value", "definicion": "Cada vuelta del ciclo se construye sobre los aprendizajes y logros de la anterior, aumentando valor e impacto." },
+    { "es": "Propuesta de valor de la PMO", "en": "PMO value proposition", "definicion": "Planteamiento de cómo la PMO atenderá necesidades identificadas y generará valor; en el diseño se trata como un elemento vivo y ajustable." },
+    { "es": "Portafolio de servicios de la PMO", "en": "Portfolio of PMO services", "definicion": "Mezcla de servicios que la PMO ofrece, definida en el diseño según la propuesta de valor." },
+    { "es": "Necesidades explícitas e implícitas", "en": "Explicit and implicit needs", "definicion": "Las que los clientes expresan y las que no verbalizan pero se descubren mediante la exploración." },
+    { "es": "De centro de costos a generador de valor", "en": "From cost center to value driver", "definicion": "Transformación que busca lograr la etapa de realización al demostrar resultados y percepción de valor." }
+  ],
+  "trampas": [
+    "Verlo como un proceso lineal con fin definido: es continuo, las etapas se solapan y se reinicia con cada vuelta.",
+    "Pensar que la exploración se hace una sola vez; su espíritu de descubrimiento debe persistir durante todo el ciclo.",
+    "Creer que el diseño produce un portafolio y una propuesta rígidos; deben ser flexibles y cambiar con la experiencia.",
+    "Confundir la etapa de mejora (enhancement) con la de despliegue: la primera optimiza y madura lo ya operando, la segunda lo pone en marcha.",
+    "Creer que basta con medir resultados: la realización también exige conocer la percepción del cliente."
+  ],
+  "reflexion": [
+    "¿Cuál de las cinco etapas está más débil en tu PMO u oficina de proyectos y por qué?",
+    "¿Qué evidencia tienes de que tus clientes perciben el valor de tus servicios? ¿La mides o la supones?",
+    "¿Cómo educarías a clientes de baja madurez en gestión de proyectos antes de ofrecer servicios más sofisticados?",
+    "¿Qué ganancias rápidas incluirías en una hoja de ruta para ganar credibilidad?"
+  ],
+  "tarjetas": [
+    { "frente": "¿Cuáles son las cinco etapas del ciclo de experiencia del cliente?", "reverso": "Exploración, diseño, despliegue, mejora (enhancement) y realización." },
+    { "frente": "¿Por qué el ciclo es poderoso?", "reverso": "Por su naturaleza iterativa: es un bucle continuo en el que cada vuelta se apoya en la anterior y genera una espiral de valor." },
+    { "frente": "¿Qué roles asume la PMO en la exploración?", "reverso": "Educadora e investigadora." },
+    { "frente": "¿Cuáles son los cinco objetivos de la exploración?", "reverso": "Comprender el panorama, educar a los clientes, identificar necesidades, construir relaciones y confianza, y sembrar la propuesta de valor." },
+    { "frente": "¿Cuáles son los cuatro objetivos del diseño?", "reverso": "Formular la propuesta de valor, desarrollar el portafolio de servicios, detallar los servicios y crear una hoja de ruta de alto nivel." },
+    { "frente": "¿Cuáles son los ocho objetivos del despliegue?", "reverso": "Construir infraestructura, asignar recursos, implementar servicios, involucrar clientes, incorporar clientes, mitigar riesgos, gestionar el cambio y planificar escalabilidad." },
+    { "frente": "¿Cuáles son los seis objetivos de la mejora?", "reverso": "Medir desempeño, evaluar madurez de servicios, planificar mejora, refinar servicios, desarrollar capacidades y fomentar la innovación." },
+    { "frente": "¿Cuáles son los seis objetivos de la realización?", "reverso": "Medir valor, evaluar percepción del cliente, documentar casos de éxito, informar el valor, planificar valor futuro y profundizar relaciones." },
+    { "frente": "¿Cuál es el enfoque dual de la etapa de mejora?", "reverso": "Medir y mejorar el desempeño de los servicios, y evaluar y avanzar la madurez general de la PMO." },
+    { "frente": "¿Qué salida clave tiene la etapa de diseño?", "reverso": "La definición del portafolio de servicios de la PMO, junto con la propuesta de valor y la hoja de ruta." },
+    { "frente": "¿Qué es la realización respecto del siguiente ciclo?", "reverso": "Es culminación y trampolín: inicia un nuevo ciclo con la información de resultados y percepción de clientes." },
+    { "frente": "¿Cómo se relacionan las etapas con el volante de 10 pasos?", "reverso": "Cada una de las cinco etapas corresponde a dos pasos del volante." },
+    { "frente": "¿Qué transformación busca lograr la realización exitosa?", "reverso": "Pasar de centro de costos a generador de valor reconocido." }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Una PMO nueva en una organización con baja madurez realiza talleres y seminarios para elevar la comprensión de gestión de proyectos antes de ofrecer servicios avanzados. ¿En qué etapa está?",
+      "opciones": ["Diseño", "Exploración", "Despliegue", "Realización"],
+      "correcta": 1,
+      "explicacion": "Educar y nutrir a los clientes, además de entender el panorama y sus necesidades, es un objetivo de la exploración. El diseño define la propuesta y servicios.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "El equipo de la PMO tiene ya el portafolio de servicios y su hoja de ruta. ¿Qué etapa sigue y qué hace?",
+      "opciones": ["Realización: mide percepción", "Despliegue: lleva los servicios a la práctica con infraestructura, recursos, incorporación de clientes y gestión del cambio", "Exploración: repite el diagnóstico", "Mejora: evalúa madurez de servicios aún no operados"],
+      "correcta": 1,
+      "explicacion": "Tras el diseño viene el despliegue, que hace realidad lo diseñado. La mejora requiere que haya servicios operando y datos de desempeño.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Cuál de los siguientes describe correctamente al ciclo de experiencia del cliente?",
+      "opciones": ["Secuencia lineal que concluye en la realización", "Bucle continuo e iterativo cuyas etapas se solapan", "Lista de verificación que se completa una vez", "Modelo exclusivo de PMO empresariales"],
+      "correcta": 1,
+      "explicacion": "El libro enfatiza que no es lineal ni rígido; está diseñado para estar en movimiento perpetuo y las etapas se entrelazan.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Una PMO mide ahorros y plazos de sus servicios, pero no sabe si los clientes reconocen ese valor. ¿Qué objetivo de la realización está descuidando?",
+      "opciones": ["Construir infraestructura", "Evaluar la percepción del cliente", "Detallar los servicios", "Planificar escalabilidad"],
+      "correcta": 1,
+      "explicacion": "La realización combina medición de resultados tangibles con la percepción que tienen los clientes del valor recibido.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Qué dos focos tiene la etapa de mejora (enhancement)?",
+      "opciones": ["Costos y plazos", "Medir y mejorar el desempeño de servicios, y evaluar y avanzar la madurez de la PMO", "Educar clientes y construir relaciones", "Documentar casos de éxito y planificar valor futuro"],
+      "correcta": 1,
+      "explicacion": "El texto describe un enfoque dual: desempeño de los servicios y madurez general. Las opciones restantes corresponden a exploración y realización.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "¿Cuál es una característica que el libro atribuye a la propuesta de valor y al portafolio definidos en el diseño?",
+      "opciones": ["Deben ser rígidos para dar estabilidad", "Son elementos vivos sujetos a refinamiento", "Solo se cambian al terminar el ciclo", "Se definen sin consultar a los clientes"],
+      "correcta": 1,
+      "explicacion": "El diseño no busca una propuesta inalterable; debe adaptarse a necesidades y expectativas cambiantes, y se hace con la participación de clientes clave.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "¿Cuántos pasos del volante corresponden a cada etapa del ciclo?",
+      "opciones": ["Uno", "Dos", "Tres", "Cinco"],
+      "correcta": 1,
+      "explicacion": "Las cinco etapas se desglosan en 10 pasos, dos por etapa.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Durante el despliegue, un grupo de áreas se resiste a los nuevos procesos de la PMO. ¿Qué objetivo de la etapa es el más relevante?",
+      "opciones": ["Fomentar la innovación", "Gestionar el cambio", "Documentar casos de éxito", "Formular la propuesta de valor"],
+      "correcta": 1,
+      "explicacion": "Gestionar la transición y la resistencia a nuevas prácticas es un objetivo del despliegue. Los otros pertenecen a otras etapas.",
+      "nivel": "aplicar"
+    }
+  ]
+}

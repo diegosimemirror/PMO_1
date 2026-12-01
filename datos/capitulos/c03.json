@@ -1,0 +1,275 @@
+{
+  "id": "c03",
+  "numero": 3,
+  "parte": 1,
+  "titulo_es": "Comprender la PMO",
+  "titulo_en": "Understanding the PMO",
+  "paginas": "15-28",
+  "idea_central": "La PMO es una entidad que centraliza la gestión de portafolios, programas y proyectos, con formas muy distintas; ningún modelo único sirve, y la mejor PMO es la que encaja con su organización.",
+  "por_que_importa": "Quien trabaja con una PMO suele ver solo una cara de ella (procesos, apoyo, estrategia) y copiar un modelo «ideal» que luego no funciona. Este capítulo da una definición flexible, la historia que explica por qué existen tantas formas y las razones para diseñar una PMO a medida.",
+  "resumen": [
+    "Durante unos cuarenta años la PMO se definió como una entidad que estandariza la gobernanza de proyectos y facilita el uso compartido de recursos, metodologías, herramientas y técnicas para maximizar el retorno de la inversión en proyectos. La guía dice que el rol ya fue mucho más allá: la PMO moderna alinea resultados con objetivos, impulsa la innovación y genera valor. También aclara que «la PMO» es la entidad, no su líder; confundirlos reduce su impacto.",
+    "Como hay muchas interpretaciones, la guía evita una definición exhaustiva y propone una simple y flexible: entidades organizacionales, normalmente departamentos o equipos, encargadas sobre todo de centralizar actividades de gestión de portafolios, programas y/o proyectos, cuya naturaleza varía según cada organización. Unidades con otro nombre también cuentan si cumplen funciones PMO típicas.",
+    "La metáfora del cubo ilustra que hay seis puntos de vista parciales (estandarización de procesos, informes y analítica, apoyo a proyectos, mitigación de riesgos, alineación estratégica y gestión de recursos). Cada uno es válido pero incompleto, y una PMO que se queda fija en un solo aspecto pierde eficacia a medida que la organización madura.",
+    "Los desafíos actuales son demostrar valor tangible, adaptarse al cambio tecnológico (por ejemplo, la inteligencia artificial), mantener la alineación estratégica y ganar confianza y un lugar entre los ejecutivos, que aún ven a muchas PMO como áreas tácticas u operativas. A esto se suma la baja madurez en gestión de proyectos, que impide reconocer su valor; la salida es equilibrar beneficios inmediatos con credibilidad de largo plazo.",
+    "La evolución histórica tiene seis etapas: fundamentos tempranos (años 1950 a 1970), era del control (1980), auge de las metodologías (1990), giro estratégico (2000), desafío ágil (2010) y era orientada al valor (finales de 2010 hasta hoy). El desarrollo no fue uniforme entre regiones e industrias.",
+    "La literatura ofrece un amplio catálogo de tipos de PMO (23 en este capítulo), pero la guía subraya que no hay modelos probados empíricamente como universales; deben verse como una paleta combinable. Los tipos se pueden agrupar según cuatro perspectivas: alcance, enfoque de servicio, tipo de funciones y modelos flexibles. Los modelos rígidos tienen limitaciones (simplificación excesiva, naturaleza estática, mentalidad de talla única y foco en la estructura sobre el valor).",
+    "La conclusión es que las PMO más valoradas arman estructuras a medida con rasgos de varios tipos, y que la etiqueta importa menos que la eficacia y la alineación. La mejor PMO es la que encaja perfectamente con su organización hoy y mañana; el capítulo siguiente analiza esos contextos organizacionales."
+  ],
+  "puntos_clave": [
+    "Definición actualizada: entidades organizacionales que centralizan actividades de portafolios, programas y/o proyectos, con naturaleza variable según la organización.",
+    "La PMO es una entidad, no una persona; su líder suele llamarse gerente, coordinador o director.",
+    "Un hilo común: es una entidad formal dedicada a gestionar portafolios, programas y proyectos, pero su propósito y alcance varían.",
+    "Seis puntos de vista parciales sobre la PMO (metáfora del cubo): ninguno la describe completa.",
+    "Seis etapas históricas, de los fundamentos tempranos a la era del valor.",
+    "Existen muchos tipos de PMO y ninguno es universalmente ideal; se pueden combinar.",
+    "Los tipos se clasifican por alcance, enfoque de servicio, funciones y modelos flexibles.",
+    "Los modelos rígidos fallan por simplificar, ser estáticos, ser talla única y priorizar estructura sobre valor.",
+    "El mayor reto es demostrar valor y ganar confianza ejecutiva, a menudo limitada por baja madurez organizacional.",
+    "La etiqueta de la PMO importa menos que su eficacia y su alineación con la organización."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Definición actualizada de la PMO",
+      "nombre_en": "Updated PMO definition",
+      "pagina": 16,
+      "nota": "Se recuerda con tres palabras: entidad, centralizar, variable.",
+      "items": [
+        { "es": "Qué es", "en": "Organizational entities", "detalle": "Entidades de la organización, normalmente departamentos o equipos." },
+        { "es": "Qué hace", "en": "Centralizing activities", "detalle": "Centralizar actividades de gestión de portafolios, programas y/o proyectos." },
+        { "es": "Cómo varía", "en": "Nature varies by organization", "detalle": "La naturaleza de esas actividades cambia según las necesidades de cada organización; no siempre se llama «oficina de gestión de proyectos»." }
+      ]
+    },
+    {
+      "nombre_es": "Puntos de vista sobre la PMO (el cubo)",
+      "nombre_en": "Different PMO Viewpoints (Figure 3-1)",
+      "pagina": 17,
+      "nota": "Seis caras de un cubo: cada observador ve una sola. La figura coloca estos seis términos, uno por cara.",
+      "items": [
+        { "es": "Estandarización de procesos", "en": "Process Standardization", "detalle": "La PMO vista como quien uniforma métodos y procesos." },
+        { "es": "Informes y analítica", "en": "Reporting and Analytics", "detalle": "La PMO vista como fuente de información y análisis del desempeño." },
+        { "es": "Apoyo a proyectos", "en": "Project Support", "detalle": "La PMO vista como ayuda directa a proyectos y a sus directores." },
+        { "es": "Mitigación de riesgos", "en": "Risk Mitigation", "detalle": "La PMO vista como protección frente a riesgos." },
+        { "es": "Alineación estratégica", "en": "Strategic Alignment", "detalle": "La PMO vista como puente entre la estrategia y los proyectos." },
+        { "es": "Gestión de recursos", "en": "Resource Management", "detalle": "La PMO vista como administradora de la asignación de recursos." }
+      ]
+    },
+    {
+      "nombre_es": "Desafíos actuales de la PMO",
+      "nombre_en": "PMO challenges",
+      "pagina": 18,
+      "nota": "Cuatro desafíos más la tensión de equilibrar corto y largo plazo.",
+      "items": [
+        { "es": "Demostrar valor tangible", "en": "Demonstrating tangible value", "detalle": "Presión por justificar su existencia en tiempos de austeridad; difícil porque muchos beneficios (mejores decisiones, menos riesgo) son intangibles." },
+        { "es": "Adaptarse al cambio tecnológico", "en": "Adapting to technological change", "detalle": "Incorporar innovaciones como la inteligencia artificial sin perder consistencia en la organización." },
+        { "es": "Mantener la alineación estratégica", "en": "Strategic alignment", "detalle": "Asegurar que programas y proyectos se ejecuten bien y aporten a las metas, traduciendo la estrategia en portafolios accionables." },
+        { "es": "Ganar un lugar ejecutivo y confianza", "en": "Securing a seat at the executive table", "detalle": "Muchas PMO se ven aún como áreas tácticas; la baja madurez en gestión de proyectos limita el reconocimiento de su valor." },
+        { "es": "Equilibrar corto y largo plazo", "en": "Balancing immediate benefits and long-term alignment", "detalle": "Dar beneficios inmediatos mientras se construye credibilidad y madurez para un rol estratégico." }
+      ]
+    },
+    {
+      "nombre_es": "Línea de tiempo de la PMO",
+      "nombre_en": "PMO Timeline (Figure 3-2)",
+      "pagina": 20,
+      "nota": "Secuencia de seis eras: Fundamentos, Control, Metodología, Estrategia, Ágil, Valor. La figura nombra las eras Control, Strategic Shift y Value-Driven Era.",
+      "items": [
+        { "es": "Fundamentos tempranos (años 1950 a 1970)", "en": "Early Foundations", "detalle": "Funciones centralizadas para grandes proyectos gubernamentales y militares (por ejemplo, defensa de EE. UU. y NASA con Apolo); rol centrado en procesos: cronograma, recursos y costos." },
+        { "es": "Era del control (1980)", "en": "The Control Era", "detalle": "Las PMO llegan al mundo corporativo como vigilantes del cumplimiento de plazos, presupuestos y especificaciones; mucho reporte y monitoreo, a veces vistas como burocráticas." },
+        { "es": "Auge de las metodologías (1990)", "en": "The Methodology Boom", "detalle": "La PMO se vuelve custodia de la metodología: estandariza métodos, plantillas y herramientas, capacita a directores de proyecto; se difunde la Guía del PMBOK® y el software de proyectos." },
+        { "es": "Giro estratégico (2000)", "en": "The Strategic Shift", "detalle": "El portafolio gana protagonismo, se alinean proyectos con la estrategia y surgen las PMO empresariales (EPMO); además impulsan la madurez en gestión de proyectos." },
+        { "es": "Desafío ágil (2010)", "en": "The Agile Challenge", "detalle": "Los métodos ágiles cuestionan a las PMO de control; las obliga a revisar su rol y propuesta de valor y a adoptar entornos híbridos." },
+        { "es": "Era orientada al valor (finales de 2010 hasta hoy)", "en": "The Value-Driven Era", "detalle": "Las PMO buscan ser socias indispensables generando valor organizacional; pasan de control a socio estratégico, facilitando la estrategia y la innovación." }
+      ]
+    },
+    {
+      "nombre_es": "Tipos de PMO según la literatura",
+      "nombre_en": "PMO Types (Figure 3-3)",
+      "pagina": 22,
+      "nota": "El texto lista 23 tipos en orden alfabético; la Figura 3-3 solo muestra una selección (entre ellos Supportive, Delivery, Enterprise, Strategic, Value Management Office, Controlling, Project Management Center of Excellence, Directive y xMO). Se pueden recordar por familias: alcance, servicio, funciones, flexibles.",
+      "items": [
+        { "es": "PMO ágil", "en": "Agile PMO", "detalle": "Apoya metodologías ágiles (Scrum, Kanban, XP) y promueve sus prácticas, principios y valores, la mejora continua y la orientación en herramientas ágiles." },
+        { "es": "PMO torre de control", "en": "Control tower PMO", "detalle": "Rol más activo: vigila el cumplimiento de políticas, procesos y metodologías, monitorea el desempeño y audita proyectos para asegurar calidad y control." },
+        { "es": "PMO consultiva", "en": "Consultative PMO", "detalle": "Da asesoría experta y apoyo a equipos de proyecto; parecida a la de apoyo pero con un rol de consejería más proactivo." },
+        { "es": "PMO controladora", "en": "Controlling PMO", "detalle": "Nivel de control moderado a alto; hace cumplir políticas y metodologías, gestiona riesgos, problemas y solicitudes de cambio." },
+        { "es": "PMO departamental", "en": "Departmental PMO", "detalle": "Específica de un departamento o unidad de negocio, con apoyo a la medida de sus necesidades." },
+        { "es": "PMO directiva", "en": "Directive PMO", "detalle": "Control alto: gestiona y dirige proyectos, a menudo con autoridad sobre directores y equipos; adecuada con mayor madurez y necesidad de control centralizado." },
+        { "es": "PMO de entrega", "en": "Delivery PMO", "detalle": "Gestiona y entrega proyectos con herramientas, procesos y recursos; control moderado, enfocada en plazo, presupuesto y calidad." },
+        { "es": "PMO empresarial (EPMO)", "en": "Enterprise PMO", "detalle": "PMO de alto nivel, amplio alcance y autoridad; supervisa y coordina las actividades PMO y asegura alineación estratégica y enfoque consistente." },
+        { "es": "PMO funcional", "en": "Functional PMO", "detalle": "Gestiona proyectos de un área funcional (TI, recursos humanos, finanzas) con guía, recursos y herramientas propios de ese dominio." },
+        { "es": "PMO híbrida", "en": "Hybrid PMO", "detalle": "Combina elementos de distintos tipos según necesidades y contexto, con enfoque flexible." },
+        { "es": "PMO de innovación", "en": "Innovation PMO", "detalle": "Impulsa la experimentación y apoya proyectos de innovación, creatividad y nuevos productos; suele trabajar con I+D." },
+        { "es": "PMO operativa", "en": "Operational PMO", "detalle": "Apoya proyectos individuales y a sus equipos con guía, herramientas y recursos; rol táctico, cercano a la ejecución diaria." },
+        { "es": "Oficina de gestión de portafolio (Pf-PMO)", "en": "Portfolio management office", "detalle": "Gestiona todo el portafolio de programas, proyectos y otro trabajo; alinea con la estrategia, prioriza inversiones y optimiza recursos; máxima autoridad y foco estratégico." },
+        { "es": "Oficina de gestión de programas (Pg-PMO)", "en": "Program management office", "detalle": "Coordina varios proyectos relacionados de un programa, asegura beneficios, maneja interdependencias y da gobernanza del programa." },
+        { "es": "PMO específica de proyecto", "en": "Project-specific PMO", "detalle": "A veces llamada oficina de controles de proyecto (PCO); apoya un único proyecto grande o de alto riesgo." },
+        { "es": "Oficina de apoyo a proyectos (PSO)", "en": "Project support office", "detalle": "Da apoyo administrativo y de coordinación (seguimiento, informes, documentación) a proyectos y equipos; rol táctico." },
+        { "es": "Centro de excelencia en gestión de proyectos (PMCoE)", "en": "Project management center of excellence", "detalle": "Concentra conocimiento, habilidades, recursos y prácticas aceptadas para elevar la madurez y eficacia de la organización." },
+        { "es": "PMO de apoyo", "en": "Supportive PMO", "detalle": "Ofrece herramientas, plantillas, prácticas aceptadas y capacitación; bajo nivel de control, ayuda en el día a día." },
+        { "es": "PMO estratégica", "en": "Strategic PMO", "detalle": "Alinea portafolios, programas y proyectos con los objetivos y asegura valor (priorización, recursos, beneficios, gobernanza); alta autoridad y trabajo cercano a la alta dirección." },
+        { "es": "PMO táctica", "en": "Tactical PMO", "detalle": "Coordina varios proyectos relacionados, vela por el cumplimiento de procesos y comparte buenas prácticas; sirve como repositorio de conocimiento." },
+        { "es": "Oficina de gestión de transformación (TMO)", "en": "Transformation management office", "detalle": "Impulsa y gestiona iniciativas de cambio organizacional a gran escala alineadas con la visión y estrategia." },
+        { "es": "Oficina de gestión de valor (VMO)", "en": "Value management office", "detalle": "Asegura que los proyectos entreguen el máximo valor: evaluación, priorización, seguimiento de beneficios y retorno de la inversión (ROI)." },
+        { "es": "xMO", "en": "xMO", "detalle": "Extiende el enfoque PMO a otras áreas de la organización donde el apoyo de gestión agrega valor; ejemplo: oficina de gestión del cambio (CMO)." }
+      ]
+    },
+    {
+      "nombre_es": "Perspectivas para clasificar los tipos de PMO",
+      "nombre_en": "Perspectives behind PMO types",
+      "pagina": 26,
+      "nota": "Cuatro familias. El texto no asigna a ninguna familia la PMO controladora ni la TMO; la lista de tipos por familia es la que da el libro.",
+      "items": [
+        { "es": "Alcance de cobertura", "en": "Scope of coverage", "detalle": "Desde toda la organización hasta un departamento o un proyecto. Tipos: departamental, EPMO, específica de proyecto, Pg-PMO y funcional." },
+        { "es": "Enfoque de servicio", "en": "Service approach", "detalle": "Según cómo opera: consultiva, controladora o directiva. Tipos: torre de control, consultiva, de apoyo, directiva y PSO." },
+        { "es": "Tipo de funciones", "en": "Type of functions", "detalle": "Según el conjunto de funciones: operativas, tácticas, estratégicas u otras. Tipos: ágil, de entrega, de innovación, operativa, Pf-PMO, PMCoE, estratégica, táctica y VMO." },
+        { "es": "Modelos flexibles", "en": "Flexible models", "detalle": "Enfoques recientes que rompen con las clasificaciones rígidas. Tipos: híbrida y xMO." }
+      ]
+    },
+    {
+      "nombre_es": "Limitaciones de los tipos tradicionales de PMO",
+      "nombre_en": "Limitations of traditional PMO types",
+      "pagina": 26,
+      "nota": "Regla mnemotécnica: simplifica, congela, uniforma, olvida el valor.",
+      "items": [
+        { "es": "Simplificación excesiva", "en": "Oversimplification", "detalle": "Los modelos predefinidos no captan la complejidad de las necesidades de la organización." },
+        { "es": "Naturaleza estática", "en": "Static nature", "detalle": "No consideran que los entornos de negocio cambian." },
+        { "es": "Mentalidad de talla única", "en": "One-size-fits-all mentality", "detalle": "Llevan a un enfoque de plantilla que no atiende desafíos propios." },
+        { "es": "Foco en la estructura sobre el valor", "en": "Focus on structure over value", "detalle": "Se corre el riesgo de priorizar el apego al modelo sobre los beneficios tangibles." }
+      ]
+    }
+  ],
+  "terminos": [
+    { "es": "PMO", "en": "Project management office", "definicion": "Entidad organizacional, normalmente un departamento o equipo, que centraliza actividades de gestión de portafolios, programas y/o proyectos; su naturaleza depende de cada organización." },
+    { "es": "Oficial de gestión de proyectos", "en": "Project management officer", "definicion": "Persona; es incorrecto llamar «la PMO» al líder. Los líderes suelen ser gerentes, coordinadores o directores." },
+    { "es": "PMO empresarial", "en": "Enterprise PMO (EPMO)", "definicion": "Tipo de PMO de alto nivel que surgió con el giro estratégico de los años 2000 y supervisa y coordina el enfoque en toda la organización." },
+    { "es": "xMO", "en": "xMO", "definicion": "Concepto que lleva el apoyo de gestión de una PMO a otras áreas de la organización; por ejemplo, una oficina de gestión del cambio." },
+    { "es": "Hibridación", "en": "Hybridization (hybrid PMO)", "definicion": "Mezcla de rasgos de varios tipos de PMO para crear una estructura propia según el contexto y los interesados." }
+  ],
+  "trampas": [
+    "Llamar «la PMO» a su líder: la PMO es la entidad y el líder es solo una parte del sistema.",
+    "Creer que existe un modelo de PMO ideal y probado: la guía dice que no hay modelos universalmente eficaces empíricamente demostrados.",
+    "Saltar de un tipo de moda a otro cuando el primero falla, en vez de diseñar una estructura a la medida.",
+    "Quedarse con un solo punto de vista (por ejemplo, solo estandarización) y creer que eso es toda la PMO.",
+    "Asumir que una PMO solo existe si se llama «oficina de gestión de proyectos»: otras unidades con distinto nombre también pueden ser PMO si cumplen las funciones."
+  ],
+  "reflexion": [
+    "¿Cuál de los seis puntos de vista del cubo predomina en tu entidad y cuáles se están dejando de lado?",
+    "En qué etapa histórica (control, metodología, estrategia, ágil, valor) está operando tu PMO o unidad equivalente.",
+    "¿Qué rasgos de tipos distintos combinarías para una PMO de una entidad pública de salud?",
+    "¿Qué hace que un ejecutivo de tu entidad vea la PMO como táctica en vez de estratégica?"
+  ],
+  "tarjetas": [
+    { "frente": "Definición actualizada de PMO en la guía", "reverso": "Entidades organizacionales, normalmente departamentos o equipos, encargadas de centralizar actividades de gestión de portafolios, programas y/o proyectos, de naturaleza variable según la organización." },
+    { "frente": "¿Es lo mismo la PMO que su líder?", "reverso": "No. La PMO es la entidad; el líder (gerente, coordinador o director) es una parte del sistema." },
+    { "frente": "¿Cuáles son los seis puntos de vista del cubo (figura 3-1)?", "reverso": "Estandarización de procesos, informes y analítica, apoyo a proyectos, mitigación de riesgos, alineación estratégica y gestión de recursos." },
+    { "frente": "¿Qué enseña la metáfora del cubo?", "reverso": "Cada punto de vista es válido pero incompleto; ninguno capta todo el potencial de la PMO." },
+    { "frente": "¿Cuáles son las seis etapas de la línea de tiempo de la PMO?", "reverso": "Fundamentos tempranos (1950-70), control (1980), auge de metodologías (1990), giro estratégico (2000), desafío ágil (2010) y era del valor (finales 2010 a hoy)." },
+    { "frente": "¿Qué rol tenía la PMO en la era del control?", "reverso": "Vigilante del cumplimiento de plazos, presupuestos y especificaciones, con reportes estrictos; a veces percibida como burocrática." },
+    { "frente": "¿Qué hizo la PMO en el auge de las metodologías?", "reverso": "Fue custodia de la metodología: estandarizó plantillas y procesos y capacitó a directores de proyecto." },
+    { "frente": "¿Qué produjo el giro estratégico de los años 2000?", "reverso": "La gestión de portafolio y las PMO empresariales (EPMO), con proyectos alineados a la estrategia." },
+    { "frente": "¿Qué cuestionó a las PMO en los años 2010?", "reverso": "Los métodos ágiles; las obligaron a revisar su rol y propuesta de valor y a adoptar entornos híbridos." },
+    { "frente": "¿Qué cambio marca la era orientada al valor?", "reverso": "Pasar de entidad de control a socio estratégico que genera y hace reconocer valor." },
+    { "frente": "¿Cuáles son las cuatro perspectivas para clasificar los tipos de PMO?", "reverso": "Alcance de cobertura, enfoque de servicio, tipo de funciones y modelos flexibles." },
+    { "frente": "¿Qué tipos de PMO son «modelos flexibles»?", "reverso": "La PMO híbrida y la xMO." },
+    { "frente": "¿Cuáles son las cuatro limitaciones de los tipos tradicionales?", "reverso": "Simplificación excesiva, naturaleza estática, mentalidad de talla única y foco en la estructura sobre el valor." },
+    { "frente": "Para la guía, ¿cuál es la «mejor» PMO?", "reverso": "La que encaja perfectamente con su organización, hoy y en el futuro, no la que copia un modelo predefinido." },
+    { "frente": "¿Qué diferencia a la PMO de apoyo de la PMO directiva?", "reverso": "La de apoyo tiene bajo nivel de control y ofrece herramientas, plantillas y capacitación; la directiva tiene alto control y dirige proyectos." }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Un gerente dice: «Necesitamos hablar con la PMO, es decir, con Marta, que la dirige». ¿Qué corrección es más acorde con la guía?",
+      "opciones": [
+        "No hay nada que corregir; la PMO es su líder.",
+        "La PMO es la entidad, no su líder; llamarla así reduce el impacto organizacional que tiene.",
+        "Solo se corrige si la PMO se llama «oficial de gestión de proyectos».",
+        "La PMO es siempre el equipo de alta dirección."
+      ],
+      "correcta": 1,
+      "explicacion": "La guía aclara que confundir la PMO con su líder es un error conceptual y minimiza su impacto; el líder es una parte del sistema. Las demás opciones desconocen esa distinción.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "En una organización, el director de operaciones cree que la PMO es solo quien uniforma procesos, mientras que la gerente financiera solo la ve como generadora de informes. ¿Qué concepto del capítulo ilustra mejor esta situación?",
+      "opciones": [
+        "El giro estratégico de los años 2000.",
+        "La limitación de la naturaleza estática de los modelos.",
+        "La metáfora del cubo: puntos de vista válidos pero parciales.",
+        "El tipo de PMO torre de control."
+      ],
+      "correcta": 2,
+      "explicacion": "Cada persona ve una cara distinta de la PMO y su visión es correcta pero incompleta, como los observadores del cubo.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿En qué etapa de la historia de la PMO surgieron las PMO empresariales (EPMO) con alineación a los objetivos corporativos?",
+      "opciones": [
+        "Auge de las metodologías (años 1990).",
+        "Era del control (años 1980).",
+        "Desafío ágil (años 2010).",
+        "Giro estratégico (años 2000)."
+      ],
+      "correcta": 3,
+      "explicacion": "El auge del portafolio y la alineación estratégica de los años 2000 dieron lugar a las EPMO. La era del control se centró en vigilar y la de metodologías en estandarizar.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una entidad de salud quiere copiar el «mejor modelo» de PMO de otra institución. ¿Cuál es el consejo de la guía?",
+      "opciones": [
+        "Adoptar el modelo íntegro, porque está probado empíricamente como universal.",
+        "Esperar a que aparezca un nuevo tipo y cambiar si falla el primero.",
+        "Elegir solo un tipo y no modificarlo para mantener la coherencia.",
+        "Inspirarse en varios tipos y diseñar una estructura a la medida y en evolución, pues no hay un modelo universalmente ideal."
+      ],
+      "correcta": 3,
+      "explicacion": "La guía afirma que no hay modelos empíricamente probados como universales y que las PMO más valoradas combinan rasgos de varios tipos. Saltar de moda en moda genera desalineación.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Cuál de estos tipos de PMO se asigna a la perspectiva de «enfoque de servicio»?",
+      "opciones": [
+        "Control tower PMO",
+        "Innovation PMO",
+        "Departmental PMO",
+        "xMO"
+      ],
+      "correcta": 0,
+      "explicacion": "La PMO torre de control, junto con la consultiva, de apoyo, directiva y la PSO, se clasifica por su enfoque de servicio. La de innovación es por funciones, la departamental por alcance y la xMO es un modelo flexible.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una PMO fue creada para imponer estándares y la organización ya tiene mayor madurez y busca priorizar inversiones. Según el capítulo, ¿qué debería hacer la PMO?",
+      "opciones": [
+        "Mantener su enfoque en estándares para no perder identidad.",
+        "Disolverse porque ya cumplió su función.",
+        "Pivotar hacia gestión de portafolio y alineación estratégica a medida que la organización madura.",
+        "Convertirse en una PMO específica de proyecto."
+      ],
+      "correcta": 2,
+      "explicacion": "El capítulo da justamente este ejemplo: una PMO que se queda fija en un aspecto pierde eficacia, y debe adaptarse cuando cambian las necesidades.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "¿Cuál NO es una limitación de aplicar rígidamente los tipos tradicionales de PMO?",
+      "opciones": [
+        "Simplificar en exceso la complejidad de las necesidades.",
+        "Tener una estructura demasiado flexible que cambia cada semana.",
+        "Aplicar un enfoque de talla única.",
+        "Priorizar adherirse al modelo sobre entregar beneficios."
+      ],
+      "correcta": 1,
+      "explicacion": "Las limitaciones son simplificación, naturaleza estática, talla única y foco en la estructura sobre el valor. La flexibilidad excesiva no es una de ellas; de hecho, el problema es la rigidez.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Un ejecutivo no reconoce el valor de la PMO y la ve como un área operativa. Según el capítulo, ¿cuál es una causa importante?",
+      "opciones": [
+        "La falta de herramientas de software.",
+        "La baja madurez organizacional en gestión de proyectos, que impide ver su valor potencial.",
+        "El exceso de reportes de la PMO.",
+        "La existencia de demasiados tipos de PMO."
+      ],
+      "correcta": 1,
+      "explicacion": "El texto señala que la baja madurez en gestión de proyectos puede impedir a los ejecutivos reconocer el valor de la PMO, lo cual dificulta que eleve su estatus.",
+      "nivel": "comprender"
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+{
+  "id": "c18",
+  "numero": 18,
+  "parte": 3,
+  "titulo_es": "Paso 5: Incorporación de servicios",
+  "titulo_en": "Step 5: Service Onboarding",
+  "paginas": "181-189",
+  "idea_central": "La incorporación de servicios introduce los servicios nuevos o mejorados a sus usuarios mediante preparación, capacitación, pilotos, soporte y transición, para asegurar adopción fluida y confianza en la PMO.",
+  "por_que_importa": "Un servicio bien diseñado no genera valor si nadie lo adopta. Este paso reduce la resistencia al cambio, forma a los usuarios, detecta problemas a tiempo en un piloto y deja lista la operación diaria.",
+  "resumen": [
+    "La incorporación de servicios (Service Onboarding) es el paso 5 del volante. Es un proceso estructurado que presenta los servicios desarrollados o mejorados a sus usuarios y cierra la brecha entre el desarrollo y la implementación a gran escala, de modo que los clientes estén preparados, educados y apoyados.",
+    "El libro da tres motivos por los que importa: asegura una adopción fluida y reduce la resistencia, construye credibilidad y confianza en la PMO al ofrecer capacitación, comunicación y apoyo, y sienta las bases del éxito a largo plazo al detectar problemas temprano y ajustar.",
+    "La implementación tiene seis bloques. El primero, preparación e interacción con los clientes: estrategia de interacción, actividades de conciencia previas al lanzamiento, eventos de arranque, mecanismos de retroalimentación y campeones del servicio. El segundo, desarrollo del programa de capacitación: análisis de necesidades, currículo por niveles, materiales, enfoque combinado, reconocimiento de competencias, formación de formadores y educación continua.",
+    "El tercero, la implementación piloto y los ciclos de retroalimentación: grupos piloto, plan, soporte reforzado, ciclo de retroalimentación, análisis, revisión final y aprovechamiento del éxito. El cuarto, la infraestructura de soporte: niveles de soporte, base de conocimiento, mesa de ayuda, canales (incluyendo chatbots de inteligencia artificial) y comunidades de clientes.",
+    "El quinto, el marco de monitoreo y evaluación del desempeño de la incorporación: revisión de criterios de éxito, tablero, recolección y análisis de datos y revisiones de desempeño. El sexto, la transición a la operación plena: criterios de éxito, plan de transición, estrategia de traspaso, transferencia de conocimiento, monitoreo y soporte continuos, comunicación y celebración. El capítulo trae una autoevaluación de 30 preguntas y anuncia el paso 6, la operación del servicio."
+  ],
+  "puntos_clave": [
+    "Service Onboarding es el paso 5: introduce los servicios nuevos o mejorados a los clientes.",
+    "Sus beneficios: adopción fluida, credibilidad y confianza, y éxito a largo plazo.",
+    "Tiene 6 bloques de implementación, de la preparación de clientes a la transición a la operación.",
+    "Los campeones del servicio dentro de cada grupo de clientes promueven los servicios y dan apoyo entre pares.",
+    "La capacitación usa un currículo por niveles y un enfoque combinado (autoaprendizaje más sesiones con instructor).",
+    "El piloto con grupos representativos, con apoyo reforzado y retroalimentación, permite ajustar antes del despliegue total.",
+    "Debe haber una infraestructura de soporte: niveles de soporte, base de conocimiento, mesa de ayuda, canales y comunidades.",
+    "La transición a la operación necesita criterios, plan, documento de traspaso y transferencia de conocimiento.",
+    "La autoevaluación tiene 30 preguntas en 6 secciones y puntajes de 30 a 150."
+  ],
+  "listas": [
+    {
+      "nombre_es": "Razones por las que importa la incorporación de servicios",
+      "nombre_en": "Why Service Onboarding matters",
+      "pagina": 181,
+      "nota": "Tres razones del apartado de importancia; el apartado general añade minimizar la resistencia.",
+      "items": [
+        {
+          "es": "Asegura una adopción fluida de los nuevos servicios",
+          "en": "Smooth adoption of new services",
+          "detalle": "Ayuda a entender beneficios y funciones, reduce resistencia y aumenta aceptación."
+        },
+        {
+          "es": "Construye credibilidad y confianza en la PMO",
+          "en": "Building credibility and trust",
+          "detalle": "Con capacitación, comunicación y soporte la PMO demuestra compromiso con el éxito de los interesados."
+        },
+        {
+          "es": "Sienta las bases del éxito a largo plazo",
+          "en": "Setting the stage for long-term service success",
+          "detalle": "Se detectan problemas temprano, se recoge retroalimentación y se ajusta, para que los servicios se integren en los flujos existentes."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Bloques de implementación del paso 5",
+      "nombre_en": "Implementing the Service Onboarding Step",
+      "pagina": 182,
+      "nota": "Seis bloques en orden: preparar, capacitar, probar con un piloto, dar soporte, medir, traspasar a operación.",
+      "items": [
+        {
+          "es": "Preparación e interacción con los clientes de la PMO",
+          "en": "PMO Customer Preparation and Engagement",
+          "detalle": "Preparar y movilizar a los clientes antes y durante el lanzamiento."
+        },
+        {
+          "es": "Desarrollo del programa de capacitación del servicio",
+          "en": "PMO Service Training Program Development",
+          "detalle": "Formar a los usuarios según rol y nivel."
+        },
+        {
+          "es": "Implementación piloto y ciclos de retroalimentación",
+          "en": "Pilot Implementation and Feedback Loops",
+          "detalle": "Probar en un grupo reducido y ajustar."
+        },
+        {
+          "es": "Establecimiento de la infraestructura de soporte del servicio",
+          "en": "Service Support Infrastructure Establishment",
+          "detalle": "Definir cómo se ayudará a los usuarios."
+        },
+        {
+          "es": "Marco de monitoreo y evaluación del desempeño",
+          "en": "Performance Monitoring and Evaluation Framework",
+          "detalle": "Medir adopción, uso e impacto durante la incorporación."
+        },
+        {
+          "es": "Transición a la operación plena del servicio",
+          "en": "Transitioning to Full-Service Operation",
+          "detalle": "Pasar del equipo de incorporación al de operación."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de preparación e interacción con los clientes",
+      "nombre_en": "PMO Customer Preparation and Engagement",
+      "pagina": 182,
+      "items": [
+        {
+          "es": "Estrategia de interacción",
+          "en": "Engagement strategy",
+          "detalle": "Mapa de clientes con su nivel de conciencia, preocupaciones y beneficios esperados, y una estrategia por grupo (cómo comunicar, mensajes clave y cómo atender preocupaciones)."
+        },
+        {
+          "es": "Generación de conciencia",
+          "en": "Building awareness",
+          "detalle": "Actividades previas al lanzamiento: campañas de expectativa, muestras de beneficios, testimonios de primeros usuarios; eventos de arranque o reuniones generales para presentar los servicios."
+        },
+        {
+          "es": "Retroalimentación de los clientes",
+          "en": "Customer feedback",
+          "detalle": "Mecanismos como encuestas, sesiones o un correo dedicado, que se revisan y atienden de forma regular."
+        },
+        {
+          "es": "Identificar campeones",
+          "en": "Identify champions",
+          "detalle": "Campeones del servicio en cada grupo de clientes que promuevan los servicios, den apoyo entre pares y sirvan de puente con la PMO."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades del programa de capacitación",
+      "nombre_en": "PMO Service Training Program Development",
+      "pagina": 183,
+      "items": [
+        {
+          "es": "Análisis de necesidades de capacitación",
+          "en": "Needs analysis",
+          "detalle": "Por grupo de clientes: conocimiento actual, habilidades requeridas y brechas."
+        },
+        {
+          "es": "Currículo de capacitación",
+          "en": "Training curriculum",
+          "detalle": "Currículo por niveles según rol y dominio: orientación básica para todos, formación técnica a fondo para usuarios avanzados y módulos para gerentes o ejecutivos."
+        },
+        {
+          "es": "Materiales de capacitación",
+          "en": "Training materials",
+          "detalle": "Manuales, guías rápidas, videos, módulos interactivos de aprendizaje electrónico y talleres prácticos."
+        },
+        {
+          "es": "Enfoque de aprendizaje",
+          "en": "Learning approach",
+          "detalle": "Aprendizaje combinado: autoaprendizaje y sesiones con instructor, con escenarios y casos reales."
+        },
+        {
+          "es": "Reconocimiento de competencias",
+          "en": "Recognize competencies",
+          "detalle": "Certificación o evaluación de competencias con pruebas, cuestionarios o demostraciones; certificados o insignias."
+        },
+        {
+          "es": "Formación de formadores",
+          "en": "Train the trainers",
+          "detalle": "Programa para capacitar a formadores internos de distintos departamentos."
+        },
+        {
+          "es": "Educación continua",
+          "en": "Ongoing education",
+          "detalle": "Cursos de actualización, módulos avanzados y novedades de funciones o prácticas del sector."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de implementación piloto y ciclos de retroalimentación",
+      "nombre_en": "Pilot Implementation and Feedback Loops",
+      "pagina": 184,
+      "items": [
+        {
+          "es": "Grupos piloto",
+          "en": "Pilot groups",
+          "detalle": "Grupos o proyectos que representen una muestra de los clientes: diversos para dar retroalimentación amplia, pero manejables para su seguimiento."
+        },
+        {
+          "es": "Plan de implementación del piloto",
+          "en": "Pilot implementation plan",
+          "detalle": "Alcance, duración, objetivos y métricas (adopción, indicadores de desempeño, satisfacción), con datos cuantitativos y cualitativos."
+        },
+        {
+          "es": "Soporte al piloto",
+          "en": "Pilot support",
+          "detalle": "Soporte reforzado: mesa de ayuda dedicada, reuniones de seguimiento y apoyo en sitio en fases críticas."
+        },
+        {
+          "es": "Ciclo de retroalimentación del piloto",
+          "en": "Pilot feedback loop",
+          "detalle": "Encuestas, grupos focales y entrevistas individuales para opiniones francas y detalladas."
+        },
+        {
+          "es": "Análisis de la retroalimentación del piloto",
+          "en": "Pilot feedback analysis",
+          "detalle": "Buscar patrones, dolores comunes y usos inesperados; ajustar servicios, materiales de capacitación o procesos de soporte."
+        },
+        {
+          "es": "Revisión de la retroalimentación del piloto",
+          "en": "Pilot feedback review",
+          "detalle": "Revisión integral al final con participantes, equipo de la PMO y decisores para acordar ajustes finales."
+        },
+        {
+          "es": "Aprovechar el éxito",
+          "en": "Leverage success",
+          "detalle": "Usar la experiencia del piloto para generar impulso; los participantes se vuelven defensores de los servicios."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de la infraestructura de soporte",
+      "nombre_en": "Service Support Infrastructure Establishment",
+      "pagina": 184,
+      "items": [
+        {
+          "es": "Niveles de soporte",
+          "en": "Support levels",
+          "detalle": "Niveles desde asistencia básica hasta resolución compleja y optimización; modelo de acceso, escalamiento y tiempos de respuesta."
+        },
+        {
+          "es": "Base de conocimiento",
+          "en": "Knowledge base",
+          "detalle": "Preguntas frecuentes, guías de solución de problemas, buenas prácticas y documentación, accesible y actualizada, con función de búsqueda."
+        },
+        {
+          "es": "Mesa de ayuda",
+          "en": "Help desk",
+          "detalle": "Equipo de soporte capacitado en lo técnico y en servicio al cliente, con procesos para registrar, rastrear y resolver solicitudes (por ejemplo, un sistema de tickets)."
+        },
+        {
+          "es": "Canales de soporte",
+          "en": "Support channels",
+          "detalle": "Correo, teléfono, chat en línea, portales de autoservicio y chatbots de inteligencia artificial, integrados para dar una experiencia consistente."
+        },
+        {
+          "es": "Comunidades de clientes",
+          "en": "Customer communities",
+          "detalle": "Comunidad o foro para compartir experiencias y soluciones, como complemento del soporte formal."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades del marco de monitoreo y evaluación del desempeño",
+      "nombre_en": "Performance Monitoring and Evaluation Framework",
+      "pagina": 185,
+      "items": [
+        {
+          "es": "Revisión de los criterios de éxito",
+          "en": "Success criteria review",
+          "detalle": "Revisar los KPI y criterios definidos en el desarrollo del servicio para alinearlos con las metas de la incorporación."
+        },
+        {
+          "es": "Tablero de desempeño",
+          "en": "Performance dashboard",
+          "detalle": "Vista en tiempo real de adopción, patrones de uso e impacto: interacción de usuarios, utilización, ahorro de tiempo, reducción de errores y satisfacción; accesible a los clientes."
+        },
+        {
+          "es": "Recolección y análisis de datos",
+          "en": "Data collection and analysis",
+          "detalle": "Herramientas para recopilar y analizar datos, cumpliendo normas de privacidad y políticas."
+        },
+        {
+          "es": "Revisiones de desempeño",
+          "en": "Performance reviews",
+          "detalle": "Reuniones regulares con clientes con agenda y formato de reporte estándar para decidir ajustes con base en datos."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Actividades de transición a la operación plena",
+      "nombre_en": "Transitioning to Full-Service Operation",
+      "pagina": 186,
+      "items": [
+        {
+          "es": "Criterios de incorporación exitosa",
+          "en": "Successful onboarding criteria",
+          "detalle": "Definir qué es una transición exitosa: tasas de adopción, referentes de desempeño o hitos críticos."
+        },
+        {
+          "es": "Plan de transición",
+          "en": "Transition plan",
+          "detalle": "Pasos, plazos, recursos, mitigación de riesgos y responsabilidades entre el equipo de incorporación y el de operación; se puede hacer por fases."
+        },
+        {
+          "es": "Estrategia de traspaso",
+          "en": "Handover strategy",
+          "detalle": "Documento con especificaciones de diseño, retroalimentación de usuarios, problemas conocidos y lecciones aprendidas."
+        },
+        {
+          "es": "Transferencia de conocimiento",
+          "en": "Knowledge transfer",
+          "detalle": "Sesiones entre los dos equipos; incluye comportamiento de usuarios y retos comunes; se puede usar un periodo de acompañamiento (shadowing)."
+        },
+        {
+          "es": "Monitoreo y soporte continuos",
+          "en": "Continuous monitoring and support",
+          "detalle": "Procesos posteriores a la incorporación: métricas de largo plazo, revisiones y mejora continua."
+        },
+        {
+          "es": "Estrategia de comunicación",
+          "en": "Communication strategy",
+          "detalle": "Plan para informar qué esperar en soporte, cambios en acceso o procesos y cómo dar retroalimentación."
+        },
+        {
+          "es": "Celebración del éxito de la incorporación",
+          "en": "Onboarding success celebration",
+          "detalle": "Lanzamiento formal para reconocer el esfuerzo, reforzar el valor y generar entusiasmo."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Secciones de la autoevaluación del paso 5",
+      "nombre_en": "Self-Assessment: Gauge the Effectiveness of PMO Service Onboarding",
+      "pagina": 187,
+      "nota": "6 secciones x 5 preguntas = 30 preguntas; escala de 1 a 5.",
+      "items": [
+        {
+          "es": "Sección 1: Preparación e interacción con los clientes",
+          "en": "Section 1: PMO Customer Preparation and Engagement",
+          "detalle": "Clientes identificados, estrategias, conciencia, retroalimentación y campeones."
+        },
+        {
+          "es": "Sección 2: Desarrollo del programa de capacitación",
+          "en": "Section 2: PMO Service Training Program Development",
+          "detalle": "Análisis de necesidades, currículo, materiales, aprendizaje combinado y certificación."
+        },
+        {
+          "es": "Sección 3: Implementación piloto y ciclos de retroalimentación",
+          "en": "Section 3: Pilot Implementation and Feedback Loops",
+          "detalle": "Grupos piloto, plan, soporte reforzado, datos y análisis."
+        },
+        {
+          "es": "Sección 4: Infraestructura de soporte",
+          "en": "Section 4: Service Support Infrastructure Establishment",
+          "detalle": "Niveles de soporte, base de conocimiento, canales, mesa de ayuda y comunidad."
+        },
+        {
+          "es": "Sección 5: Marco de monitoreo y evaluación del desempeño",
+          "en": "Section 5: Performance Monitoring and Evaluation Framework",
+          "detalle": "KPI, tablero, herramientas de datos, revisiones y ajustes."
+        },
+        {
+          "es": "Sección 6: Transición a la operación plena",
+          "en": "Section 6: Transitioning to Full-Service Operation",
+          "detalle": "Criterios, plan, transferencia de conocimiento, monitoreo continuo y comunicación."
+        }
+      ]
+    },
+    {
+      "nombre_es": "Escala de interpretación de la autoevaluación (30 preguntas)",
+      "nombre_en": "Scoring and Interpretation",
+      "pagina": 189,
+      "items": [
+        {
+          "es": "Excelente: 134-150 puntos",
+          "en": "Excellent",
+          "detalle": "Dominio de la incorporación; adopción fluida y éxito continuo."
+        },
+        {
+          "es": "Bueno: 114-133 puntos",
+          "en": "Good",
+          "detalle": "Buen desempeño; mejorar capacitación, soporte e interacción en áreas bajas."
+        },
+        {
+          "es": "Promedio: 89-113 puntos",
+          "en": "Average",
+          "detalle": "Funcional, pero con mejoras importantes; priorizar capacitación, retroalimentación del piloto y soporte."
+        },
+        {
+          "es": "Deficiente: 59-88 puntos",
+          "en": "Poor",
+          "detalle": "Necesita mucho trabajo en interacción con clientes, soporte y planificación de la transición."
+        },
+        {
+          "es": "Crítico: 30-58 puntos",
+          "en": "Critical",
+          "detalle": "Se requiere con urgencia un proceso estructurado, empezando por capacitación, retroalimentación y soporte."
+        }
+      ]
+    }
+  ],
+  "terminos": [
+    {
+      "es": "Incorporación de servicios",
+      "en": "Service onboarding",
+      "definicion": "Paso 5 del volante: proceso estructurado para presentar servicios nuevos o mejorados a sus usuarios y apoyarlos en su adopción."
+    },
+    {
+      "es": "Campeón del servicio",
+      "en": "Service champion",
+      "definicion": "Persona de un grupo de clientes que promueve los servicios, apoya a sus pares y sirve de puente con la PMO."
+    },
+    {
+      "es": "Formación de formadores",
+      "en": "Train the trainer",
+      "definicion": "Programa que prepara a personas de distintas áreas para capacitar y apoyar a sus colegas de forma continua."
+    },
+    {
+      "es": "Aprendizaje combinado",
+      "en": "Blended learning",
+      "definicion": "Enfoque de formación que mezcla aprendizaje a ritmo propio con sesiones guiadas por un instructor."
+    },
+    {
+      "es": "Implementación piloto",
+      "en": "Pilot implementation",
+      "definicion": "Prueba del servicio en un grupo reducido y representativo, con soporte reforzado y retroalimentación, antes del despliegue total."
+    },
+    {
+      "es": "Mesa de ayuda",
+      "en": "Help desk",
+      "definicion": "Equipo de soporte capacitado que registra, rastrea y resuelve las solicitudes de los usuarios de un servicio."
+    },
+    {
+      "es": "Base de conocimiento",
+      "en": "Knowledge base",
+      "definicion": "Recurso con preguntas frecuentes, guías de solución de problemas, buenas prácticas y documentación de cada servicio."
+    },
+    {
+      "es": "Estrategia de traspaso",
+      "en": "Handover strategy",
+      "definicion": "Documento que reúne la información clave del servicio para pasar de incorporación a operación: diseño, retroalimentación, problemas conocidos y lecciones aprendidas."
+    }
+  ],
+  "trampas": [
+    "Creer que con crear un buen servicio basta: sin onboarding la adopción es débil y aumenta la resistencia.",
+    "Confundir incorporación (paso 5) con operación (paso 6): la primera presenta y prepara; la segunda es la entrega del día a día.",
+    "Hacer un piloto sin apoyo ni medición: el piloto necesita soporte reforzado y métricas cuantitativas y cualitativas.",
+    "Capacitar a todos igual: el currículo debe ser por niveles según rol y proficiencia.",
+    "Cerrar la incorporación sin traspaso: hace falta un documento de traspaso y transferencia de conocimiento para dar continuidad.",
+    "Pensar que la retroalimentación solo se recoge al final: se capta durante todo el proceso."
+  ],
+  "reflexion": [
+    "Piensa en un servicio o sistema nuevo que se lanzó en tu entidad: qué falló o funcionó en su incorporación?",
+    "Quiénes podrían ser campeones del servicio en las áreas que más lo necesitan?",
+    "Qué grupo podría ser un buen piloto, diverso pero manejable?",
+    "Qué canales de soporte usarían tus usuarios y quién los atendería hoy?"
+  ],
+  "tarjetas": [
+    {
+      "frente": "Qué es el paso 5 del volante?",
+      "reverso": "Service Onboarding: introducir servicios nuevos o mejorados a sus usuarios, con preparación, capacitación y soporte, para asegurar su adopción."
+    },
+    {
+      "frente": "Por qué importa la incorporación de servicios?",
+      "reverso": "Asegura adopción fluida, construye credibilidad y confianza, y sienta las bases del éxito a largo plazo (reduce resistencia y detecta problemas temprano)."
+    },
+    {
+      "frente": "Cuáles son los 6 bloques de implementación del paso 5?",
+      "reverso": "Preparación e interacción con clientes, programa de capacitación, piloto y retroalimentación, infraestructura de soporte, marco de monitoreo y evaluación, y transición a la operación plena."
+    },
+    {
+      "frente": "Qué es un campeón del servicio?",
+      "reverso": "Persona de cada grupo de clientes que promueve el servicio, da apoyo entre pares y es puente con la PMO."
+    },
+    {
+      "frente": "Cuáles son las 7 actividades del programa de capacitación?",
+      "reverso": "Análisis de necesidades, currículo, materiales, enfoque de aprendizaje, reconocimiento de competencias, formación de formadores y educación continua."
+    },
+    {
+      "frente": "Qué enfoque de aprendizaje propone el libro?",
+      "reverso": "Combinado: autoaprendizaje más sesiones con instructor, con escenarios y casos reales."
+    },
+    {
+      "frente": "Cuáles son las 7 actividades del piloto?",
+      "reverso": "Grupos piloto, plan, soporte, ciclo de retroalimentación, análisis, revisión final y aprovechar el éxito."
+    },
+    {
+      "frente": "Cuáles son las 5 actividades de la infraestructura de soporte?",
+      "reverso": "Niveles de soporte, base de conocimiento, mesa de ayuda, canales de soporte y comunidades de clientes."
+    },
+    {
+      "frente": "Qué canales de soporte menciona el libro?",
+      "reverso": "Correo, teléfono, chat, portales de autoservicio y chatbots de IA, bien integrados."
+    },
+    {
+      "frente": "Qué métricas incluye el tablero de desempeño de la incorporación?",
+      "reverso": "Interacción de usuarios, utilización, ahorro de tiempo, reducción de errores y satisfacción."
+    },
+    {
+      "frente": "Cuáles son las 7 actividades de transición a la operación plena?",
+      "reverso": "Criterios de éxito, plan de transición, estrategia de traspaso, transferencia de conocimiento, monitoreo y soporte continuos, comunicación y celebración."
+    },
+    {
+      "frente": "Cuántas preguntas tiene la autoevaluación y cuáles son sus rangos?",
+      "reverso": "30 preguntas: Excelente 134-150, Bueno 114-133, Promedio 89-113, Deficiente 59-88 y Crítico 30-58."
+    }
+  ],
+  "preguntas": [
+    {
+      "enunciado": "Una PMO lanza un nuevo servicio de reportes y quiere detectar problemas antes de extenderlo a toda la organización. Qué práctica del libro corresponde?",
+      "opciones": [
+        "Implementación piloto con grupos representativos, soporte reforzado y ciclo de retroalimentación.",
+        "Lanzarlo a todos y corregir sobre la marcha.",
+        "Esperar a que los clientes pidan capacitación.",
+        "Pasar directamente a la operación."
+      ],
+      "correcta": 0,
+      "explicacion": "El piloto permite medir adopción y satisfacción, recoger retroalimentación y ajustar servicios, materiales y soporte antes del despliegue total.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Cuál de las siguientes es una actividad de la capacitación que busca crear capacidad interna de formación y apoyo permanente?",
+      "opciones": [
+        "Recognize competencies",
+        "Ongoing education",
+        "Train the trainers",
+        "Training materials"
+      ],
+      "correcta": 2,
+      "explicacion": "El programa train-the-trainer capacita a formadores de distintas áreas. Las otras actividades certifican competencias, mantienen la educación y preparan materiales.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Una PMO prepara un currículo de capacitación con orientación básica para todos, formación técnica para usuarios avanzados y módulos para ejecutivos. Qué característica del currículo describe esto?",
+      "opciones": [
+        "Es una certificación formal.",
+        "Es una comunidad de clientes.",
+        "Es un piloto.",
+        "Es un currículo por niveles según rol y dominio."
+      ],
+      "correcta": 3,
+      "explicacion": "El libro habla de un currículo multinivel para distintos roles y proficiencias. La certificación evalúa competencias; la comunidad apoya a pares; el piloto prueba el servicio.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Qué distingue a la incorporación de servicios (paso 5) de la operación del servicio (paso 6)?",
+      "opciones": [
+        "Son el mismo paso con distinto nombre.",
+        "La incorporación presenta el servicio y prepara a los usuarios; la operación es la entrega diaria.",
+        "La operación ocurre antes que la incorporación.",
+        "La incorporación solo aplica a servicios que ya fallaron."
+      ],
+      "correcta": 1,
+      "explicacion": "El paso 5 introduce los servicios y los apoya en su adopción; el paso 6 es la entrega y gestión diaria. El plan de transición conecta ambos.",
+      "nivel": "comprender"
+    },
+    {
+      "enunciado": "Qué debe contener el documento de traspaso al pasar de incorporación a operación?",
+      "opciones": [
+        "Solo el organigrama de la PMO.",
+        "Únicamente el presupuesto.",
+        "Especificaciones de diseño, retroalimentación de usuarios, problemas conocidos y lecciones aprendidas.",
+        "Solo la lista de asistentes a la capacitación."
+      ],
+      "correcta": 2,
+      "explicacion": "La estrategia de traspaso reúne la información clave para asegurar continuidad. Las otras opciones son incompletas.",
+      "nivel": "recordar"
+    },
+    {
+      "enunciado": "Una PMO obtiene 100 puntos en la autoevaluación de incorporación de servicios (30 preguntas). Cómo se interpreta?",
+      "opciones": [
+        "Promedio: funcional pero requiere mejoras importantes",
+        "Bueno",
+        "Deficiente",
+        "Excelente"
+      ],
+      "correcta": 0,
+      "explicacion": "El rango Promedio va de 89 a 113 puntos. Bueno empieza en 114 y Deficiente llega hasta 88.",
+      "nivel": "aplicar"
+    },
+    {
+      "enunciado": "Qué se espera de la infraestructura de soporte para los nuevos servicios?",
+      "opciones": [
+        "Un único canal para simplificar.",
+        "Soporte solo durante el piloto.",
+        "Soporte únicamente a ejecutivos.",
+        "Niveles de soporte, base de conocimiento, mesa de ayuda, varios canales integrados y comunidades de clientes."
+      ],
+      "correcta": 3,
+      "explicacion": "El libro ofrece varios canales porque los clientes prefieren distintos medios, y complementa el soporte formal con comunidades de pares.",
+      "nivel": "comprender"
+    }
+  ],
+  "paso": {
+    "numero": 5,
+    "objetivo": "Introducir los servicios nuevos o mejorados a sus usuarios y lograr su adopción fluida, con preparación, capacitación, piloto, soporte y transición a la operación.",
+    "entradas": [
+      "Servicios diseñados, catálogo, SLA y planes de implementación y de cambio del paso 4 (inferido)",
+      "Mapa de clientes y su nivel de conciencia, preocupaciones y beneficios esperados",
+      "KPI y criterios de éxito definidos durante el desarrollo del servicio",
+      "Plan de transición de incorporación a operación esbozado en el desarrollo del servicio"
+    ],
+    "actividades": [
+      "Preparar y movilizar a los clientes: estrategia de interacción, generación de conciencia, eventos de arranque, retroalimentación y campeones",
+      "Desarrollar el programa de capacitación: análisis de necesidades, currículo, materiales, aprendizaje combinado, reconocimiento de competencias, formación de formadores y educación continua",
+      "Ejecutar el piloto y sus ciclos de retroalimentación, y ajustar antes del despliegue total",
+      "Establecer la infraestructura de soporte: niveles, base de conocimiento, mesa de ayuda, canales y comunidades",
+      "Monitorear y evaluar la incorporación con KPI, tablero, datos y revisiones de desempeño",
+      "Realizar la transición a la operación plena: criterios, plan, traspaso, transferencia de conocimiento, comunicación y celebración"
+    ],
+    "salidas": [
+      "Clientes preparados, con campeones identificados",
+      "Programa de capacitación y usuarios formados",
+      "Resultados del piloto y ajustes a servicios, materiales y soporte",
+      "Infraestructura de soporte operativa",
+      "Tablero y datos de adopción",
+      "Servicio en operación plena con documento de traspaso y conocimiento transferido"
+    ],
+    "conecta_con": "Entrega al paso 6 (Service Operation) servicios adoptados por los usuarios, con soporte, documentación de traspaso, conocimiento transferido y criterios de éxito cumplidos, listos para la entrega diaria."
+  }
+}
